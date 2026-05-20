@@ -1,0 +1,58 @@
+{
+  "id": "eye_icon",
+  "title": "Eye Icon",
+  "description": "Eye icon: almond outline with centered pupil.",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Bounding box size in points"
+    },
+    "half": {
+      "type": "number",
+      "default": 24,
+      "description": "Center (size ÷ 2)"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "eye_icon-outline",
+        "closed": true,
+        "smooth": true,
+        "points": [
+          [6, "{{half}}"],
+          ["{{half}}", 12],
+          [42, "{{half}}"],
+          ["{{half}}", 36]
+        ],
+        "noFill": true,
+        "stroke": { "r": 51, "g": 65, "b": 85 },
+        "strokeWidth": 3
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "eye_icon-pupil",
+        "cx": "{{half}}",
+        "cy": "{{half}}",
+        "width": 10,
+        "height": 10,
+        "fill": { "r": 51, "g": 65, "b": 85 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["eye_icon-outline", "eye_icon-pupil"]
+      }
+    }
+  ]
+}

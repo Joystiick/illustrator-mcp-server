@@ -1,0 +1,60 @@
+{
+  "id": "play_button",
+  "title": "Play Button",
+  "description": "Right-pointing play triangle (media control)",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    },
+    "half": {
+      "type": "number",
+      "default": 24,
+      "description": "Center (size ÷ 2)"
+    },
+    "left": {
+      "type": "number",
+      "default": 17,
+      "description": "Triangle left edge X"
+    },
+    "top": {
+      "type": "number",
+      "default": 12,
+      "description": "Triangle top Y"
+    },
+    "bottom": {
+      "type": "number",
+      "default": 36,
+      "description": "Triangle bottom Y"
+    },
+    "tip": {
+      "type": "number",
+      "default": 35,
+      "description": "Triangle tip X"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "play_button_triangle",
+        "closed": true,
+        "points": [
+          ["{{left}}", "{{top}}"],
+          ["{{left}}", "{{bottom}}"],
+          ["{{tip}}", "{{half}}"]
+        ],
+        "fill": { "r": 30, "g": 41, "b": 59 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": { "ids": ["play_button_triangle"] }
+    }
+  ]
+}

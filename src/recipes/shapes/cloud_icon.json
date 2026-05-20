@@ -1,0 +1,60 @@
+{
+  "id": "cloud_icon",
+  "title": "Cloud Icon",
+  "description": "Fluffy cloud from overlapping ellipses",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "cloud_base",
+        "cx": 24,
+        "cy": 32,
+        "width": 36,
+        "height": 16,
+        "fill": { "r": 147, "g": 197, "b": 253 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "cloud_left",
+        "cx": 16,
+        "cy": 26,
+        "width": 22,
+        "height": 18,
+        "fill": { "r": 147, "g": 197, "b": 253 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "cloud_right",
+        "cx": 32,
+        "cy": 24,
+        "width": 26,
+        "height": 22,
+        "fill": { "r": 147, "g": 197, "b": 253 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["cloud_base", "cloud_left", "cloud_right"]
+      }
+    }
+  ]
+}

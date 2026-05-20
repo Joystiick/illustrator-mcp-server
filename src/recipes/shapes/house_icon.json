@@ -1,0 +1,88 @@
+{
+  "id": "house_icon",
+  "title": "House Icon",
+  "description": "Home — pitched roof, walls, and door",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    },
+    "half": {
+      "type": "number",
+      "default": 24,
+      "description": "Roof peak X (size ÷ 2)"
+    },
+    "roofTop": {
+      "type": "number",
+      "default": 6,
+      "description": "Roof peak Y"
+    },
+    "eaveY": {
+      "type": "number",
+      "default": 24,
+      "description": "Roof eave / wall top Y"
+    },
+    "groundY": {
+      "type": "number",
+      "default": 42,
+      "description": "Foundation Y"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "house_icon_roof",
+        "closed": true,
+        "points": [
+          ["{{half}}", "{{roofTop}}"],
+          [42, "{{eaveY}}"],
+          [6, "{{eaveY}}"]
+        ],
+        "fill": { "r": 51, "g": 65, "b": 85 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "house_icon_body",
+        "closed": true,
+        "points": [
+          [10, "{{eaveY}}"],
+          [38, "{{eaveY}}"],
+          [38, "{{groundY}}"],
+          [10, "{{groundY}}"]
+        ],
+        "fill": { "r": 71, "g": 85, "b": 105 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "house_icon_door",
+        "closed": true,
+        "points": [
+          [18, 30],
+          [30, 30],
+          [30, "{{groundY}}"],
+          [18, "{{groundY}}"]
+        ],
+        "fill": { "r": 203, "g": 213, "b": 225 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["house_icon_roof", "house_icon_body", "house_icon_door"]
+      }
+    }
+  ]
+}

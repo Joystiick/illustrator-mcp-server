@@ -1,0 +1,76 @@
+{
+  "id": "compass_icon",
+  "title": "Compass Icon",
+  "description": "Navigation compass: outer ring and north/south needle",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Bounding box size in points"
+    },
+    "half": {
+      "type": "number",
+      "default": 24,
+      "description": "Center (size ÷ 2)"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "compass_icon_ring",
+        "cx": "{{half}}",
+        "cy": "{{half}}",
+        "width": 40,
+        "height": 40,
+        "noFill": true,
+        "stroke": { "r": 51, "g": 65, "b": 85 },
+        "strokeWidth": 2
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "compass_icon_north",
+        "closed": true,
+        "points": [[24, 10], [28, 22], [20, 22]],
+        "fill": { "r": 239, "g": 68, "b": 68 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "compass_icon_south",
+        "closed": true,
+        "points": [[24, 38], [26, 26], [22, 26]],
+        "fill": { "r": 148, "g": 163, "b": 184 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "compass_icon_hub",
+        "cx": "{{half}}",
+        "cy": "{{half}}",
+        "width": 6,
+        "height": 6,
+        "fill": { "r": 51, "g": 65, "b": 85 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["compass_icon_ring", "compass_icon_north", "compass_icon_south", "compass_icon_hub"]
+      }
+    }
+  ]
+}

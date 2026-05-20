@@ -1,0 +1,121 @@
+{
+  "id": "file_icon",
+  "title": "File Icon",
+  "description": "Document sheet with folded corner and text lines",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    },
+    "pad": {
+      "type": "number",
+      "default": 10,
+      "description": "Side inset"
+    },
+    "docW": {
+      "type": "number",
+      "default": 28,
+      "description": "Page width"
+    },
+    "docH": {
+      "type": "number",
+      "default": 36,
+      "description": "Page height"
+    },
+    "fold": {
+      "type": "number",
+      "default": 10,
+      "description": "Folded corner size"
+    },
+    "foldX": {
+      "type": "number",
+      "default": 28,
+      "description": "Fold corner X (pad + docW − fold)"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "file_page",
+        "x": "{{pad}}",
+        "y": 6,
+        "width": "{{docW}}",
+        "height": "{{docH}}",
+        "fill": { "r": 255, "g": 255, "b": 255 },
+        "stroke": { "r": 148, "g": 163, "b": 184 },
+        "strokeWidth": 1
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "file_fold",
+        "closed": true,
+        "points": [
+          ["{{foldX}}", 6],
+          [38, 6],
+          [38, 16]
+        ],
+        "fill": { "r": 226, "g": 232, "b": 240 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "file_line1",
+        "x1": 14,
+        "y1": 22,
+        "x2": 34,
+        "y2": 22,
+        "stroke": { "r": 203, "g": 213, "b": 225 },
+        "strokeWidth": 2,
+        "noFill": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "file_line2",
+        "x1": 14,
+        "y1": 28,
+        "x2": 34,
+        "y2": 28,
+        "stroke": { "r": 203, "g": 213, "b": 225 },
+        "strokeWidth": 2,
+        "noFill": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "file_line3",
+        "x1": 14,
+        "y1": 34,
+        "x2": 28,
+        "y2": 34,
+        "stroke": { "r": 203, "g": 213, "b": 225 },
+        "strokeWidth": 2,
+        "noFill": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["file_page", "file_fold", "file_line1", "file_line2", "file_line3"]
+      }
+    }
+  ]
+}

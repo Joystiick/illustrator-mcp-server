@@ -1,0 +1,89 @@
+{
+  "id": "clock_icon",
+  "title": "Clock Icon",
+  "description": "Analog clock face with hour and minute hands",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    },
+    "half": {
+      "type": "number",
+      "default": 24,
+      "description": "Center (size ÷ 2)"
+    },
+    "diameter": {
+      "type": "number",
+      "default": 40,
+      "description": "Face diameter"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "clock_face",
+        "cx": "{{half}}",
+        "cy": "{{half}}",
+        "width": "{{diameter}}",
+        "height": "{{diameter}}",
+        "fill": { "r": 255, "g": 255, "b": 255 },
+        "stroke": { "r": 51, "g": 65, "b": 85 },
+        "strokeWidth": 2
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "clock_hour",
+        "x1": "{{half}}",
+        "y1": "{{half}}",
+        "x2": "{{half}}",
+        "y2": 14,
+        "stroke": { "r": 51, "g": 65, "b": 85 },
+        "strokeWidth": 3,
+        "noFill": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "clock_minute",
+        "x1": "{{half}}",
+        "y1": "{{half}}",
+        "x2": 36,
+        "y2": 18,
+        "stroke": { "r": 51, "g": 65, "b": 85 },
+        "strokeWidth": 2,
+        "noFill": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "clock_center",
+        "cx": "{{half}}",
+        "cy": "{{half}}",
+        "width": 6,
+        "height": 6,
+        "fill": { "r": 51, "g": 65, "b": 85 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["clock_face", "clock_hour", "clock_minute", "clock_center"]
+      }
+    }
+  ]
+}

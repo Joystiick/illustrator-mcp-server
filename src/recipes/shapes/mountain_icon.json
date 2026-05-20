@@ -1,0 +1,85 @@
+{
+  "id": "mountain_icon",
+  "title": "Mountain Icon",
+  "description": "Layered mountain peaks silhouette",
+  "params": {
+    "size": { "type": "number", "default": 48, "description": "Bounding box (pt)" },
+    "baseY": { "type": "number", "default": 38, "description": "Mountain base Y" }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "mountain_icon_back",
+        "closed": true,
+        "points": [
+          [4, "{{baseY}}"],
+          [16, 16],
+          [26, "{{baseY}}"]
+        ],
+        "fill": { "r": 148, "g": 163, "b": 184 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "mountain_icon_front",
+        "closed": true,
+        "points": [
+          [14, "{{baseY}}"],
+          [26, 10],
+          [44, "{{baseY}}"]
+        ],
+        "fill": { "r": 71, "g": 85, "b": 105 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "mountain_icon_snow",
+        "closed": true,
+        "points": [
+          [22, 18],
+          [26, 10],
+          [30, 18]
+        ],
+        "fill": { "r": 255, "g": 255, "b": 255 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "mountain_icon_sun",
+        "cx": 38,
+        "cy": 12,
+        "width": 8,
+        "height": 8,
+        "fill": { "r": 251, "g": 191, "b": 36 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": [
+          "mountain_icon_back",
+          "mountain_icon_front",
+          "mountain_icon_snow",
+          "mountain_icon_sun"
+        ]
+      }
+    }
+  ]
+}

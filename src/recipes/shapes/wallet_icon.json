@@ -1,0 +1,78 @@
+{
+  "id": "wallet_icon",
+  "title": "Wallet Icon",
+  "description": "Bifold wallet with fold line and snap button",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "wallet_icon_body",
+        "x": 6,
+        "y": 12,
+        "width": 36,
+        "height": 28,
+        "cornerRadius": 4,
+        "fill": { "r": 51, "g": 65, "b": 85 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "wallet_icon_flap",
+        "closed": true,
+        "points": [[6, 12], [24, 12], [24, 22], [6, 22]],
+        "fill": { "r": 71, "g": 85, "b": 105 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "wallet_icon_fold",
+        "x1": 24,
+        "y1": 12,
+        "x2": 24,
+        "y2": 40,
+        "stroke": { "r": 30, "g": 41, "b": 59 },
+        "strokeWidth": 1
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "wallet_icon_snap",
+        "cx": 34,
+        "cy": 26,
+        "width": 8,
+        "height": 8,
+        "fill": { "r": 203, "g": 213, "b": 225 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": [
+          "wallet_icon_body",
+          "wallet_icon_flap",
+          "wallet_icon_fold",
+          "wallet_icon_snap"
+        ]
+      }
+    }
+  ]
+}

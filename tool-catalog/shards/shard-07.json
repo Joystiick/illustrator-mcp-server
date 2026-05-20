@@ -1,0 +1,504 @@
+{
+  "tools": [
+    {
+      "id": "soc_assert_exists",
+      "name": "soc_assert_exists",
+      "tier": "standard",
+      "category": "assert",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "assert_exists",
+      "description": "SOC operation assert_exists. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_assert_style",
+      "name": "soc_assert_style",
+      "tier": "standard",
+      "category": "assert",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "assert_style",
+      "description": "SOC operation assert_style. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_assert_text",
+      "name": "soc_assert_text",
+      "tier": "standard",
+      "category": "assert",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "assert_text",
+      "description": "SOC operation assert_text. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_assert_alignment",
+      "name": "soc_assert_alignment",
+      "tier": "standard",
+      "category": "assert",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "assert_alignment",
+      "description": "SOC operation assert_alignment. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_assert_z_order",
+      "name": "soc_assert_z_order",
+      "tier": "standard",
+      "category": "assert",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "assert_z_order",
+      "description": "SOC operation assert_z_order. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_assert_layer_order",
+      "name": "soc_assert_layer_order",
+      "tier": "standard",
+      "category": "assert",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "assert_layer_order",
+      "description": "SOC operation assert_layer_order. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_measure_bounds",
+      "name": "soc_measure_bounds",
+      "tier": "standard",
+      "category": "measure",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "measure_bounds",
+      "description": "SOC operation measure_bounds. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_snapshot_structure",
+      "name": "soc_snapshot_structure",
+      "tier": "standard",
+      "category": "measure",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "snapshot_structure",
+      "description": "SOC operation snapshot_structure. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_hash_structure",
+      "name": "soc_hash_structure",
+      "tier": "standard",
+      "category": "measure",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "hash_structure",
+      "description": "SOC operation hash_structure. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "recipe_arrow",
+      "name": "recipe_build_arrow",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "arrow",
+      "description": "Build shape recipe \"arrow\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_badge",
+      "name": "recipe_build_badge",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "badge",
+      "description": "Build shape recipe \"badge\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_donut",
+      "name": "recipe_build_donut",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "donut",
+      "description": "Build shape recipe \"donut\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_speech_bubble",
+      "name": "recipe_build_speech_bubble",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "speech_bubble",
+      "description": "Build shape recipe \"speech_bubble\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_heart",
+      "name": "recipe_build_heart",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "heart",
+      "description": "Build shape recipe \"heart\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_gear",
+      "name": "recipe_build_gear",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "gear",
+      "description": "Build shape recipe \"gear\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_icon_grid_3x3",
+      "name": "recipe_build_icon_grid_3x3",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "icon_grid_3x3",
+      "description": "Build shape recipe \"icon_grid_3x3\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_checkmark",
+      "name": "recipe_build_checkmark",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "checkmark",
+      "description": "Build shape recipe \"checkmark\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_underline_highlight",
+      "name": "recipe_build_underline_highlight",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "underline_highlight",
+      "description": "Build shape recipe \"underline_highlight\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_star_badge",
+      "name": "recipe_build_star_badge",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "star_badge",
+      "description": "Build shape recipe \"star_badge\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_button_primary",
+      "name": "recipe_build_button_primary",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "button_primary",
+      "description": "Build shape recipe \"button_primary\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_button_secondary",
+      "name": "recipe_build_button_secondary",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "button_secondary",
+      "description": "Build shape recipe \"button_secondary\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_toggle_on",
+      "name": "recipe_build_toggle_on",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "toggle_on",
+      "description": "Build shape recipe \"toggle_on\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_toggle_off",
+      "name": "recipe_build_toggle_off",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "toggle_off",
+      "description": "Build shape recipe \"toggle_off\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_input_field",
+      "name": "recipe_build_input_field",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "input_field",
+      "description": "Build shape recipe \"input_field\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_card_ui",
+      "name": "recipe_build_card_ui",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "card_ui",
+      "description": "Build shape recipe \"card_ui\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_modal_dialog",
+      "name": "recipe_build_modal_dialog",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "modal_dialog",
+      "description": "Build shape recipe \"modal_dialog\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_tab_bar",
+      "name": "recipe_build_tab_bar",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "tab_bar",
+      "description": "Build shape recipe \"tab_bar\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_breadcrumb",
+      "name": "recipe_build_breadcrumb",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "breadcrumb",
+      "description": "Build shape recipe \"breadcrumb\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_pagination",
+      "name": "recipe_build_pagination",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "pagination",
+      "description": "Build shape recipe \"pagination\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_avatar_circle",
+      "name": "recipe_build_avatar_circle",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "avatar_circle",
+      "description": "Build shape recipe \"avatar_circle\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_avatar_square",
+      "name": "recipe_build_avatar_square",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "avatar_square",
+      "description": "Build shape recipe \"avatar_square\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_icon_home",
+      "name": "recipe_build_icon_home",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "icon_home",
+      "description": "Build shape recipe \"icon_home\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_icon_settings",
+      "name": "recipe_build_icon_settings",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "icon_settings",
+      "description": "Build shape recipe \"icon_settings\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_icon_search",
+      "name": "recipe_build_icon_search",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "icon_search",
+      "description": "Build shape recipe \"icon_search\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_icon_menu",
+      "name": "recipe_build_icon_menu",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "icon_menu",
+      "description": "Build shape recipe \"icon_menu\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_icon_close",
+      "name": "recipe_build_icon_close",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "icon_close",
+      "description": "Build shape recipe \"icon_close\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_icon_plus",
+      "name": "recipe_build_icon_plus",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "icon_plus",
+      "description": "Build shape recipe \"icon_plus\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_icon_minus",
+      "name": "recipe_build_icon_minus",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "icon_minus",
+      "description": "Build shape recipe \"icon_minus\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_icon_check",
+      "name": "recipe_build_icon_check",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "icon_check",
+      "description": "Build shape recipe \"icon_check\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_icon_warning",
+      "name": "recipe_build_icon_warning",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "icon_warning",
+      "description": "Build shape recipe \"icon_warning\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_icon_error",
+      "name": "recipe_build_icon_error",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "icon_error",
+      "description": "Build shape recipe \"icon_error\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_icon_info",
+      "name": "recipe_build_icon_info",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "icon_info",
+      "description": "Build shape recipe \"icon_info\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_social_facebook",
+      "name": "recipe_build_social_facebook",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "social_facebook",
+      "description": "Build shape recipe \"social_facebook\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_social_twitter",
+      "name": "recipe_build_social_twitter",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "social_twitter",
+      "description": "Build shape recipe \"social_twitter\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_social_instagram",
+      "name": "recipe_build_social_instagram",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "social_instagram",
+      "description": "Build shape recipe \"social_instagram\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_social_linkedin",
+      "name": "recipe_build_social_linkedin",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "social_linkedin",
+      "description": "Build shape recipe \"social_linkedin\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_social_youtube",
+      "name": "recipe_build_social_youtube",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "social_youtube",
+      "description": "Build shape recipe \"social_youtube\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_flowchart_process",
+      "name": "recipe_build_flowchart_process",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "flowchart_process",
+      "description": "Build shape recipe \"flowchart_process\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_flowchart_decision",
+      "name": "recipe_build_flowchart_decision",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "flowchart_decision",
+      "description": "Build shape recipe \"flowchart_decision\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_flowchart_terminator",
+      "name": "recipe_build_flowchart_terminator",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "flowchart_terminator",
+      "description": "Build shape recipe \"flowchart_terminator\" as editable vectors. Prefer over AI image generation."
+    }
+  ]
+}

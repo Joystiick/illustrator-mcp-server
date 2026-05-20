@@ -1,0 +1,38 @@
+{
+  "id": "chevron_up",
+  "title": "Chevron Up",
+  "description": "Upward chevron from open polyline",
+  "params": {
+    "p1x": { "type": "number", "default": 188, "description": "Left point X (pt)" },
+    "p1y": { "type": "number", "default": 228, "description": "Left point Y (pt)" },
+    "p2x": { "type": "number", "default": 200, "description": "Apex X (pt)" },
+    "p2y": { "type": "number", "default": 208, "description": "Apex Y (pt)" },
+    "p3x": { "type": "number", "default": 212, "description": "Right point X (pt)" },
+    "p3y": { "type": "number", "default": 228, "description": "Right point Y (pt)" },
+    "strokeWidth": { "type": "number", "default": 4, "description": "Stroke width (pt)" }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "polyline",
+        "id": "chevron-up-shape",
+        "closed": false,
+        "points": [
+          ["{{p1x}}", "{{p1y}}"],
+          ["{{p2x}}", "{{p2y}}"],
+          ["{{p3x}}", "{{p3y}}"]
+        ]
+      }
+    },
+    {
+      "task": "style_set_stroke",
+      "params": { "r": 51, "g": 102, "b": 153, "width": "{{strokeWidth}}" },
+      "targets": { "type": "id", "ids": ["chevron-up-shape"] }
+    },
+    {
+      "task": "assert_exists",
+      "params": { "ids": ["chevron-up-shape"] }
+    }
+  ]
+}

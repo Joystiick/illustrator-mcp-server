@@ -1,0 +1,131 @@
+{
+  "id": "building_icon",
+  "title": "Building Icon",
+  "description": "Office tower — facade with window grid",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    },
+    "half": {
+      "type": "number",
+      "default": 24,
+      "description": "Horizontal center (size ÷ 2)"
+    },
+    "top": {
+      "type": "number",
+      "default": 8,
+      "description": "Roofline Y"
+    },
+    "bottom": {
+      "type": "number",
+      "default": 42,
+      "description": "Ground Y"
+    },
+    "facadeW": {
+      "type": "number",
+      "default": 24,
+      "description": "Facade width"
+    },
+    "facadeX": {
+      "type": "number",
+      "default": 12,
+      "description": "Facade left X"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "building_icon_facade",
+        "x": "{{facadeX}}",
+        "y": "{{top}}",
+        "width": "{{facadeW}}",
+        "height": 34,
+        "fill": { "r": 51, "g": 65, "b": 85 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "building_icon_win1",
+        "x": 16,
+        "y": 14,
+        "width": 6,
+        "height": 6,
+        "fill": { "r": 147, "g": 197, "b": 253 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "building_icon_win2",
+        "x": 26,
+        "y": 14,
+        "width": 6,
+        "height": 6,
+        "fill": { "r": 147, "g": 197, "b": 253 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "building_icon_win3",
+        "x": 16,
+        "y": 24,
+        "width": 6,
+        "height": 6,
+        "fill": { "r": 147, "g": 197, "b": 253 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "building_icon_win4",
+        "x": 26,
+        "y": 24,
+        "width": 6,
+        "height": 6,
+        "fill": { "r": 147, "g": 197, "b": 253 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "building_icon_door",
+        "x": 20,
+        "y": 34,
+        "width": 8,
+        "height": 8,
+        "fill": { "r": 203, "g": 213, "b": 225 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": [
+          "building_icon_facade",
+          "building_icon_win1",
+          "building_icon_win2",
+          "building_icon_win3",
+          "building_icon_win4",
+          "building_icon_door"
+        ]
+      }
+    }
+  ]
+}

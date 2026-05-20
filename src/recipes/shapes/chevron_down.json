@@ -1,0 +1,81 @@
+{
+  "id": "chevron_down",
+  "title": "Chevron down",
+  "description": "Down-pointing chevron polyline with stroke",
+  "params": {
+    "p1x": {
+      "type": "number",
+      "default": 88,
+      "description": "Left wing X"
+    },
+    "p1y": {
+      "type": "number",
+      "default": 92,
+      "description": "Left wing Y"
+    },
+    "p2x": {
+      "type": "number",
+      "default": 100,
+      "description": "Apex X"
+    },
+    "p2y": {
+      "type": "number",
+      "default": 118,
+      "description": "Apex Y"
+    },
+    "p3x": {
+      "type": "number",
+      "default": 112,
+      "description": "Right wing X"
+    },
+    "p3y": {
+      "type": "number",
+      "default": 92,
+      "description": "Right wing Y"
+    },
+    "strokeWidth": {
+      "type": "number",
+      "default": 2,
+      "description": "Stroke width in points"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "polyline",
+        "id": "chevron-down",
+        "closed": false,
+        "noFill": true,
+        "points": [
+          ["{{p1x}}", "{{p1y}}"],
+          ["{{p2x}}", "{{p2y}}"],
+          ["{{p3x}}", "{{p3y}}"]
+        ]
+      },
+      "targets": {
+        "type": "document"
+      }
+    },
+    {
+      "task": "style_set_stroke",
+      "targets": {
+        "type": "id",
+        "ids": ["chevron-down"]
+      },
+      "params": {
+        "r": 51,
+        "g": 51,
+        "b": 51,
+        "width": "{{strokeWidth}}"
+      }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["chevron-down"]
+      }
+    }
+  ]
+}

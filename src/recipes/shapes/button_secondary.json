@@ -1,0 +1,42 @@
+{
+  "id": "button_secondary",
+  "title": "Button Secondary",
+  "description": "Outlined secondary button with light fill",
+  "params": {
+    "x": { "type": "number", "default": 0, "description": "Left edge (pt)" },
+    "y": { "type": "number", "default": 0, "description": "Top edge (pt)" },
+    "width": { "type": "number", "default": 120, "description": "Button width (pt)" },
+    "height": { "type": "number", "default": 40, "description": "Button height (pt)" },
+    "cornerRadius": { "type": "number", "default": 8, "description": "Corner radius (pt)" }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "btn_secondary_bg",
+        "x": "{{x}}",
+        "y": "{{y}}",
+        "width": "{{width}}",
+        "height": "{{height}}",
+        "cornerRadius": "{{cornerRadius}}"
+      }
+    },
+    {
+      "task": "style_set_fill",
+      "params": { "r": 255, "g": 255, "b": 255 },
+      "targets": { "type": "id", "ids": ["btn_secondary_bg"] }
+    },
+    {
+      "task": "style_set_stroke",
+      "params": { "r": 148, "g": 163, "b": 184, "width": 1.5 },
+      "targets": { "type": "id", "ids": ["btn_secondary_bg"] }
+    },
+    {
+      "task": "assert_exists",
+      "params": {
+        "ids": ["btn_secondary_bg"]
+      }
+    }
+  ]
+}

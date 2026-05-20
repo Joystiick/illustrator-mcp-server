@@ -1,0 +1,62 @@
+{
+  "id": "avatar_square",
+  "title": "Avatar Square",
+  "description": "Rounded-square avatar placeholder: frame, head, and shoulders silhouette.",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Bounding box size in points"
+    },
+    "cx": {
+      "type": "number",
+      "default": 24,
+      "description": "Horizontal center (size / 2 at default)"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "avatar_square-frame",
+        "closed": true,
+        "points": [[6, 0], [42, 0], [48, 6], [48, 42], [42, 48], [6, 48], [0, 42], [0, 6]],
+        "fill": { "r": 203, "g": 213, "b": 225 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "avatar_square-head",
+        "cx": "{{cx}}",
+        "cy": 17,
+        "width": 16,
+        "height": 16,
+        "fill": { "r": 100, "g": 116, "b": 139 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "avatar_square-shoulders",
+        "closed": true,
+        "points": [[10, 30], [24, 44], [38, 30]],
+        "smooth": true,
+        "fill": { "r": 100, "g": 116, "b": 139 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["avatar_square-frame", "avatar_square-head", "avatar_square-shoulders"]
+      }
+    }
+  ]
+}

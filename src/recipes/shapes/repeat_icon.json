@@ -1,0 +1,55 @@
+{
+  "id": "repeat_icon",
+  "title": "Repeat Icon",
+  "description": "Circular repeat arrow (arc polyline with arrowhead)",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    },
+    "strokeWidth": {
+      "type": "number",
+      "default": 2.5,
+      "description": "Arc stroke width"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "polyline",
+        "id": "repeat_icon_arc",
+        "closed": false,
+        "noFill": true,
+        "smooth": true,
+        "points": [
+          [34, 28],
+          [34, 16],
+          [24, 10],
+          [14, 16],
+          [14, 28]
+        ],
+        "stroke": { "r": 30, "g": 41, "b": 59, "width": "{{strokeWidth}}" }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "repeat_icon_arrowhead",
+        "closed": true,
+        "points": [[10, 24], [16, 20], [16, 28]],
+        "fill": { "r": 30, "g": 41, "b": 59 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": { "ids": ["repeat_icon_arc", "repeat_icon_arrowhead"] }
+    }
+  ]
+}

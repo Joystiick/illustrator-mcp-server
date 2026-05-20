@@ -1,0 +1,114 @@
+{
+  "id": "breadcrumb",
+  "title": "Breadcrumb",
+  "description": "Breadcrumb trail with pill segments and chevron separators",
+  "params": {
+    "x": { "type": "number", "default": 0, "description": "First crumb left (pt)" },
+    "y": { "type": "number", "default": 0, "description": "Crumb top (pt)" },
+    "crumbW": { "type": "number", "default": 72, "description": "Crumb width (pt)" },
+    "crumbH": { "type": "number", "default": 28, "description": "Crumb height (pt)" },
+    "gap": { "type": "number", "default": 28, "description": "Spacing between crumbs (pt)" },
+    "chev1X": { "type": "number", "default": 76, "description": "First chevron X (pt)" },
+    "chev2X": { "type": "number", "default": 176, "description": "Second chevron X (pt)" },
+    "chevY": { "type": "number", "default": 14, "description": "Chevron center Y (pt)" }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "breadcrumb_crumb_1",
+        "x": "{{x}}",
+        "y": "{{y}}",
+        "width": "{{crumbW}}",
+        "height": "{{crumbH}}",
+        "cornerRadius": 6
+      }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "breadcrumb_crumb_2",
+        "x": 104,
+        "y": "{{y}}",
+        "width": "{{crumbW}}",
+        "height": "{{crumbH}}",
+        "cornerRadius": 6
+      }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "breadcrumb_crumb_3",
+        "x": 204,
+        "y": "{{y}}",
+        "width": "{{crumbW}}",
+        "height": "{{crumbH}}",
+        "cornerRadius": 6
+      }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "breadcrumb_chev_1",
+        "points": [
+          ["{{chev1X}}", 8],
+          [84, "{{chevY}}"],
+          ["{{chev1X}}", 20]
+        ],
+        "closed": false
+      }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "breadcrumb_chev_2",
+        "points": [
+          ["{{chev2X}}", 8],
+          [184, "{{chevY}}"],
+          ["{{chev2X}}", 20]
+        ],
+        "closed": false
+      }
+    },
+    {
+      "task": "style_set_fill",
+      "params": { "r": 241, "g": 245, "b": 249 },
+      "targets": { "type": "id", "ids": ["breadcrumb_crumb_1", "breadcrumb_crumb_2"] }
+    },
+    {
+      "task": "style_set_fill",
+      "params": { "r": 219, "g": 234, "b": 254 },
+      "targets": { "type": "id", "ids": ["breadcrumb_crumb_3"] }
+    },
+    {
+      "task": "style_set_stroke",
+      "params": { "r": 203, "g": 213, "b": 225, "width": 1 },
+      "targets": {
+        "type": "id",
+        "ids": ["breadcrumb_crumb_1", "breadcrumb_crumb_2", "breadcrumb_crumb_3"]
+      }
+    },
+    {
+      "task": "style_set_stroke",
+      "params": { "r": 148, "g": 163, "b": 184, "width": 1.25 },
+      "targets": { "type": "id", "ids": ["breadcrumb_chev_1", "breadcrumb_chev_2"] }
+    },
+    {
+      "task": "assert_exists",
+      "params": {
+        "ids": [
+          "breadcrumb_crumb_1",
+          "breadcrumb_crumb_2",
+          "breadcrumb_crumb_3",
+          "breadcrumb_chev_1",
+          "breadcrumb_chev_2"
+        ]
+      }
+    }
+  ]
+}

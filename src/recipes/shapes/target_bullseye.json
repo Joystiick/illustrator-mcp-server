@@ -1,0 +1,69 @@
+{
+  "id": "target_bullseye",
+  "title": "Target Bullseye",
+  "description": "Concentric target rings with center dot",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Bounding box size in points"
+    },
+    "half": {
+      "type": "number",
+      "default": 24,
+      "description": "Center (size ÷ 2)"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "target_bullseye_outer",
+        "cx": "{{half}}",
+        "cy": "{{half}}",
+        "width": 44,
+        "height": 44,
+        "noFill": true,
+        "stroke": { "r": 51, "g": 65, "b": 85 },
+        "strokeWidth": 2.5
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "target_bullseye_mid",
+        "cx": "{{half}}",
+        "cy": "{{half}}",
+        "width": 28,
+        "height": 28,
+        "noFill": true,
+        "stroke": { "r": 51, "g": 65, "b": 85 },
+        "strokeWidth": 2
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "target_bullseye_center",
+        "cx": "{{half}}",
+        "cy": "{{half}}",
+        "width": 10,
+        "height": 10,
+        "fill": { "r": 239, "g": 68, "b": 68 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["target_bullseye_outer", "target_bullseye_mid", "target_bullseye_center"]
+      }
+    }
+  ]
+}

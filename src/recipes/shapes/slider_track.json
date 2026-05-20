@@ -1,0 +1,50 @@
+{
+  "id": "slider_track",
+  "title": "Slider track",
+  "description": "Rounded horizontal slider rail",
+  "params": {
+    "x": {
+      "type": "number",
+      "default": 80,
+      "description": "Left edge (document)"
+    },
+    "y": {
+      "type": "number",
+      "default": 200,
+      "description": "Top edge (document)"
+    },
+    "w": {
+      "type": "number",
+      "default": 200,
+      "description": "Track width"
+    },
+    "h": {
+      "type": "number",
+      "default": 4,
+      "description": "Track height"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "slider-track",
+        "x": "{{x}}",
+        "y": "{{y}}",
+        "width": "{{w}}",
+        "height": "{{h}}",
+        "cornerRadius": 2,
+        "fill": {
+          "r": 209,
+          "g": 213,
+          "b": 219
+        },
+        "noStroke": true
+      },
+      "targets": {
+        "type": "document"
+      }
+    }
+  ]
+}

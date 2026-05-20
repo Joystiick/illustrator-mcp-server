@@ -1,0 +1,109 @@
+{
+  "id": "globe_icon",
+  "title": "Globe Icon",
+  "description": "Earth globe — circle with meridian ellipse and latitude lines",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    },
+    "half": {
+      "type": "number",
+      "default": 24,
+      "description": "Center (size ÷ 2)"
+    },
+    "diameter": {
+      "type": "number",
+      "default": 40,
+      "description": "Sphere diameter (size − 8)"
+    },
+    "meridianW": {
+      "type": "number",
+      "default": 14,
+      "description": "Meridian ellipse width"
+    },
+    "pad": {
+      "type": "number",
+      "default": 4,
+      "description": "Inset from box edge"
+    },
+    "outer": {
+      "type": "number",
+      "default": 44,
+      "description": "Right/bottom grid line (size − pad)"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "globe_icon_sphere",
+        "cx": "{{half}}",
+        "cy": "{{half}}",
+        "width": "{{diameter}}",
+        "height": "{{diameter}}",
+        "fill": { "r": 37, "g": 99, "b": 235 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "globe_icon_meridian",
+        "cx": "{{half}}",
+        "cy": "{{half}}",
+        "width": "{{meridianW}}",
+        "height": "{{diameter}}",
+        "noFill": true,
+        "stroke": { "r": 255, "g": 255, "b": 255 },
+        "strokeWidth": 2
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "globe_icon_equator",
+        "x1": "{{pad}}",
+        "y1": "{{half}}",
+        "x2": "{{outer}}",
+        "y2": "{{half}}",
+        "stroke": { "r": 255, "g": 255, "b": 255 },
+        "strokeWidth": 2,
+        "noFill": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "globe_icon_axis",
+        "x1": "{{half}}",
+        "y1": "{{pad}}",
+        "x2": "{{half}}",
+        "y2": "{{outer}}",
+        "stroke": { "r": 255, "g": 255, "b": 255 },
+        "strokeWidth": 2,
+        "noFill": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": [
+          "globe_icon_sphere",
+          "globe_icon_meridian",
+          "globe_icon_equator",
+          "globe_icon_axis"
+        ]
+      }
+    }
+  ]
+}

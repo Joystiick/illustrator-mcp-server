@@ -1,0 +1,32 @@
+{
+  "id": "bookmark_icon",
+  "title": "Bookmark Icon",
+  "description": "Bookmark ribbon with notched bottom",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Bounding box size in points"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "bookmark_icon_shape",
+        "closed": true,
+        "points": [[12, 8], [36, 8], [36, 40], [24, 32], [12, 40]],
+        "fill": { "r": 59, "g": 130, "b": 246 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["bookmark_icon_shape"]
+      }
+    }
+  ]
+}

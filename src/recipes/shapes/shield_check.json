@@ -1,0 +1,66 @@
+{
+  "id": "shield_check",
+  "title": "Shield Check",
+  "description": "Security shield with checkmark (verified / protected)",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    },
+    "half": {
+      "type": "number",
+      "default": 24,
+      "description": "Horizontal center (size ÷ 2)"
+    },
+    "pad": {
+      "type": "number",
+      "default": 6,
+      "description": "Inset from edges"
+    },
+    "base": {
+      "type": "number",
+      "default": 42,
+      "description": "Shield tip Y (size − pad)"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "shield_check_body",
+        "closed": true,
+        "points": [
+          ["{{half}}", 8],
+          ["{{pad}}", 14],
+          [10, 30],
+          ["{{half}}", "{{base}}"],
+          [38, 30],
+          [42, 14]
+        ],
+        "fill": { "r": 34, "g": 197, "b": 94 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "polyline",
+        "id": "shield_check_mark",
+        "points": [[17, 25], [22, 30], [31, 19]],
+        "closed": false,
+        "noFill": true,
+        "stroke": { "r": 255, "g": 255, "b": 255, "width": 3 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["shield_check_body", "shield_check_mark"]
+      }
+    }
+  ]
+}

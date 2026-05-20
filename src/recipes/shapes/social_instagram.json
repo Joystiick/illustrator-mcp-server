@@ -1,0 +1,85 @@
+{
+  "id": "social_instagram",
+  "title": "Social Instagram",
+  "description": "Instagram camera icon — rounded square, lens circle, viewfinder dot",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    },
+    "pad": {
+      "type": "number",
+      "default": 4,
+      "description": "Outer frame inset"
+    },
+    "half": {
+      "type": "number",
+      "default": 24,
+      "description": "Center (size ÷ 2)"
+    },
+    "frame": {
+      "type": "number",
+      "default": 40,
+      "description": "Outer frame size (size − 2×pad)"
+    },
+    "lens": {
+      "type": "number",
+      "default": 22,
+      "description": "Lens circle diameter"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "social_instagram_frame",
+        "x": "{{pad}}",
+        "y": "{{pad}}",
+        "width": "{{frame}}",
+        "height": "{{frame}}",
+        "cornerRadius": 10,
+        "fill": { "r": 225, "g": 48, "b": 108 },
+        "stroke": { "r": 255, "g": 255, "b": 255 },
+        "strokeWidth": 2
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "social_instagram_lens",
+        "cx": "{{half}}",
+        "cy": "{{half}}",
+        "width": "{{lens}}",
+        "height": "{{lens}}",
+        "noFill": true,
+        "stroke": { "r": 255, "g": 255, "b": 255 },
+        "strokeWidth": 2
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "social_instagram_dot",
+        "cx": 34,
+        "cy": 14,
+        "width": 6,
+        "height": 6,
+        "fill": { "r": 255, "g": 255, "b": 255 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["social_instagram_frame", "social_instagram_lens", "social_instagram_dot"]
+      }
+    }
+  ]
+}

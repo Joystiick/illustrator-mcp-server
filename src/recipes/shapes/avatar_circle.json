@@ -1,0 +1,64 @@
+{
+  "id": "avatar_circle",
+  "title": "Avatar Circle",
+  "description": "Circular avatar placeholder: background disc, head, and shoulders silhouette.",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Bounding box size in points"
+    },
+    "cx": {
+      "type": "number",
+      "default": 24,
+      "description": "Horizontal center (size / 2 at default)"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "avatar_circle-bg",
+        "x": 0,
+        "y": 0,
+        "width": "{{size}}",
+        "height": "{{size}}",
+        "fill": { "r": 203, "g": 213, "b": 225 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "avatar_circle-head",
+        "cx": "{{cx}}",
+        "cy": 17,
+        "width": 16,
+        "height": 16,
+        "fill": { "r": 100, "g": 116, "b": 139 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "avatar_circle-shoulders",
+        "closed": true,
+        "points": [[10, 30], [24, 44], [38, 30]],
+        "smooth": true,
+        "fill": { "r": 100, "g": 116, "b": 139 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["avatar_circle-bg", "avatar_circle-head", "avatar_circle-shoulders"]
+      }
+    }
+  ]
+}

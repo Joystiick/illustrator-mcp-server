@@ -1,0 +1,138 @@
+{
+  "id": "shadow_card",
+  "title": "Shadow card",
+  "description": "UI card with offset drop shadow and rounded corners",
+  "params": {
+    "x": {
+      "type": "number",
+      "default": 100,
+      "description": "Card top-left X"
+    },
+    "y": {
+      "type": "number",
+      "default": 100,
+      "description": "Card top-left Y"
+    },
+    "w": {
+      "type": "number",
+      "default": 200,
+      "description": "Card width"
+    },
+    "h": {
+      "type": "number",
+      "default": 120,
+      "description": "Card height"
+    },
+    "shadowDx": {
+      "type": "number",
+      "default": 6,
+      "description": "Shadow offset X"
+    },
+    "shadowDy": {
+      "type": "number",
+      "default": 6,
+      "description": "Shadow offset Y"
+    },
+    "cornerRadius": {
+      "type": "number",
+      "default": 12,
+      "description": "Corner radius"
+    },
+    "shadowX": {
+      "type": "number",
+      "default": 106,
+      "description": "Shadow top-left X (x + shadowDx)"
+    },
+    "shadowY": {
+      "type": "number",
+      "default": 106,
+      "description": "Shadow top-left Y (y + shadowDy)"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "card-shadow",
+        "x": "{{shadowX}}",
+        "y": "{{shadowY}}",
+        "width": "{{w}}",
+        "height": "{{h}}",
+        "cornerRadius": "{{cornerRadius}}"
+      },
+      "targets": {
+        "type": "document"
+      }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "card-surface",
+        "x": "{{x}}",
+        "y": "{{y}}",
+        "width": "{{w}}",
+        "height": "{{h}}",
+        "cornerRadius": "{{cornerRadius}}"
+      },
+      "targets": {
+        "type": "document"
+      }
+    },
+    {
+      "task": "style_set_fill",
+      "targets": {
+        "type": "id",
+        "ids": ["card-shadow"]
+      },
+      "params": {
+        "r": 203,
+        "g": 213,
+        "b": 225
+      }
+    },
+    {
+      "task": "style_set_opacity",
+      "targets": {
+        "type": "id",
+        "ids": ["card-shadow"]
+      },
+      "params": {
+        "opacity": 55
+      }
+    },
+    {
+      "task": "style_set_fill",
+      "targets": {
+        "type": "id",
+        "ids": ["card-surface"]
+      },
+      "params": {
+        "r": 255,
+        "g": 255,
+        "b": 255
+      }
+    },
+    {
+      "task": "style_set_stroke",
+      "targets": {
+        "type": "id",
+        "ids": ["card-surface"]
+      },
+      "params": {
+        "r": 226,
+        "g": 232,
+        "b": 240,
+        "width": 1
+      }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["card-shadow", "card-surface"]
+      }
+    }
+  ]
+}

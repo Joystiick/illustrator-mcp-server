@@ -1,0 +1,63 @@
+{
+  "id": "logo_shield",
+  "title": "Logo Shield",
+  "description": "Shield emblem path with inner highlight",
+  "params": {
+    "size": { "type": "number", "default": 48, "description": "Bounding box (pt)" },
+    "half": { "type": "number", "default": 24, "description": "Horizontal center" },
+    "topY": { "type": "number", "default": 6, "description": "Shield top Y" },
+    "bottomY": { "type": "number", "default": 42, "description": "Shield tip Y" },
+    "sideX": { "type": "number", "default": 8, "description": "Side shoulder X" },
+    "rightX": { "type": "number", "default": 40, "description": "Right shoulder X" },
+    "shoulderY": { "type": "number", "default": 14, "description": "Shoulder Y" }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "logo_shield_outer",
+        "closed": true,
+        "points": [
+          ["{{half}}", "{{topY}}"],
+          ["{{rightX}}", "{{shoulderY}}"],
+          ["{{half}}", "{{bottomY}}"],
+          ["{{sideX}}", "{{shoulderY}}"]
+        ],
+        "fill": { "r": 37, "g": 99, "b": 235 },
+        "stroke": { "r": 30, "g": 64, "b": 175 },
+        "strokeWidth": 1.5
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "logo_shield_highlight",
+        "closed": true,
+        "points": [
+          [24, 12],
+          [32, 17],
+          [24, 30],
+          [16, 17]
+        ],
+        "fill": { "r": 96, "g": 165, "b": 250 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "style_set_opacity",
+      "params": { "opacity": 70 },
+      "targets": { "type": "id", "ids": ["logo_shield_highlight"] }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["logo_shield_outer", "logo_shield_highlight"]
+      }
+    }
+  ]
+}

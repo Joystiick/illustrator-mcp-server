@@ -1,0 +1,150 @@
+{
+  "id": "diagram_arrow_bidirectional",
+  "title": "Diagram Arrow Bidirectional",
+  "description": "Double-headed block arrow (filled path)",
+  "params": {
+    "xLeft": {
+      "type": "number",
+      "default": 60,
+      "description": "Left tip X"
+    },
+    "xRight": {
+      "type": "number",
+      "default": 180,
+      "description": "Right tip X"
+    },
+    "yTop": {
+      "type": "number",
+      "default": 94,
+      "description": "Shaft top Y"
+    },
+    "yBottom": {
+      "type": "number",
+      "default": 106,
+      "description": "Shaft bottom Y"
+    },
+    "yMid": {
+      "type": "number",
+      "default": 100,
+      "description": "Center Y"
+    },
+    "inset": {
+      "type": "number",
+      "default": 30,
+      "description": "Head inset from tip along shaft"
+    },
+    "headTop": {
+      "type": "number",
+      "default": 88,
+      "description": "Head flare top Y"
+    },
+    "headBottom": {
+      "type": "number",
+      "default": 112,
+      "description": "Head flare bottom Y"
+    },
+    "shaftLeft": {
+      "type": "number",
+      "default": 90,
+      "description": "Left shaft inner X"
+    },
+    "shaftRight": {
+      "type": "number",
+      "default": 150,
+      "description": "Right shaft inner X"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "polyline",
+        "id": "diagram-arrow-bidirectional",
+        "closed": true,
+        "points": [
+          [
+            "{{xLeft}}",
+            "{{yMid}}"
+          ],
+          [
+            "{{shaftLeft}}",
+            "{{headTop}}"
+          ],
+          [
+            "{{shaftLeft}}",
+            "{{yTop}}"
+          ],
+          [
+            "{{shaftRight}}",
+            "{{yTop}}"
+          ],
+          [
+            "{{shaftRight}}",
+            "{{headTop}}"
+          ],
+          [
+            "{{xRight}}",
+            "{{yMid}}"
+          ],
+          [
+            "{{shaftRight}}",
+            "{{headBottom}}"
+          ],
+          [
+            "{{shaftRight}}",
+            "{{yBottom}}"
+          ],
+          [
+            "{{shaftLeft}}",
+            "{{yBottom}}"
+          ],
+          [
+            "{{shaftLeft}}",
+            "{{headBottom}}"
+          ]
+        ]
+      },
+      "targets": {
+        "type": "document"
+      }
+    },
+    {
+      "task": "style_set_fill",
+      "params": {
+        "r": 64,
+        "g": 64,
+        "b": 64
+      },
+      "targets": {
+        "type": "id",
+        "ids": [
+          "diagram-arrow-bidirectional"
+        ]
+      }
+    },
+    {
+      "task": "style_set_stroke",
+      "params": {
+        "r": 40,
+        "g": 40,
+        "b": 40,
+        "width": 1
+      },
+      "targets": {
+        "type": "id",
+        "ids": [
+          "diagram-arrow-bidirectional"
+        ]
+      }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": [
+          "diagram-arrow-bidirectional"
+        ]
+      }
+    }
+  ]
+}

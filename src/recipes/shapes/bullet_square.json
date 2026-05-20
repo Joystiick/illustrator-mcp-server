@@ -1,0 +1,44 @@
+{
+  "id": "bullet_square",
+  "title": "Square bullet",
+  "description": "Filled square list marker",
+  "params": {
+    "cx": {
+      "type": "number",
+      "default": 100,
+      "description": "Center X (document)"
+    },
+    "cy": {
+      "type": "number",
+      "default": 150,
+      "description": "Center Y (document)"
+    },
+    "size": {
+      "type": "number",
+      "default": 8,
+      "description": "Bullet side length"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "bullet-square",
+        "cx": "{{cx}}",
+        "cy": "{{cy}}",
+        "width": "{{size}}",
+        "height": "{{size}}",
+        "fill": {
+          "r": 31,
+          "g": 41,
+          "b": 55
+        },
+        "noStroke": true
+      },
+      "targets": {
+        "type": "document"
+      }
+    }
+  ]
+}

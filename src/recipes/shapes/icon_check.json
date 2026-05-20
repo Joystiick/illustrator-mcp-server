@@ -1,0 +1,34 @@
+{
+  "id": "icon_check",
+  "title": "Icon Check",
+  "description": "Checkmark icon: angled stroke path.",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Bounding box size in points"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "icon_check-mark",
+        "closed": false,
+        "points": [[9, 25], [19, 36], [39, 12]],
+        "noFill": true,
+        "stroke": { "r": 51, "g": 65, "b": 85 },
+        "strokeWidth": 4
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["icon_check-mark"]
+      }
+    }
+  ]
+}

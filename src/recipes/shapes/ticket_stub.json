@@ -1,0 +1,103 @@
+{
+  "id": "ticket_stub",
+  "title": "Ticket Stub",
+  "description": "Horizontal event ticket with perforated edge notches",
+  "params": {
+    "size": { "type": "number", "default": 48, "description": "Bounding box (pt)" },
+    "bodyX": { "type": "number", "default": 4, "description": "Ticket body left" },
+    "bodyY": { "type": "number", "default": 12, "description": "Ticket body top" },
+    "bodyW": { "type": "number", "default": 40, "description": "Ticket body width" },
+    "bodyH": { "type": "number", "default": 24, "description": "Ticket body height" },
+    "notchY1": { "type": "number", "default": 18, "description": "First notch center Y" },
+    "notchY2": { "type": "number", "default": 24, "description": "Second notch center Y" },
+    "notchY3": { "type": "number", "default": 30, "description": "Third notch center Y" },
+    "stubX": { "type": "number", "default": 14, "description": "Stub divider X" }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "ticket_stub_body",
+        "x": "{{bodyX}}",
+        "y": "{{bodyY}}",
+        "width": "{{bodyW}}",
+        "height": "{{bodyH}}",
+        "cornerRadius": 3,
+        "fill": { "r": 254, "g": 243, "b": 199 },
+        "stroke": { "r": 180, "g": 83, "b": 9 },
+        "strokeWidth": 1.5
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "ticket_stub_divider",
+        "x1": "{{stubX}}",
+        "y1": "{{bodyY}}",
+        "x2": "{{stubX}}",
+        "y2": 36,
+        "noFill": true,
+        "stroke": { "r": 217, "g": 119, "b": 6, "width": 1 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "ticket_stub_notch1",
+        "cx": 2,
+        "cy": "{{notchY1}}",
+        "width": 6,
+        "height": 6,
+        "fill": { "r": 255, "g": 255, "b": 255 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "ticket_stub_notch2",
+        "cx": 2,
+        "cy": "{{notchY2}}",
+        "width": 6,
+        "height": 6,
+        "fill": { "r": 255, "g": 255, "b": 255 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "ticket_stub_notch3",
+        "cx": 2,
+        "cy": "{{notchY3}}",
+        "width": 6,
+        "height": 6,
+        "fill": { "r": 255, "g": 255, "b": 255 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": [
+          "ticket_stub_body",
+          "ticket_stub_divider",
+          "ticket_stub_notch1",
+          "ticket_stub_notch2",
+          "ticket_stub_notch3"
+        ]
+      }
+    }
+  ]
+}

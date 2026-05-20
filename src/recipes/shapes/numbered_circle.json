@@ -1,0 +1,62 @@
+{
+  "id": "numbered_circle",
+  "title": "Numbered circle",
+  "description": "Filled circle with centered step number",
+  "params": {
+    "cx": {
+      "type": "number",
+      "default": 120,
+      "description": "Center X (document)"
+    },
+    "cy": {
+      "type": "number",
+      "default": 150,
+      "description": "Center Y (document)"
+    },
+    "diameter": {
+      "type": "number",
+      "default": 28,
+      "description": "Circle diameter"
+    },
+    "label": {
+      "type": "string",
+      "default": "1",
+      "description": "Number or label inside circle"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "numbered-circle-bg",
+        "cx": "{{cx}}",
+        "cy": "{{cy}}",
+        "width": "{{diameter}}",
+        "height": "{{diameter}}",
+        "fill": {
+          "r": 59,
+          "g": 130,
+          "b": 246
+        },
+        "noStroke": true
+      },
+      "targets": {
+        "type": "document"
+      }
+    },
+    {
+      "task": "text_create",
+      "params": {
+        "id": "numbered-circle-label",
+        "contents": "{{label}}",
+        "x": "{{cx}}",
+        "y": "{{cy}}",
+        "fontSize": 12
+      },
+      "targets": {
+        "type": "document"
+      }
+    }
+  ]
+}

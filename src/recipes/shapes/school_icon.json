@@ -1,0 +1,131 @@
+{
+  "id": "school_icon",
+  "title": "School Icon",
+  "description": "Schoolhouse — body, roof, clock face, and flag",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    },
+    "half": {
+      "type": "number",
+      "default": 24,
+      "description": "Horizontal center (size ÷ 2)"
+    },
+    "eaveY": {
+      "type": "number",
+      "default": 22,
+      "description": "Roof eave Y"
+    },
+    "groundY": {
+      "type": "number",
+      "default": 42,
+      "description": "Ground Y"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "school_icon_roof",
+        "closed": true,
+        "points": [
+          ["{{half}}", 8],
+          [40, "{{eaveY}}"],
+          [8, "{{eaveY}}"]
+        ],
+        "fill": { "r": 180, "g": 83, "b": 9 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "school_icon_body",
+        "x": 10,
+        "y": "{{eaveY}}",
+        "width": 28,
+        "height": 20,
+        "fill": { "r": 254, "g": 243, "b": 199 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "school_icon_clock",
+        "cx": "{{half}}",
+        "cy": 30,
+        "width": 12,
+        "height": 12,
+        "fill": { "r": 255, "g": 255, "b": 255 },
+        "stroke": { "r": 51, "g": 65, "b": 85 },
+        "strokeWidth": 1.5
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "school_icon_clock_hand",
+        "x1": "{{half}}",
+        "y1": 30,
+        "x2": "{{half}}",
+        "y2": 26,
+        "stroke": { "r": 51, "g": 65, "b": 85 },
+        "strokeWidth": 1.5,
+        "noFill": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "school_icon_flagpole",
+        "x1": 38,
+        "y1": 12,
+        "x2": 38,
+        "y2": "{{eaveY}}",
+        "stroke": { "r": 51, "g": 65, "b": 85 },
+        "strokeWidth": 2,
+        "noFill": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "school_icon_flag",
+        "closed": true,
+        "points": [
+          [38, 12],
+          [44, 14],
+          [38, 16]
+        ],
+        "fill": { "r": 239, "g": 68, "b": 68 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": [
+          "school_icon_roof",
+          "school_icon_body",
+          "school_icon_clock",
+          "school_icon_clock_hand",
+          "school_icon_flagpole",
+          "school_icon_flag"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "icon_plus",
+  "title": "Icon Plus",
+  "description": "Plus icon: horizontal and vertical stroke paths.",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Bounding box size in points"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "icon_plus-h",
+        "closed": false,
+        "points": [[14, 24], [34, 24]],
+        "noFill": true,
+        "stroke": { "r": 51, "g": 65, "b": 85 },
+        "strokeWidth": 3
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "icon_plus-v",
+        "closed": false,
+        "points": [[24, 14], [24, 34]],
+        "noFill": true,
+        "stroke": { "r": 51, "g": 65, "b": 85 },
+        "strokeWidth": 3
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["icon_plus-h", "icon_plus-v"]
+      }
+    }
+  ]
+}

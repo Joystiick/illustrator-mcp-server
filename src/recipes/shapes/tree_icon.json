@@ -1,0 +1,87 @@
+{
+  "id": "tree_icon",
+  "title": "Tree Icon",
+  "description": "Simple tree with trunk and triangular canopy",
+  "params": {
+    "size": { "type": "number", "default": 48, "description": "Bounding box (pt)" },
+    "half": { "type": "number", "default": 24, "description": "Horizontal center" },
+    "trunkW": { "type": "number", "default": 8, "description": "Trunk width" },
+    "trunkH": { "type": "number", "default": 14, "description": "Trunk height" },
+    "trunkX": { "type": "number", "default": 20, "description": "Trunk left" },
+    "trunkY": { "type": "number", "default": 32, "description": "Trunk top" },
+    "canopyBaseY": { "type": "number", "default": 32, "description": "Canopy base Y" }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "tree_icon_canopy",
+        "closed": true,
+        "points": [
+          [8, "{{canopyBaseY}}"],
+          ["{{half}}", 8],
+          [40, "{{canopyBaseY}}"]
+        ],
+        "fill": { "r": 34, "g": 197, "b": 94 },
+        "stroke": { "r": 22, "g": 163, "b": 74 },
+        "strokeWidth": 1
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "tree_icon_trunk",
+        "x": "{{trunkX}}",
+        "y": "{{trunkY}}",
+        "width": "{{trunkW}}",
+        "height": "{{trunkH}}",
+        "fill": { "r": 120, "g": 53, "b": 15 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "tree_icon_fruit_1",
+        "cx": 18,
+        "cy": 22,
+        "width": 4,
+        "height": 4,
+        "fill": { "r": 239, "g": 68, "b": 68 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "tree_icon_fruit_2",
+        "cx": 30,
+        "cy": 26,
+        "width": 4,
+        "height": 4,
+        "fill": { "r": 239, "g": 68, "b": 68 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": [
+          "tree_icon_canopy",
+          "tree_icon_trunk",
+          "tree_icon_fruit_1",
+          "tree_icon_fruit_2"
+        ]
+      }
+    }
+  ]
+}

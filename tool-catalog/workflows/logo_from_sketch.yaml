@@ -1,0 +1,14 @@
+id: logo_from_sketch
+title: Logo from sketch
+description: Place a sketch reference, trace to vectors, simplify, unite paths, and apply a fill via SOC.
+steps:
+  - tool: place_file
+    description: Place sketch on the active artboard (use file_path)
+  - tool: trace_selection
+    description: Image Trace the placed artwork to editable paths
+  - tool: simplify_path
+    description: Reduce path complexity after trace
+  - tool: path_boolean
+    description: Unite overlapping paths (operation unite)
+  - tool: style_set_fill
+    description: Apply brand fill via SOC style_set_fill or apply_style_batch

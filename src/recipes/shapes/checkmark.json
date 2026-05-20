@@ -1,0 +1,46 @@
+{
+  "id": "checkmark",
+  "title": "Checkmark",
+  "description": "Check polyline",
+  "params": {
+    "x": {
+      "type": "number",
+      "default": 150
+    },
+    "y": {
+      "type": "number",
+      "default": 150
+    },
+    "size": {
+      "type": "number",
+      "default": 40
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "polyline",
+        "id": "check-mark",
+        "points": [
+          [
+            "{{x}}",
+            "{{y}}"
+          ],
+          [
+            "{{x}}",
+            "{{y}}"
+          ],
+          [
+            "{{x}}",
+            "{{y}}"
+          ]
+        ],
+        "closed": false
+      },
+      "targets": {
+        "type": "document"
+      }
+    }
+  ]
+}

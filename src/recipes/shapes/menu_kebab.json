@@ -1,0 +1,95 @@
+{
+  "id": "menu_kebab",
+  "title": "Menu kebab",
+  "description": "Three vertical dots (overflow / kebab menu icon)",
+  "params": {
+    "cx": {
+      "type": "number",
+      "default": 116,
+      "description": "Center X of dots"
+    },
+    "cy1": {
+      "type": "number",
+      "default": 100,
+      "description": "Top dot center Y"
+    },
+    "cy2": {
+      "type": "number",
+      "default": 112,
+      "description": "Middle dot center Y"
+    },
+    "cy3": {
+      "type": "number",
+      "default": 124,
+      "description": "Bottom dot center Y"
+    },
+    "dot": {
+      "type": "number",
+      "default": 6,
+      "description": "Dot diameter"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "kebab-dot-1",
+        "x": "{{cx}}",
+        "y": "{{cy1}}",
+        "width": "{{dot}}",
+        "height": "{{dot}}"
+      },
+      "targets": {
+        "type": "document"
+      }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "kebab-dot-2",
+        "x": "{{cx}}",
+        "y": "{{cy2}}",
+        "width": "{{dot}}",
+        "height": "{{dot}}"
+      },
+      "targets": {
+        "type": "document"
+      }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "kebab-dot-3",
+        "x": "{{cx}}",
+        "y": "{{cy3}}",
+        "width": "{{dot}}",
+        "height": "{{dot}}"
+      },
+      "targets": {
+        "type": "document"
+      }
+    },
+    {
+      "task": "style_set_fill",
+      "targets": {
+        "type": "id",
+        "ids": ["kebab-dot-1", "kebab-dot-2", "kebab-dot-3"]
+      },
+      "params": {
+        "r": 51,
+        "g": 51,
+        "b": 51
+      }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["kebab-dot-1", "kebab-dot-2", "kebab-dot-3"]
+      }
+    }
+  ]
+}

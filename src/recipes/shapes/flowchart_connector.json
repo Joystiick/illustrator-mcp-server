@@ -1,0 +1,76 @@
+{
+  "id": "flowchart_connector",
+  "title": "Flowchart Connector",
+  "description": "Small circle connector node for flowchart off-page links",
+  "params": {
+    "cx": {
+      "type": "number",
+      "default": 100,
+      "description": "Center X"
+    },
+    "cy": {
+      "type": "number",
+      "default": 100,
+      "description": "Center Y"
+    },
+    "diameter": {
+      "type": "number",
+      "default": 24,
+      "description": "Circle diameter"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "flowchart-connector-dot",
+        "x": "{{cx}}",
+        "y": "{{cy}}",
+        "width": "{{diameter}}",
+        "height": "{{diameter}}"
+      },
+      "targets": {
+        "type": "document"
+      }
+    },
+    {
+      "task": "style_set_fill",
+      "params": {
+        "r": 255,
+        "g": 255,
+        "b": 255
+      },
+      "targets": {
+        "type": "id",
+        "ids": [
+          "flowchart-connector-dot"
+        ]
+      }
+    },
+    {
+      "task": "style_set_stroke",
+      "params": {
+        "r": 51,
+        "g": 102,
+        "b": 153,
+        "width": 2
+      },
+      "targets": {
+        "type": "id",
+        "ids": [
+          "flowchart-connector-dot"
+        ]
+      }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": [
+          "flowchart-connector-dot"
+        ]
+      }
+    }
+  ]
+}

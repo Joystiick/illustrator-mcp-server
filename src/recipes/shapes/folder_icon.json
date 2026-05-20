@@ -1,0 +1,89 @@
+{
+  "id": "folder_icon",
+  "title": "Folder Icon",
+  "description": "File folder with tab and body",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    },
+    "pad": {
+      "type": "number",
+      "default": 4,
+      "description": "Side inset"
+    },
+    "tabW": {
+      "type": "number",
+      "default": 18,
+      "description": "Tab width"
+    },
+    "tabH": {
+      "type": "number",
+      "default": 8,
+      "description": "Tab height"
+    },
+    "bodyH": {
+      "type": "number",
+      "default": 30,
+      "description": "Folder body height"
+    },
+    "bodyW": {
+      "type": "number",
+      "default": 40,
+      "description": "Folder body width"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "folder_body",
+        "x": "{{pad}}",
+        "y": 14,
+        "width": "{{bodyW}}",
+        "height": "{{bodyH}}",
+        "cornerRadius": 3,
+        "fill": { "r": 251, "g": 191, "b": 36 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "folder_tab",
+        "x": "{{pad}}",
+        "y": 8,
+        "width": "{{tabW}}",
+        "height": "{{tabH}}",
+        "cornerRadius": 2,
+        "fill": { "r": 245, "g": 158, "b": 11 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "folder_fold",
+        "x1": "{{pad}}",
+        "y1": 14,
+        "x2": 22,
+        "y2": 14,
+        "stroke": { "r": 217, "g": 119, "b": 6 },
+        "strokeWidth": 1,
+        "noFill": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["folder_body", "folder_tab", "folder_fold"]
+      }
+    }
+  ]
+}

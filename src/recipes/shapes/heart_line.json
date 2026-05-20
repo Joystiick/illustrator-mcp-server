@@ -1,0 +1,49 @@
+{
+  "id": "heart_line",
+  "title": "Heart Line",
+  "description": "Outlined heart icon (stroke only).",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Bounding box size in points"
+    },
+    "half": {
+      "type": "number",
+      "default": 24,
+      "description": "Horizontal center (size ÷ 2)"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "heart_line-shape",
+        "closed": true,
+        "smooth": true,
+        "points": [
+          ["{{half}}", 38],
+          [10, 22],
+          [10, 16],
+          [16, 10],
+          ["{{half}}", 16],
+          [32, 10],
+          [38, 16],
+          [38, 22]
+        ],
+        "noFill": true,
+        "stroke": { "r": 51, "g": 65, "b": 85 },
+        "strokeWidth": 3
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["heart_line-shape"]
+      }
+    }
+  ]
+}

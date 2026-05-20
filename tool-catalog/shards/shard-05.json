@@ -1,0 +1,504 @@
+{
+  "tools": [
+    {
+      "id": "export_preset_03",
+      "name": "export_preset_03",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export_document",
+      "description": "Export via export_document (preset 3). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_04",
+      "name": "export_preset_04",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export",
+      "description": "Export via export (preset 4). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_05",
+      "name": "export_preset_05",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export_pdf",
+      "description": "Export via export_pdf (preset 5). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_06",
+      "name": "export_preset_06",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export_document",
+      "description": "Export via export_document (preset 6). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_07",
+      "name": "export_preset_07",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export",
+      "description": "Export via export (preset 7). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_08",
+      "name": "export_preset_08",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export_pdf",
+      "description": "Export via export_pdf (preset 8). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_09",
+      "name": "export_preset_09",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export_document",
+      "description": "Export via export_document (preset 9). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_10",
+      "name": "export_preset_10",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export",
+      "description": "Export via export (preset 10). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_11",
+      "name": "export_preset_11",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export_pdf",
+      "description": "Export via export_pdf (preset 11). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_12",
+      "name": "export_preset_12",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export_document",
+      "description": "Export via export_document (preset 12). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_13",
+      "name": "export_preset_13",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export",
+      "description": "Export via export (preset 13). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_14",
+      "name": "export_preset_14",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export_pdf",
+      "description": "Export via export_pdf (preset 14). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_15",
+      "name": "export_preset_15",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export_document",
+      "description": "Export via export_document (preset 15). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_16",
+      "name": "export_preset_16",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export",
+      "description": "Export via export (preset 16). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_17",
+      "name": "export_preset_17",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export_pdf",
+      "description": "Export via export_pdf (preset 17). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_18",
+      "name": "export_preset_18",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export_document",
+      "description": "Export via export_document (preset 18). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_19",
+      "name": "export_preset_19",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export",
+      "description": "Export via export (preset 19). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_20",
+      "name": "export_preset_20",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export_pdf",
+      "description": "Export via export_pdf (preset 20). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_21",
+      "name": "export_preset_21",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export_document",
+      "description": "Export via export_document (preset 21). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_22",
+      "name": "export_preset_22",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export",
+      "description": "Export via export (preset 22). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_23",
+      "name": "export_preset_23",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export_pdf",
+      "description": "Export via export_pdf (preset 23). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_24",
+      "name": "export_preset_24",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export_document",
+      "description": "Export via export_document (preset 24). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_25",
+      "name": "export_preset_25",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export",
+      "description": "Export via export (preset 25). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "effect_apply_01",
+      "name": "effect_apply_01",
+      "tier": "full",
+      "category": "effect",
+      "impl": "jsx",
+      "jsx_template": "effect_apply_01.jsx.inc",
+      "description": "[STUB] Effect preset 1 — will map to style_set_opacity (100%) when appearance APIs ship. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "effect_apply_02",
+      "name": "effect_apply_02",
+      "tier": "full",
+      "category": "effect",
+      "impl": "jsx",
+      "jsx_template": "effect_apply_02.jsx.inc",
+      "description": "[STUB] Effect preset 2 — will map to style_set_opacity (95%) when appearance APIs ship. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "effect_apply_03",
+      "name": "effect_apply_03",
+      "tier": "full",
+      "category": "effect",
+      "impl": "jsx",
+      "jsx_template": "effect_apply_03.jsx.inc",
+      "description": "[STUB] Effect preset 3 — will map to style_set_opacity (90%) when appearance APIs ship. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "effect_apply_04",
+      "name": "effect_apply_04",
+      "tier": "full",
+      "category": "effect",
+      "impl": "jsx",
+      "jsx_template": "effect_apply_04.jsx.inc",
+      "description": "[STUB] Effect preset 4 — will map to style_set_opacity (85%) when appearance APIs ship. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "effect_apply_05",
+      "name": "effect_apply_05",
+      "tier": "full",
+      "category": "effect",
+      "impl": "jsx",
+      "jsx_template": "effect_apply_05.jsx.inc",
+      "description": "[STUB] Effect preset 5 — will map to style_set_opacity (80%) when appearance APIs ship. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "effect_apply_06",
+      "name": "effect_apply_06",
+      "tier": "full",
+      "category": "effect",
+      "impl": "jsx",
+      "jsx_template": "effect_apply_06.jsx.inc",
+      "description": "[STUB] Effect preset 6 — will map to style_set_opacity (75%) when appearance APIs ship. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "effect_apply_07",
+      "name": "effect_apply_07",
+      "tier": "full",
+      "category": "effect",
+      "impl": "jsx",
+      "jsx_template": "effect_apply_07.jsx.inc",
+      "description": "[STUB] Effect preset 7 — will map to style_set_opacity (70%) when appearance APIs ship. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "effect_apply_08",
+      "name": "effect_apply_08",
+      "tier": "full",
+      "category": "effect",
+      "impl": "jsx",
+      "jsx_template": "effect_apply_08.jsx.inc",
+      "description": "[STUB] Effect preset 8 — will map to style_set_opacity (65%) when appearance APIs ship. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "effect_apply_09",
+      "name": "effect_apply_09",
+      "tier": "full",
+      "category": "effect",
+      "impl": "jsx",
+      "jsx_template": "effect_apply_09.jsx.inc",
+      "description": "[STUB] Effect preset 9 — will map to style_set_opacity (60%) when appearance APIs ship. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "effect_apply_10",
+      "name": "effect_apply_10",
+      "tier": "full",
+      "category": "effect",
+      "impl": "jsx",
+      "jsx_template": "effect_apply_10.jsx.inc",
+      "description": "[STUB] Effect preset 10 — will map to style_set_opacity (55%) when appearance APIs ship. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "effect_apply_11",
+      "name": "effect_apply_11",
+      "tier": "full",
+      "category": "effect",
+      "impl": "jsx",
+      "jsx_template": "effect_apply_11.jsx.inc",
+      "description": "[STUB] Effect preset 11 — will map to style_set_opacity (50%) when appearance APIs ship. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "effect_apply_12",
+      "name": "effect_apply_12",
+      "tier": "full",
+      "category": "effect",
+      "impl": "jsx",
+      "jsx_template": "effect_apply_12.jsx.inc",
+      "description": "[STUB] Effect preset 12 — will map to style_set_opacity (45%) when appearance APIs ship. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "effect_apply_13",
+      "name": "effect_apply_13",
+      "tier": "full",
+      "category": "effect",
+      "impl": "jsx",
+      "jsx_template": "effect_apply_13.jsx.inc",
+      "description": "[STUB] Effect preset 13 — will map to style_set_opacity (40%) when appearance APIs ship. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "effect_apply_14",
+      "name": "effect_apply_14",
+      "tier": "full",
+      "category": "effect",
+      "impl": "jsx",
+      "jsx_template": "effect_apply_14.jsx.inc",
+      "description": "[STUB] Effect preset 14 — will map to style_set_opacity (35%) when appearance APIs ship. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "effect_apply_15",
+      "name": "effect_apply_15",
+      "tier": "full",
+      "category": "effect",
+      "impl": "jsx",
+      "jsx_template": "effect_apply_15.jsx.inc",
+      "description": "[STUB] Effect preset 15 — will map to style_set_opacity (30%) when appearance APIs ship. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "effect_apply_16",
+      "name": "effect_apply_16",
+      "tier": "full",
+      "category": "effect",
+      "impl": "jsx",
+      "jsx_template": "effect_apply_16.jsx.inc",
+      "description": "[STUB] Effect preset 16 — will map to style_set_opacity (25%) when appearance APIs ship. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "effect_apply_17",
+      "name": "effect_apply_17",
+      "tier": "full",
+      "category": "effect",
+      "impl": "jsx",
+      "jsx_template": "effect_apply_17.jsx.inc",
+      "description": "[STUB] Effect preset 17 — will map to style_set_opacity (20%) when appearance APIs ship. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "effect_apply_18",
+      "name": "effect_apply_18",
+      "tier": "full",
+      "category": "effect",
+      "impl": "jsx",
+      "jsx_template": "effect_apply_18.jsx.inc",
+      "description": "[STUB] Effect preset 18 — will map to style_set_opacity (15%) when appearance APIs ship. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "effect_apply_19",
+      "name": "effect_apply_19",
+      "tier": "full",
+      "category": "effect",
+      "impl": "jsx",
+      "jsx_template": "effect_apply_19.jsx.inc",
+      "description": "[STUB] Effect preset 19 — will map to style_set_opacity (10%) when appearance APIs ship. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "effect_apply_20",
+      "name": "effect_apply_20",
+      "tier": "full",
+      "category": "effect",
+      "impl": "jsx",
+      "jsx_template": "effect_apply_20.jsx.inc",
+      "description": "[STUB] Effect preset 20 — will map to style_set_opacity (5%) when appearance APIs ship. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "artboard_01",
+      "name": "artboard_01",
+      "tier": "full",
+      "category": "artboard",
+      "impl": "delegate",
+      "delegate": "get_artboards",
+      "description": "List artboards in the active document. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "artboard_02",
+      "name": "artboard_02",
+      "tier": "full",
+      "category": "artboard",
+      "impl": "delegate",
+      "delegate": "manage_artboards",
+      "description": "Create, resize, or reorder artboards. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "artboard_03",
+      "name": "artboard_03",
+      "tier": "full",
+      "category": "artboard",
+      "impl": "delegate",
+      "delegate": "create_document",
+      "description": "Create a new document with artboard preset dimensions. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "artboard_04",
+      "name": "artboard_04",
+      "tier": "full",
+      "category": "artboard",
+      "impl": "jsx",
+      "jsx_template": "artboard_04.jsx.inc",
+      "description": "[STUB] Artboard preset 4 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "artboard_05",
+      "name": "artboard_05",
+      "tier": "full",
+      "category": "artboard",
+      "impl": "jsx",
+      "jsx_template": "artboard_05.jsx.inc",
+      "description": "[STUB] Artboard preset 5 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "artboard_06",
+      "name": "artboard_06",
+      "tier": "full",
+      "category": "artboard",
+      "impl": "jsx",
+      "jsx_template": "artboard_06.jsx.inc",
+      "description": "[STUB] Artboard preset 6 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "artboard_07",
+      "name": "artboard_07",
+      "tier": "full",
+      "category": "artboard",
+      "impl": "jsx",
+      "jsx_template": "artboard_07.jsx.inc",
+      "description": "[STUB] Artboard preset 7 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    }
+  ]
+}

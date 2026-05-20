@@ -1,0 +1,60 @@
+{
+  "id": "icon_menu",
+  "title": "Icon Menu",
+  "description": "Hamburger menu icon: three horizontal stroke paths.",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Bounding box size in points"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "icon_menu-line1",
+        "closed": false,
+        "points": [[10, 14], [38, 14]],
+        "noFill": true,
+        "stroke": { "r": 51, "g": 65, "b": 85 },
+        "strokeWidth": 3
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "icon_menu-line2",
+        "closed": false,
+        "points": [[10, 24], [38, 24]],
+        "noFill": true,
+        "stroke": { "r": 51, "g": 65, "b": 85 },
+        "strokeWidth": 3
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "icon_menu-line3",
+        "closed": false,
+        "points": [[10, 34], [38, 34]],
+        "noFill": true,
+        "stroke": { "r": 51, "g": 65, "b": 85 },
+        "strokeWidth": 3
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["icon_menu-line1", "icon_menu-line2", "icon_menu-line3"]
+      }
+    }
+  ]
+}

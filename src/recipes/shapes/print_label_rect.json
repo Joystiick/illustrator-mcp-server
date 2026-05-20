@@ -1,0 +1,87 @@
+{
+  "id": "print_label_rect",
+  "title": "Print Label Rect",
+  "description": "Rounded rectangle print label",
+  "params": {
+    "x": {
+      "type": "number",
+      "default": 80,
+      "description": "Left edge"
+    },
+    "y": {
+      "type": "number",
+      "default": 80,
+      "description": "Top edge"
+    },
+    "w": {
+      "type": "number",
+      "default": 160,
+      "description": "Width"
+    },
+    "h": {
+      "type": "number",
+      "default": 56,
+      "description": "Height"
+    },
+    "corner": {
+      "type": "number",
+      "default": 6,
+      "description": "Corner radius"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "print-label-rect-body",
+        "x": "{{x}}",
+        "y": "{{y}}",
+        "width": "{{w}}",
+        "height": "{{h}}",
+        "cornerRadius": "{{corner}}"
+      },
+      "targets": {
+        "type": "document"
+      }
+    },
+    {
+      "task": "style_set_fill",
+      "params": {
+        "r": 255,
+        "g": 252,
+        "b": 235
+      },
+      "targets": {
+        "type": "id",
+        "ids": [
+          "print-label-rect-body"
+        ]
+      }
+    },
+    {
+      "task": "style_set_stroke",
+      "params": {
+        "r": 180,
+        "g": 140,
+        "b": 60,
+        "width": 1.5
+      },
+      "targets": {
+        "type": "id",
+        "ids": [
+          "print-label-rect-body"
+        ]
+      }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": [
+          "print-label-rect-body"
+        ]
+      }
+    }
+  ]
+}

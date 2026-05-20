@@ -1,0 +1,127 @@
+{
+  "id": "polaroid",
+  "title": "Polaroid",
+  "description": "Polaroid-style frame with photo area and thick bottom border",
+  "params": {
+    "x": {
+      "type": "number",
+      "default": 90,
+      "description": "Frame top-left X"
+    },
+    "y": {
+      "type": "number",
+      "default": 70,
+      "description": "Frame top-left Y"
+    },
+    "w": {
+      "type": "number",
+      "default": 140,
+      "description": "Frame width"
+    },
+    "h": {
+      "type": "number",
+      "default": 180,
+      "description": "Frame height"
+    },
+    "photoX": {
+      "type": "number",
+      "default": 102,
+      "description": "Photo area top-left X"
+    },
+    "photoY": {
+      "type": "number",
+      "default": 82,
+      "description": "Photo area top-left Y"
+    },
+    "photoW": {
+      "type": "number",
+      "default": 116,
+      "description": "Photo area width"
+    },
+    "photoH": {
+      "type": "number",
+      "default": 116,
+      "description": "Photo area height"
+    },
+    "cornerRadius": {
+      "type": "number",
+      "default": 4,
+      "description": "Outer corner radius"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "polaroid-frame",
+        "x": "{{x}}",
+        "y": "{{y}}",
+        "width": "{{w}}",
+        "height": "{{h}}",
+        "cornerRadius": "{{cornerRadius}}"
+      },
+      "targets": {
+        "type": "document"
+      }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "polaroid-photo",
+        "x": "{{photoX}}",
+        "y": "{{photoY}}",
+        "width": "{{photoW}}",
+        "height": "{{photoH}}"
+      },
+      "targets": {
+        "type": "document"
+      }
+    },
+    {
+      "task": "style_set_fill",
+      "targets": {
+        "type": "id",
+        "ids": ["polaroid-frame"]
+      },
+      "params": {
+        "r": 255,
+        "g": 255,
+        "b": 255
+      }
+    },
+    {
+      "task": "style_set_stroke",
+      "targets": {
+        "type": "id",
+        "ids": ["polaroid-frame"]
+      },
+      "params": {
+        "r": 226,
+        "g": 232,
+        "b": 240,
+        "width": 1
+      }
+    },
+    {
+      "task": "style_set_fill",
+      "targets": {
+        "type": "id",
+        "ids": ["polaroid-photo"]
+      },
+      "params": {
+        "r": 148,
+        "g": 163,
+        "b": 184
+      }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["polaroid-frame", "polaroid-photo"]
+      }
+    }
+  ]
+}

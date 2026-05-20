@@ -1,0 +1,75 @@
+{
+  "id": "key_icon",
+  "title": "Key Icon",
+  "description": "Key icon: circular bow, shaft, and two teeth.",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Bounding box size in points"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "key_icon-bow",
+        "cx": 16,
+        "cy": 22,
+        "width": 14,
+        "height": 14,
+        "noFill": true,
+        "stroke": { "r": 51, "g": 65, "b": 85 },
+        "strokeWidth": 3
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "key_icon-shaft",
+        "x": 23,
+        "y": 20,
+        "width": 20,
+        "height": 4,
+        "fill": { "r": 51, "g": 65, "b": 85 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "key_icon-tooth1",
+        "x": 36,
+        "y": 24,
+        "width": 6,
+        "height": 4,
+        "fill": { "r": 51, "g": 65, "b": 85 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "key_icon-tooth2",
+        "x": 40,
+        "y": 18,
+        "width": 4,
+        "height": 4,
+        "fill": { "r": 51, "g": 65, "b": 85 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["key_icon-bow", "key_icon-shaft", "key_icon-tooth1", "key_icon-tooth2"]
+      }
+    }
+  ]
+}

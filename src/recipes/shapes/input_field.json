@@ -1,0 +1,61 @@
+{
+  "id": "input_field",
+  "title": "Input Field",
+  "description": "Rounded text field with border and placeholder line",
+  "params": {
+    "x": { "type": "number", "default": 0, "description": "Left edge (pt)" },
+    "y": { "type": "number", "default": 0, "description": "Top edge (pt)" },
+    "width": { "type": "number", "default": 200, "description": "Field width (pt)" },
+    "height": { "type": "number", "default": 36, "description": "Field height (pt)" },
+    "cornerRadius": { "type": "number", "default": 6, "description": "Corner radius (pt)" },
+    "lineY": { "type": "number", "default": 22, "description": "Placeholder line Y (pt)" },
+    "lineX1": { "type": "number", "default": 12, "description": "Placeholder line start X (pt)" },
+    "lineX2": { "type": "number", "default": 120, "description": "Placeholder line end X (pt)" }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "input_field_box",
+        "x": "{{x}}",
+        "y": "{{y}}",
+        "width": "{{width}}",
+        "height": "{{height}}",
+        "cornerRadius": "{{cornerRadius}}"
+      }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "input_field_placeholder",
+        "x1": "{{lineX1}}",
+        "y1": "{{lineY}}",
+        "x2": "{{lineX2}}",
+        "y2": "{{lineY}}"
+      }
+    },
+    {
+      "task": "style_set_fill",
+      "params": { "r": 255, "g": 255, "b": 255 },
+      "targets": { "type": "id", "ids": ["input_field_box"] }
+    },
+    {
+      "task": "style_set_stroke",
+      "params": { "r": 203, "g": 213, "b": 225, "width": 1 },
+      "targets": { "type": "id", "ids": ["input_field_box"] }
+    },
+    {
+      "task": "style_set_stroke",
+      "params": { "r": 148, "g": 163, "b": 184, "width": 1 },
+      "targets": { "type": "id", "ids": ["input_field_placeholder"] }
+    },
+    {
+      "task": "assert_exists",
+      "params": {
+        "ids": ["input_field_box", "input_field_placeholder"]
+      }
+    }
+  ]
+}

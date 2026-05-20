@@ -1,0 +1,70 @@
+{
+  "id": "icon_info",
+  "title": "Icon Info",
+  "description": "Info circle with lowercase i mark",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    },
+    "half": {
+      "type": "number",
+      "default": 24,
+      "description": "Center (size ÷ 2)"
+    },
+    "diameter": {
+      "type": "number",
+      "default": 44,
+      "description": "Circle diameter (size − 4)"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "icon_info_circle",
+        "cx": "{{half}}",
+        "cy": "{{half}}",
+        "width": "{{diameter}}",
+        "height": "{{diameter}}",
+        "fill": { "r": 59, "g": 130, "b": 246 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "icon_info_stem",
+        "x": 21,
+        "y": 20,
+        "width": 6,
+        "height": 16,
+        "fill": { "r": 255, "g": 255, "b": 255 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "icon_info_dot",
+        "cx": "{{half}}",
+        "cy": 14,
+        "width": 6,
+        "height": 6,
+        "fill": { "r": 255, "g": 255, "b": 255 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["icon_info_circle", "icon_info_stem", "icon_info_dot"]
+      }
+    }
+  ]
+}

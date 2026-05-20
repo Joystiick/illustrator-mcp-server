@@ -1,0 +1,46 @@
+{
+  "id": "bluetooth_icon",
+  "title": "Bluetooth Icon",
+  "description": "Bluetooth rune (wireless pairing symbol)",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    },
+    "half": {
+      "type": "number",
+      "default": 24,
+      "description": "Horizontal center (size ÷ 2)"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "bluetooth_icon_glyph",
+        "closed": true,
+        "points": [
+          [28, 10],
+          [20, 18],
+          [28, 26],
+          [20, 30],
+          [28, 38],
+          [36, 30],
+          [28, 22],
+          [36, 18]
+        ],
+        "fill": { "r": 37, "g": 99, "b": 235 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["bluetooth_icon_glyph"]
+      }
+    }
+  ]
+}

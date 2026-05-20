@@ -1,0 +1,44 @@
+{
+  "id": "star_badge",
+  "title": "Star badge",
+  "description": "Star with optional label",
+  "params": {
+    "cx": {
+      "type": "number",
+      "default": 200
+    },
+    "cy": {
+      "type": "number",
+      "default": 200
+    },
+    "outer": {
+      "type": "number",
+      "default": 40
+    },
+    "inner": {
+      "type": "number",
+      "default": 18
+    },
+    "points": {
+      "type": "number",
+      "default": 5
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "star",
+        "id": "star-badge",
+        "x": "{{cx}}",
+        "y": "{{cy}}",
+        "outerRadius": "{{outer}}",
+        "innerRadius": "{{inner}}",
+        "numPoints": "{{points}}"
+      },
+      "targets": {
+        "type": "document"
+      }
+    }
+  ]
+}

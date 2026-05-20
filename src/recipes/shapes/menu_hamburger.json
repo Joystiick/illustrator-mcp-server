@@ -1,0 +1,106 @@
+{
+  "id": "menu_hamburger",
+  "title": "Menu hamburger",
+  "description": "Three horizontal bars (hamburger menu icon)",
+  "params": {
+    "x": {
+      "type": "number",
+      "default": 100,
+      "description": "Left edge X"
+    },
+    "y": {
+      "type": "number",
+      "default": 100,
+      "description": "Top bar Y"
+    },
+    "width": {
+      "type": "number",
+      "default": 32,
+      "description": "Bar width"
+    },
+    "x2": {
+      "type": "number",
+      "default": 132,
+      "description": "Right edge X (x + width)"
+    },
+    "y2": {
+      "type": "number",
+      "default": 109,
+      "description": "Middle bar Y"
+    },
+    "y3": {
+      "type": "number",
+      "default": 118,
+      "description": "Bottom bar Y"
+    },
+    "strokeWidth": {
+      "type": "number",
+      "default": 3,
+      "description": "Bar stroke width"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "burger-bar-1",
+        "x1": "{{x}}",
+        "y1": "{{y}}",
+        "x2": "{{x2}}",
+        "y2": "{{y}}"
+      },
+      "targets": {
+        "type": "document"
+      }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "burger-bar-2",
+        "x1": "{{x}}",
+        "y1": "{{y2}}",
+        "x2": "{{x2}}",
+        "y2": "{{y2}}"
+      },
+      "targets": {
+        "type": "document"
+      }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "burger-bar-3",
+        "x1": "{{x}}",
+        "y1": "{{y3}}",
+        "x2": "{{x2}}",
+        "y2": "{{y3}}"
+      },
+      "targets": {
+        "type": "document"
+      }
+    },
+    {
+      "task": "style_set_stroke",
+      "targets": {
+        "type": "id",
+        "ids": ["burger-bar-1", "burger-bar-2", "burger-bar-3"]
+      },
+      "params": {
+        "r": 33,
+        "g": 33,
+        "b": 33,
+        "width": "{{strokeWidth}}"
+      }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["burger-bar-1", "burger-bar-2", "burger-bar-3"]
+      }
+    }
+  ]
+}

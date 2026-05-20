@@ -1,0 +1,64 @@
+{
+  "id": "logo_circle",
+  "title": "Logo Circle",
+  "description": "Circular logo mark with ring border and inner accent",
+  "params": {
+    "size": { "type": "number", "default": 48, "description": "Bounding box (pt)" },
+    "half": { "type": "number", "default": 24, "description": "Center" },
+    "outerD": { "type": "number", "default": 44, "description": "Outer ring diameter" },
+    "innerD": { "type": "number", "default": 28, "description": "Inner fill diameter" },
+    "dotD": { "type": "number", "default": 8, "description": "Center dot diameter" }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "logo_circle_ring",
+        "cx": "{{half}}",
+        "cy": "{{half}}",
+        "width": "{{outerD}}",
+        "height": "{{outerD}}",
+        "noFill": true,
+        "stroke": { "r": 37, "g": 99, "b": 235 },
+        "strokeWidth": 3
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "logo_circle_inner",
+        "cx": "{{half}}",
+        "cy": "{{half}}",
+        "width": "{{innerD}}",
+        "height": "{{innerD}}",
+        "fill": { "r": 219, "g": 234, "b": 254 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "logo_circle_dot",
+        "cx": "{{half}}",
+        "cy": "{{half}}",
+        "width": "{{dotD}}",
+        "height": "{{dotD}}",
+        "fill": { "r": 37, "g": 99, "b": 235 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["logo_circle_ring", "logo_circle_inner", "logo_circle_dot"]
+      }
+    }
+  ]
+}

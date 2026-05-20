@@ -1,0 +1,728 @@
+{
+  "tools": [
+    {
+      "id": "list_tools_catalog",
+      "name": "list_tools_catalog",
+      "tier": "minimal",
+      "category": "meta",
+      "impl": "delegate",
+      "status": "stable",
+      "delegate": "list_tools_catalog",
+      "description": "Paginated catalog of all MCP tools by tier and category."
+    },
+    {
+      "id": "search_tools",
+      "name": "search_tools",
+      "tier": "minimal",
+      "category": "meta",
+      "impl": "delegate",
+      "status": "stable",
+      "delegate": "search_tools",
+      "description": "Search tool catalog by keyword."
+    },
+    {
+      "id": "get_tool_schema",
+      "name": "get_tool_schema",
+      "tier": "minimal",
+      "category": "meta",
+      "impl": "delegate",
+      "status": "stable",
+      "delegate": "get_tool_schema",
+      "description": "Get input schema summary for one catalog tool."
+    },
+    {
+      "id": "delegate_get_document_info",
+      "name": "get_document_info",
+      "tier": "minimal",
+      "category": "read",
+      "impl": "delegate",
+      "status": "stable",
+      "delegate": "get_document_info",
+      "description": "Delegate to existing get_document_info implementation."
+    },
+    {
+      "id": "delegate_get_selection",
+      "name": "get_selection",
+      "tier": "minimal",
+      "category": "read",
+      "impl": "delegate",
+      "status": "stable",
+      "delegate": "get_selection",
+      "description": "Delegate to existing get_selection implementation."
+    },
+    {
+      "id": "delegate_create_rectangle",
+      "name": "create_rectangle",
+      "tier": "minimal",
+      "category": "draw",
+      "impl": "delegate",
+      "status": "stable",
+      "delegate": "create_rectangle",
+      "description": "Delegate to existing create_rectangle implementation."
+    },
+    {
+      "id": "delegate_create_ellipse",
+      "name": "create_ellipse",
+      "tier": "minimal",
+      "category": "draw",
+      "impl": "delegate",
+      "status": "stable",
+      "delegate": "create_ellipse",
+      "description": "Delegate to existing create_ellipse implementation."
+    },
+    {
+      "id": "delegate_create_line",
+      "name": "create_line",
+      "tier": "minimal",
+      "category": "draw",
+      "impl": "delegate",
+      "status": "stable",
+      "delegate": "create_line",
+      "description": "Delegate to existing create_line implementation."
+    },
+    {
+      "id": "delegate_modify_object",
+      "name": "modify_object",
+      "tier": "minimal",
+      "category": "draw",
+      "impl": "delegate",
+      "status": "stable",
+      "delegate": "modify_object",
+      "description": "Delegate to existing modify_object implementation."
+    },
+    {
+      "id": "delegate_execute_task",
+      "name": "execute_task",
+      "tier": "minimal",
+      "category": "agent",
+      "impl": "delegate",
+      "status": "stable",
+      "delegate": "execute_task",
+      "description": "Delegate to existing execute_task implementation."
+    },
+    {
+      "id": "delegate_execute_script",
+      "name": "execute_script",
+      "tier": "minimal",
+      "category": "agent",
+      "impl": "delegate",
+      "status": "stable",
+      "delegate": "execute_script",
+      "description": "Delegate to existing execute_script implementation."
+    },
+    {
+      "id": "delegate_get_drawing_guidance",
+      "name": "get_drawing_guidance",
+      "tier": "minimal",
+      "category": "guidance",
+      "impl": "delegate",
+      "status": "stable",
+      "delegate": "get_drawing_guidance",
+      "description": "Delegate to existing get_drawing_guidance implementation."
+    },
+    {
+      "id": "delegate_draw_rectangle",
+      "name": "draw_rectangle",
+      "tier": "minimal",
+      "category": "draw",
+      "impl": "delegate",
+      "status": "stable",
+      "delegate": "draw_rectangle",
+      "description": "Delegate to existing draw_rectangle implementation."
+    },
+    {
+      "id": "delegate_draw_star",
+      "name": "draw_star",
+      "tier": "minimal",
+      "category": "draw",
+      "impl": "delegate",
+      "status": "stable",
+      "delegate": "draw_star",
+      "description": "Delegate to existing draw_star implementation."
+    },
+    {
+      "id": "delegate_build_from_recipe",
+      "name": "build_from_recipe",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "delegate",
+      "status": "stable",
+      "delegate": "build_from_recipe",
+      "description": "Delegate to existing build_from_recipe implementation."
+    },
+    {
+      "id": "delegate_place_file",
+      "name": "place_file",
+      "tier": "standard",
+      "category": "raster",
+      "impl": "delegate",
+      "status": "stable",
+      "delegate": "place_file",
+      "description": "Delegate to existing place_file implementation."
+    },
+    {
+      "id": "delegate_path_import_svg",
+      "name": "path_import_svg",
+      "tier": "standard",
+      "category": "path",
+      "impl": "delegate",
+      "status": "stable",
+      "delegate": "path_import_svg",
+      "description": "Delegate to existing path_import_svg implementation."
+    },
+    {
+      "id": "delegate_capture_preview",
+      "name": "capture_preview",
+      "tier": "standard",
+      "category": "agent",
+      "impl": "delegate",
+      "status": "stable",
+      "delegate": "capture_preview",
+      "description": "Delegate to existing capture_preview implementation."
+    },
+    {
+      "id": "text_set_01",
+      "name": "text_set_01",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 8,
+        "fontName": "ArialMT",
+        "r": 127,
+        "g": 237,
+        "b": 17
+      },
+      "description": "Set text style preset 1: 8pt ArialMT, RGB(127,237,17). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_02",
+      "name": "text_set_02",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 10,
+        "fontName": "Helvetica",
+        "r": 203,
+        "g": 177,
+        "b": 1
+      },
+      "description": "Set text style preset 2: 10pt Helvetica, RGB(203,177,1). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_03",
+      "name": "text_set_03",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 12,
+        "fontName": "TimesNewRomanPSMT",
+        "r": 249,
+        "g": 96,
+        "b": 36
+      },
+      "description": "Set text style preset 3: 12pt TimesNewRomanPSMT, RGB(249,96,36). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_04",
+      "name": "text_set_04",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 14,
+        "fontName": "CourierNewPSMT",
+        "r": 246,
+        "g": 28,
+        "b": 107
+      },
+      "description": "Set text style preset 4: 14pt CourierNewPSMT, RGB(246,28,107). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_05",
+      "name": "text_set_05",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 16,
+        "fontName": "Georgia",
+        "r": 194,
+        "g": 0,
+        "b": 187
+      },
+      "description": "Set text style preset 5: 16pt Georgia, RGB(194,0,187). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_06",
+      "name": "text_set_06",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 18,
+        "fontName": "Verdana",
+        "r": 116,
+        "g": 23,
+        "b": 242
+      },
+      "description": "Set text style preset 6: 18pt Verdana, RGB(116,23,242). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_07",
+      "name": "text_set_07",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 20,
+        "fontName": "TrebuchetMS",
+        "r": 42,
+        "g": 88,
+        "b": 251
+      },
+      "description": "Set text style preset 7: 20pt TrebuchetMS, RGB(42,88,251). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_08",
+      "name": "text_set_08",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 22,
+        "fontName": "PalatinoLinotype-Roman",
+        "r": 2,
+        "g": 168,
+        "b": 210
+      },
+      "description": "Set text style preset 8: 22pt PalatinoLinotype-Roman, RGB(2,168,210). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_09",
+      "name": "text_set_09",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 24,
+        "fontName": "ArialMT",
+        "r": 13,
+        "g": 232,
+        "b": 136
+      },
+      "description": "Set text style preset 9: 24pt ArialMT, RGB(13,232,136). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_10",
+      "name": "text_set_10",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 26,
+        "fontName": "Helvetica",
+        "r": 69,
+        "g": 254,
+        "b": 58
+      },
+      "description": "Set text style preset 10: 26pt Helvetica, RGB(69,254,58). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_11",
+      "name": "text_set_11",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 28,
+        "fontName": "TimesNewRomanPSMT",
+        "r": 149,
+        "g": 224,
+        "b": 8
+      },
+      "description": "Set text style preset 11: 28pt TimesNewRomanPSMT, RGB(149,224,8). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_12",
+      "name": "text_set_12",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 30,
+        "fontName": "CourierNewPSMT",
+        "r": 220,
+        "g": 156,
+        "b": 6
+      },
+      "description": "Set text style preset 12: 30pt CourierNewPSMT, RGB(220,156,6). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_13",
+      "name": "text_set_13",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 8,
+        "fontName": "Georgia",
+        "r": 253,
+        "g": 75,
+        "b": 52
+      },
+      "description": "Set text style preset 13: 8pt Georgia, RGB(253,75,52). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_14",
+      "name": "text_set_14",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 10,
+        "fontName": "Verdana",
+        "r": 236,
+        "g": 16,
+        "b": 129
+      },
+      "description": "Set text style preset 14: 10pt Verdana, RGB(236,16,129). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_15",
+      "name": "text_set_15",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 12,
+        "fontName": "TrebuchetMS",
+        "r": 175,
+        "g": 1,
+        "b": 205
+      },
+      "description": "Set text style preset 15: 12pt TrebuchetMS, RGB(175,1,205). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_16",
+      "name": "text_set_16",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 14,
+        "fontName": "PalatinoLinotype-Roman",
+        "r": 94,
+        "g": 37,
+        "b": 250
+      },
+      "description": "Set text style preset 16: 14pt PalatinoLinotype-Roman, RGB(94,37,250). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_17",
+      "name": "text_set_17",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 16,
+        "fontName": "ArialMT",
+        "r": 27,
+        "g": 109,
+        "b": 245
+      },
+      "description": "Set text style preset 17: 16pt ArialMT, RGB(27,109,245). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_18",
+      "name": "text_set_18",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 18,
+        "fontName": "Helvetica",
+        "r": 0,
+        "g": 189,
+        "b": 192
+      },
+      "description": "Set text style preset 18: 18pt Helvetica, RGB(0,189,192). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_19",
+      "name": "text_set_19",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 20,
+        "fontName": "TimesNewRomanPSMT",
+        "r": 24,
+        "g": 243,
+        "b": 114
+      },
+      "description": "Set text style preset 19: 20pt TimesNewRomanPSMT, RGB(24,243,114). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_20",
+      "name": "text_set_20",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 22,
+        "fontName": "CourierNewPSMT",
+        "r": 90,
+        "g": 251,
+        "b": 40
+      },
+      "description": "Set text style preset 20: 22pt CourierNewPSMT, RGB(90,251,40). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_21",
+      "name": "text_set_21",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 24,
+        "fontName": "Georgia",
+        "r": 170,
+        "g": 209,
+        "b": 2
+      },
+      "description": "Set text style preset 21: 24pt Georgia, RGB(170,209,2). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_22",
+      "name": "text_set_22",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 26,
+        "fontName": "Verdana",
+        "r": 234,
+        "g": 134,
+        "b": 14
+      },
+      "description": "Set text style preset 22: 26pt Verdana, RGB(234,134,14). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_23",
+      "name": "text_set_23",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 28,
+        "fontName": "TrebuchetMS",
+        "r": 254,
+        "g": 56,
+        "b": 71
+      },
+      "description": "Set text style preset 23: 28pt TrebuchetMS, RGB(254,56,71). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_24",
+      "name": "text_set_24",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 30,
+        "fontName": "PalatinoLinotype-Roman",
+        "r": 223,
+        "g": 7,
+        "b": 151
+      },
+      "description": "Set text style preset 24: 30pt PalatinoLinotype-Roman, RGB(223,7,151). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_25",
+      "name": "text_set_25",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 8,
+        "fontName": "ArialMT",
+        "r": 153,
+        "g": 6,
+        "b": 221
+      },
+      "description": "Set text style preset 25: 8pt ArialMT, RGB(153,6,221). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_26",
+      "name": "text_set_26",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 10,
+        "fontName": "Helvetica",
+        "r": 73,
+        "g": 54,
+        "b": 254
+      },
+      "description": "Set text style preset 26: 10pt Helvetica, RGB(73,54,254). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_27",
+      "name": "text_set_27",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 12,
+        "fontName": "TimesNewRomanPSMT",
+        "r": 15,
+        "g": 131,
+        "b": 235
+      },
+      "description": "Set text style preset 27: 12pt TimesNewRomanPSMT, RGB(15,131,235). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_28",
+      "name": "text_set_28",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 14,
+        "fontName": "CourierNewPSMT",
+        "r": 2,
+        "g": 207,
+        "b": 173
+      },
+      "description": "Set text style preset 28: 14pt CourierNewPSMT, RGB(2,207,173). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_29",
+      "name": "text_set_29",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 16,
+        "fontName": "Georgia",
+        "r": 39,
+        "g": 250,
+        "b": 92
+      },
+      "description": "Set text style preset 29: 16pt Georgia, RGB(39,250,92). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_30",
+      "name": "text_set_30",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 18,
+        "fontName": "Verdana",
+        "r": 112,
+        "g": 244,
+        "b": 26
+      },
+      "description": "Set text style preset 30: 18pt Verdana, RGB(112,244,26). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_31",
+      "name": "text_set_31",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 20,
+        "fontName": "TrebuchetMS",
+        "r": 191,
+        "g": 191,
+        "b": 0
+      },
+      "description": "Set text style preset 31: 20pt TrebuchetMS, RGB(191,191,0). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_32",
+      "name": "text_set_32",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 22,
+        "fontName": "PalatinoLinotype-Roman",
+        "r": 244,
+        "g": 112,
+        "b": 26
+      },
+      "description": "Set text style preset 32: 22pt PalatinoLinotype-Roman, RGB(244,112,26). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "id": "social_linkedin",
+  "title": "Social LinkedIn",
+  "description": "LinkedIn logo — blue square with simplified in glyphs",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    },
+    "pad": {
+      "type": "number",
+      "default": 4,
+      "description": "Background inset"
+    },
+    "bg": {
+      "type": "number",
+      "default": 40,
+      "description": "Background size (size − 2×pad)"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "social_linkedin_bg",
+        "x": "{{pad}}",
+        "y": "{{pad}}",
+        "width": "{{bg}}",
+        "height": "{{bg}}",
+        "cornerRadius": 4,
+        "fill": { "r": 10, "g": 102, "b": 194 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "social_linkedin_i_stem",
+        "x": 13,
+        "y": 18,
+        "width": 5,
+        "height": 18,
+        "fill": { "r": 255, "g": 255, "b": 255 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "social_linkedin_i_dot",
+        "cx": 15,
+        "cy": 14,
+        "width": 5,
+        "height": 5,
+        "fill": { "r": 255, "g": 255, "b": 255 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "social_linkedin_n_left",
+        "x": 22,
+        "y": 18,
+        "width": 5,
+        "height": 18,
+        "fill": { "r": 255, "g": 255, "b": 255 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "social_linkedin_n_diag",
+        "closed": false,
+        "points": [
+          [22, 36],
+          [35, 18]
+        ],
+        "stroke": { "r": 255, "g": 255, "b": 255 },
+        "strokeWidth": 5,
+        "noFill": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "social_linkedin_n_right",
+        "x": 32,
+        "y": 18,
+        "width": 5,
+        "height": 18,
+        "fill": { "r": 255, "g": 255, "b": 255 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": [
+          "social_linkedin_bg",
+          "social_linkedin_i_stem",
+          "social_linkedin_i_dot",
+          "social_linkedin_n_left",
+          "social_linkedin_n_diag",
+          "social_linkedin_n_right"
+        ]
+      }
+    }
+  ]
+}

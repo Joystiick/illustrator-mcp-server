@@ -1,0 +1,80 @@
+{
+  "id": "mic_on",
+  "title": "Mic On",
+  "description": "Microphone with stand (recording enabled)",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    },
+    "half": {
+      "type": "number",
+      "default": 24,
+      "description": "Horizontal center (size ÷ 2)"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "mic_on_capsule",
+        "x": 20,
+        "y": 10,
+        "width": 8,
+        "height": 16,
+        "cornerRadius": 4,
+        "fill": { "r": 51, "g": 65, "b": 85 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "mic_on_holder",
+        "closed": false,
+        "points": [[14, 22], [14, 28], [34, 28], [34, 22]],
+        "noFill": true,
+        "stroke": { "r": 51, "g": 65, "b": 85, "width": 2.5 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "mic_on_stem",
+        "x": 22,
+        "y": 28,
+        "width": 4,
+        "height": 8,
+        "fill": { "r": 51, "g": 65, "b": 85 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "mic_on_base",
+        "x1": 16,
+        "y1": 38,
+        "x2": 32,
+        "y2": 38,
+        "stroke": { "r": 51, "g": 65, "b": 85 },
+        "strokeWidth": 2.5,
+        "noFill": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["mic_on_capsule", "mic_on_holder", "mic_on_stem", "mic_on_base"]
+      }
+    }
+  ]
+}

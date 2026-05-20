@@ -1,0 +1,61 @@
+{
+  "id": "burst_star",
+  "title": "Burst Star",
+  "description": "Sunburst / starburst with many sharp points",
+  "params": {
+    "cx": {
+      "type": "number",
+      "default": 200,
+      "description": "Center X (pt)"
+    },
+    "cy": {
+      "type": "number",
+      "default": 200,
+      "description": "Center Y (pt)"
+    },
+    "outer": {
+      "type": "number",
+      "default": 50,
+      "description": "Outer radius (pt)"
+    },
+    "inner": {
+      "type": "number",
+      "default": 12,
+      "description": "Inner radius (pt)"
+    },
+    "points": {
+      "type": "number",
+      "default": 16,
+      "description": "Number of star points"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "star",
+        "id": "burst-star",
+        "x": "{{cx}}",
+        "y": "{{cy}}",
+        "outerRadius": "{{outer}}",
+        "innerRadius": "{{inner}}",
+        "numPoints": "{{points}}"
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "style_set_fill",
+      "params": { "r": 250, "g": 204, "b": 21 },
+      "targets": { "type": "id", "ids": ["burst-star"] }
+    },
+    {
+      "task": "style_set_stroke",
+      "params": { "r": 180, "g": 130, "b": 0, "width": 1 },
+      "targets": { "type": "id", "ids": ["burst-star"] }
+    },
+    {
+      "task": "assert_exists",
+      "params": { "ids": ["burst-star"] }
+    }
+  ]
+}

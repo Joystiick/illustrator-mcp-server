@@ -1,0 +1,597 @@
+{
+  "tools": [
+    {
+      "id": "transform_08",
+      "name": "transform_08",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "scaleX": 1.2,
+        "scaleY": 1.2
+      },
+      "description": "Transform selection via element_modify (scaleX, scaleY). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_09",
+      "name": "transform_09",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "x": 80,
+        "y": 0
+      },
+      "description": "Transform selection via element_modify (x, y). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_10",
+      "name": "transform_10",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "width": 136,
+        "height": 68
+      },
+      "description": "Transform selection via element_modify (width, height). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_11",
+      "name": "transform_11",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "rotation": -110,
+        "scaleX": 0.9
+      },
+      "description": "Transform selection via element_modify (rotation, scaleX). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_12",
+      "name": "transform_12",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "x": 55,
+        "y": 33,
+        "rotation": 33
+      },
+      "description": "Transform selection via element_modify (x, y, rotation). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_13",
+      "name": "transform_13",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "rotation": 195
+      },
+      "description": "Transform selection via element_modify (rotation). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_14",
+      "name": "transform_14",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "scaleX": 1.3,
+        "scaleY": 1.3
+      },
+      "description": "Transform selection via element_modify (scaleX, scaleY). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_15",
+      "name": "transform_15",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "x": 40,
+        "y": 48
+      },
+      "description": "Transform selection via element_modify (x, y). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_16",
+      "name": "transform_16",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "width": 160,
+        "height": 80
+      },
+      "description": "Transform selection via element_modify (width, height). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_17",
+      "name": "transform_17",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "rotation": -50,
+        "scaleX": 0.9
+      },
+      "description": "Transform selection via element_modify (rotation, scaleX). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_18",
+      "name": "transform_18",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "x": 85,
+        "y": 51,
+        "rotation": 51
+      },
+      "description": "Transform selection via element_modify (x, y, rotation). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_19",
+      "name": "transform_19",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "rotation": 285
+      },
+      "description": "Transform selection via element_modify (rotation). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_20",
+      "name": "transform_20",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "scaleX": 1.4,
+        "scaleY": 1.4
+      },
+      "description": "Transform selection via element_modify (scaleX, scaleY). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_21",
+      "name": "transform_21",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "x": 0,
+        "y": 32
+      },
+      "description": "Transform selection via element_modify (x, y). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_22",
+      "name": "transform_22",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "width": 184,
+        "height": 92
+      },
+      "description": "Transform selection via element_modify (width, height). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_23",
+      "name": "transform_23",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "rotation": -110,
+        "scaleX": 0.9
+      },
+      "description": "Transform selection via element_modify (rotation, scaleX). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_24",
+      "name": "transform_24",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "x": 115,
+        "y": 69,
+        "rotation": 69
+      },
+      "description": "Transform selection via element_modify (x, y, rotation). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_25",
+      "name": "transform_25",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "rotation": 375
+      },
+      "description": "Transform selection via element_modify (rotation). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_26",
+      "name": "transform_26",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "description": "Transform selection via element_modify (scaleX, scaleY). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_27",
+      "name": "transform_27",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "x": 60,
+        "y": 16
+      },
+      "description": "Transform selection via element_modify (x, y). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_28",
+      "name": "transform_28",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "width": 208,
+        "height": 104
+      },
+      "description": "Transform selection via element_modify (width, height). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_29",
+      "name": "transform_29",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "rotation": -50,
+        "scaleX": 0.9
+      },
+      "description": "Transform selection via element_modify (rotation, scaleX). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_30",
+      "name": "transform_30",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "x": 145,
+        "y": 87,
+        "rotation": 87
+      },
+      "description": "Transform selection via element_modify (x, y, rotation). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "path_op_01",
+      "name": "path_op_01",
+      "tier": "full",
+      "category": "path",
+      "impl": "delegate",
+      "delegate": "path_boolean",
+      "description": "Boolean paths (union/subtract/intersect/xor) on selection. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "path_op_02",
+      "name": "path_op_02",
+      "tier": "full",
+      "category": "path",
+      "impl": "delegate",
+      "delegate": "offset_path",
+      "description": "Offset selected paths by distance preset. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "path_op_03",
+      "name": "path_op_03",
+      "tier": "full",
+      "category": "path",
+      "impl": "delegate",
+      "delegate": "simplify_path",
+      "description": "Simplify selected path geometry. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "path_op_04",
+      "name": "path_op_04",
+      "tier": "full",
+      "category": "path",
+      "impl": "delegate",
+      "delegate": "path_import_svg",
+      "description": "Import SVG path data into the document. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "path_op_05",
+      "name": "path_op_05",
+      "tier": "full",
+      "category": "path",
+      "impl": "delegate",
+      "delegate": "convert_to_outlines",
+      "description": "Convert text/selection to vector outlines. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "path_op_06",
+      "name": "path_op_06",
+      "tier": "full",
+      "category": "path",
+      "impl": "jsx",
+      "jsx_template": "path_op_06.jsx.inc",
+      "description": "[STUB] Path operation preset 6 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "path_op_07",
+      "name": "path_op_07",
+      "tier": "full",
+      "category": "path",
+      "impl": "jsx",
+      "jsx_template": "path_op_07.jsx.inc",
+      "description": "[STUB] Path operation preset 7 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "path_op_08",
+      "name": "path_op_08",
+      "tier": "full",
+      "category": "path",
+      "impl": "jsx",
+      "jsx_template": "path_op_08.jsx.inc",
+      "description": "[STUB] Path operation preset 8 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "path_op_09",
+      "name": "path_op_09",
+      "tier": "full",
+      "category": "path",
+      "impl": "jsx",
+      "jsx_template": "path_op_09.jsx.inc",
+      "description": "[STUB] Path operation preset 9 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "path_op_10",
+      "name": "path_op_10",
+      "tier": "full",
+      "category": "path",
+      "impl": "jsx",
+      "jsx_template": "path_op_10.jsx.inc",
+      "description": "[STUB] Path operation preset 10 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "path_op_11",
+      "name": "path_op_11",
+      "tier": "full",
+      "category": "path",
+      "impl": "jsx",
+      "jsx_template": "path_op_11.jsx.inc",
+      "description": "[STUB] Path operation preset 11 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "path_op_12",
+      "name": "path_op_12",
+      "tier": "full",
+      "category": "path",
+      "impl": "jsx",
+      "jsx_template": "path_op_12.jsx.inc",
+      "description": "[STUB] Path operation preset 12 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "path_op_13",
+      "name": "path_op_13",
+      "tier": "full",
+      "category": "path",
+      "impl": "jsx",
+      "jsx_template": "path_op_13.jsx.inc",
+      "description": "[STUB] Path operation preset 13 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "path_op_14",
+      "name": "path_op_14",
+      "tier": "full",
+      "category": "path",
+      "impl": "jsx",
+      "jsx_template": "path_op_14.jsx.inc",
+      "description": "[STUB] Path operation preset 14 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "path_op_15",
+      "name": "path_op_15",
+      "tier": "full",
+      "category": "path",
+      "impl": "jsx",
+      "jsx_template": "path_op_15.jsx.inc",
+      "description": "[STUB] Path operation preset 15 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "path_op_16",
+      "name": "path_op_16",
+      "tier": "full",
+      "category": "path",
+      "impl": "jsx",
+      "jsx_template": "path_op_16.jsx.inc",
+      "description": "[STUB] Path operation preset 16 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "path_op_17",
+      "name": "path_op_17",
+      "tier": "full",
+      "category": "path",
+      "impl": "jsx",
+      "jsx_template": "path_op_17.jsx.inc",
+      "description": "[STUB] Path operation preset 17 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "path_op_18",
+      "name": "path_op_18",
+      "tier": "full",
+      "category": "path",
+      "impl": "jsx",
+      "jsx_template": "path_op_18.jsx.inc",
+      "description": "[STUB] Path operation preset 18 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "path_op_19",
+      "name": "path_op_19",
+      "tier": "full",
+      "category": "path",
+      "impl": "jsx",
+      "jsx_template": "path_op_19.jsx.inc",
+      "description": "[STUB] Path operation preset 19 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "path_op_20",
+      "name": "path_op_20",
+      "tier": "full",
+      "category": "path",
+      "impl": "jsx",
+      "jsx_template": "path_op_20.jsx.inc",
+      "description": "[STUB] Path operation preset 20 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "path_op_21",
+      "name": "path_op_21",
+      "tier": "full",
+      "category": "path",
+      "impl": "jsx",
+      "jsx_template": "path_op_21.jsx.inc",
+      "description": "[STUB] Path operation preset 21 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "path_op_22",
+      "name": "path_op_22",
+      "tier": "full",
+      "category": "path",
+      "impl": "jsx",
+      "jsx_template": "path_op_22.jsx.inc",
+      "description": "[STUB] Path operation preset 22 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "path_op_23",
+      "name": "path_op_23",
+      "tier": "full",
+      "category": "path",
+      "impl": "jsx",
+      "jsx_template": "path_op_23.jsx.inc",
+      "description": "[STUB] Path operation preset 23 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "path_op_24",
+      "name": "path_op_24",
+      "tier": "full",
+      "category": "path",
+      "impl": "jsx",
+      "jsx_template": "path_op_24.jsx.inc",
+      "description": "[STUB] Path operation preset 24 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "path_op_25",
+      "name": "path_op_25",
+      "tier": "full",
+      "category": "path",
+      "impl": "jsx",
+      "jsx_template": "path_op_25.jsx.inc",
+      "description": "[STUB] Path operation preset 25 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "read_get_01",
+      "name": "read_get_01",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_document_info",
+      "description": "Read document state via get_document_info (preset 1). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_02",
+      "name": "read_get_02",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_selection",
+      "description": "Read document state via get_selection (preset 2). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    }
+  ]
+}

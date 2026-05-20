@@ -1,0 +1,33 @@
+{
+  "id": "checkbox_unchecked",
+  "title": "Checkbox Unchecked",
+  "description": "Rounded square outline (unchecked form control)",
+  "params": {
+    "x": { "type": "number", "default": 100, "description": "Top-left X" },
+    "y": { "type": "number", "default": 150, "description": "Top-left Y" },
+    "size": { "type": "number", "default": 18, "description": "Box width and height (pt)" },
+    "corner": { "type": "number", "default": 3, "description": "Corner radius" }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "checkbox-unchecked-box",
+        "x": "{{x}}",
+        "y": "{{y}}",
+        "width": "{{size}}",
+        "height": "{{size}}",
+        "cornerRadius": "{{corner}}",
+        "fill": { "r": 255, "g": 255, "b": 255 },
+        "stroke": { "r": 148, "g": 163, "b": 184, "width": 1.5 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": { "ids": ["checkbox-unchecked-box"] }
+    }
+  ]
+}

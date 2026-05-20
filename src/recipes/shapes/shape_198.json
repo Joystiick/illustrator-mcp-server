@@ -1,0 +1,35 @@
+{
+  "id": "shape_198",
+  "title": "Shape 198",
+  "description": "Stub recipe for recipe_build_shape_198; customize ops as needed.",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Default size in points"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "shape_198",
+        "x": 0,
+        "y": 0,
+        "width": "{{size}}",
+        "height": "{{size}}",
+        "fill": "#336699"
+      }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": [
+          "shape_198"
+        ]
+      }
+    }
+  ]
+}

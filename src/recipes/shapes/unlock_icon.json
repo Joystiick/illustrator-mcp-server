@@ -1,0 +1,58 @@
+{
+  "id": "unlock_icon",
+  "title": "Unlock Icon",
+  "description": "Open padlock: shackle raised on the right, body closed.",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Bounding box size in points"
+    },
+    "half": {
+      "type": "number",
+      "default": 24,
+      "description": "Horizontal center (size ÷ 2)"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "unlock_icon-shackle",
+        "closed": false,
+        "points": [
+          [16, 26],
+          [16, 16],
+          ["{{half}}", 10],
+          [32, 16]
+        ],
+        "noFill": true,
+        "stroke": { "r": 51, "g": 65, "b": 85 },
+        "strokeWidth": 3
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "unlock_icon-body",
+        "x": 13,
+        "y": 26,
+        "width": 22,
+        "height": 17,
+        "cornerRadius": 3,
+        "fill": { "r": 51, "g": 65, "b": 85 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["unlock_icon-shackle", "unlock_icon-body"]
+      }
+    }
+  ]
+}

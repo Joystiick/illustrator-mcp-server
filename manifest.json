@@ -1,0 +1,2647 @@
+{
+  "manifest_version": "0.3",
+  "name": "Illustrator MCP",
+  "version": "2.3.0",
+  "description": "MCP server for Adobe Illustrator — atomic tools plus Agent Framework (execute_script, SOC batches, VLM previews)",
+  "author": {
+    "name": "cyocun(IE3)",
+    "email": "cyocun@gmail.com"
+  },
+  "icon": "icon.png",
+  "support": "https://github.com/ie3jp/illustrator-mcp-server",
+  "server": {
+    "type": "node",
+    "entry_point": "dist/bundle.cjs",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/dist/bundle.cjs"
+      ],
+      "env": {}
+    }
+  },
+  "compatibility": {
+    "platforms": [
+      "darwin",
+      "win32"
+    ],
+    "runtimes": {
+      "node": ">=20.0.0"
+    }
+  },
+  "tools": [
+    {
+      "name": "align_objects",
+      "description": "Align and/or distribute multiple objects",
+      "category": "legacy"
+    },
+    {
+      "name": "align_soc",
+      "description": "Align objects via ops_align SOC",
+      "category": "legacy"
+    },
+    {
+      "name": "analyze_assets",
+      "description": "Analyze linked/embedded assets in document or selection",
+      "category": "legacy"
+    },
+    {
+      "name": "apply_graphic_style",
+      "description": "Apply a graphic style to objects",
+      "category": "legacy"
+    },
+    {
+      "name": "apply_preset",
+      "description": "Apply a layout grid preset or color palette to objects by UUID or selection",
+      "category": "legacy"
+    },
+    {
+      "name": "apply_style_batch",
+      "description": "Batch fill, stroke, opacity via style_set_* SOC ops",
+      "category": "legacy"
+    },
+    {
+      "name": "apply_text_style",
+      "description": "Apply a character or paragraph style to a text frame",
+      "category": "legacy"
+    },
+    {
+      "name": "assert_layout",
+      "description": "Layout assertions: assert_count, assert_bounds, assert_exists",
+      "category": "legacy"
+    },
+    {
+      "name": "assign_color_profile",
+      "description": "Assign a color profile to the document",
+      "category": "legacy"
+    },
+    {
+      "name": "auto_tag_ids",
+      "description": "Assign @mcp:id tags to untagged items",
+      "category": "legacy"
+    },
+    {
+      "name": "build_from_recipe",
+      "description": "Expand recipe and run execute_task batch",
+      "category": "legacy"
+    },
+    {
+      "name": "capture_preview",
+      "description": "Export annotated PNG with numbered bounding-box overlays for VLM grounding",
+      "category": "legacy"
+    },
+    {
+      "name": "check_contrast",
+      "description": "Check WCAG color contrast ratios",
+      "category": "legacy"
+    },
+    {
+      "name": "check_text_consistency",
+      "description": "Analyze text frames for placeholder text and notation variations",
+      "category": "legacy"
+    },
+    {
+      "name": "clip_create",
+      "description": "Create clipping mask via ops_group",
+      "category": "legacy"
+    },
+    {
+      "name": "clone_style_from",
+      "description": "Clone style via style_clone",
+      "category": "legacy"
+    },
+    {
+      "name": "close_document",
+      "description": "Close the active document",
+      "category": "legacy"
+    },
+    {
+      "name": "convert_coordinate",
+      "description": "Convert a point between coordinate systems",
+      "category": "legacy"
+    },
+    {
+      "name": "convert_to_outlines",
+      "description": "Convert text to outlines",
+      "category": "legacy"
+    },
+    {
+      "name": "create_crop_marks",
+      "description": "Delegate to existing create_crop_marks implementation.",
+      "category": "legacy"
+    },
+    {
+      "name": "create_curve",
+      "description": "Create smooth, arc, or rounded_polygon paths via SOC",
+      "category": "legacy"
+    },
+    {
+      "name": "create_document",
+      "description": "Create a new Illustrator document",
+      "category": "legacy"
+    },
+    {
+      "name": "create_ellipse",
+      "description": "Create an ellipse",
+      "category": "legacy"
+    },
+    {
+      "name": "create_gradient",
+      "description": "Create a gradient and optionally apply to objects",
+      "category": "legacy"
+    },
+    {
+      "name": "create_line",
+      "description": "Create a line",
+      "category": "legacy"
+    },
+    {
+      "name": "create_path",
+      "description": "Create a custom path",
+      "category": "legacy"
+    },
+    {
+      "name": "create_path_text",
+      "description": "Create text that flows along a path",
+      "category": "legacy"
+    },
+    {
+      "name": "create_polygon",
+      "description": "Atomic polygon",
+      "category": "legacy"
+    },
+    {
+      "name": "create_rectangle",
+      "description": "Create a rectangle",
+      "category": "legacy"
+    },
+    {
+      "name": "create_rounded_rectangle",
+      "description": "Atomic rounded rectangle",
+      "category": "legacy"
+    },
+    {
+      "name": "create_star",
+      "description": "Atomic star (PathItems.star)",
+      "category": "legacy"
+    },
+    {
+      "name": "create_text_frame",
+      "description": "Create a text frame",
+      "category": "legacy"
+    },
+    {
+      "name": "distribute_soc",
+      "description": "Distribute objects via ops_align SOC",
+      "category": "legacy"
+    },
+    {
+      "name": "document",
+      "description": "Unified document create|open|save|close|info",
+      "category": "legacy"
+    },
+    {
+      "name": "draw_ellipse",
+      "description": "Draw ellipse via element_create",
+      "category": "legacy"
+    },
+    {
+      "name": "draw_line",
+      "description": "Draw line via element_create",
+      "category": "legacy"
+    },
+    {
+      "name": "draw_path",
+      "description": "Draw Bezier path via element_create",
+      "category": "legacy"
+    },
+    {
+      "name": "draw_polygon",
+      "description": "Draw polygon via element_create",
+      "category": "legacy"
+    },
+    {
+      "name": "draw_polyline",
+      "description": "Draw polyline via element_create",
+      "category": "legacy"
+    },
+    {
+      "name": "draw_rectangle",
+      "description": "Draw rectangle via element_create (vector-first)",
+      "category": "legacy"
+    },
+    {
+      "name": "draw_rounded_rect",
+      "description": "Draw rounded rectangle via element_create",
+      "category": "legacy"
+    },
+    {
+      "name": "draw_shape_batch",
+      "description": "Batch create via element_create_batch",
+      "category": "legacy"
+    },
+    {
+      "name": "draw_star",
+      "description": "Draw star via element_create",
+      "category": "legacy"
+    },
+    {
+      "name": "draw_text",
+      "description": "Draw text via text_create",
+      "category": "legacy"
+    },
+    {
+      "name": "duplicate_objects",
+      "description": "Duplicate one or more objects",
+      "category": "legacy"
+    },
+    {
+      "name": "evaluate_fields",
+      "description": "Evaluate field_eval descriptors per target",
+      "category": "legacy"
+    },
+    {
+      "name": "execute_compound",
+      "description": "Run compound SOC op sequence with $prev / $prevAll ID forwarding between sub-ops",
+      "category": "legacy"
+    },
+    {
+      "name": "execute_script",
+      "description": "Run ExtendScript with default libraries (geometry, layout, validate, mcp_id); auto-tags new items",
+      "category": "legacy"
+    },
+    {
+      "name": "execute_task",
+      "description": "Run a batch of SOC operations via executeOpBatch",
+      "category": "legacy"
+    },
+    {
+      "name": "export",
+      "description": "Export objects, groups, artboards, or selection",
+      "category": "legacy"
+    },
+    {
+      "name": "export_document",
+      "description": "Export document to PNG/PDF with optional inline image",
+      "category": "legacy"
+    },
+    {
+      "name": "export_pdf",
+      "description": "Export print-ready PDF",
+      "category": "legacy"
+    },
+    {
+      "name": "extract_design_tokens",
+      "description": "Extract colors, typography, and spacing as design tokens",
+      "category": "legacy"
+    },
+    {
+      "name": "fill_set_01",
+      "description": "Apply fill RGB(0, 0, 0) to selection targets. Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "fill_set_02",
+      "description": "Apply fill RGB(255, 255, 255) to selection targets. Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "fill_set_03",
+      "description": "Apply fill RGB(231, 76, 60) to selection targets. Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "fill_set_04",
+      "description": "Apply fill RGB(46, 204, 113) to selection targets. Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "fill_set_05",
+      "description": "Apply fill RGB(52, 152, 219) to selection targets. Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "fill_set_06",
+      "description": "Apply fill RGB(155, 89, 182) to selection targets. Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "fill_set_07",
+      "description": "Apply fill RGB(241, 196, 15) to selection targets. Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "fill_set_08",
+      "description": "Apply fill RGB(230, 126, 34) to selection targets. Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "fill_set_09",
+      "description": "Apply fill RGB(26, 188, 156) to selection targets. Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "fill_set_10",
+      "description": "Apply fill RGB(149, 165, 166) to selection targets. Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "fill_set_11",
+      "description": "Apply fill RGB(44, 62, 80) to selection targets. Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "fill_set_12",
+      "description": "Apply fill RGB(192, 57, 43) to selection targets. Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "fill_set_13",
+      "description": "Apply fill RGB(39, 174, 96) to selection targets. Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "fill_set_14",
+      "description": "Apply fill RGB(41, 128, 185) to selection targets. Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "fill_set_15",
+      "description": "Apply fill RGB(142, 68, 173) to selection targets. Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "fill_set_16",
+      "description": "Apply fill RGB(243, 156, 18) to selection targets. Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "fill_set_17",
+      "description": "Apply fill RGB(211, 84, 0) to selection targets. Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "fill_set_18",
+      "description": "Apply fill RGB(22, 160, 133) to selection targets. Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "fill_set_19",
+      "description": "Apply fill RGB(127, 140, 141) to selection targets. Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "fill_set_20",
+      "description": "Apply fill RGB(52, 73, 94) to selection targets. Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "fill_set_21",
+      "description": "Apply fill RGB(255, 99, 132) to selection targets. Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "fill_set_22",
+      "description": "Apply fill RGB(54, 162, 235) to selection targets. Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "fill_set_23",
+      "description": "Apply fill RGB(255, 206, 86) to selection targets. Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "fill_set_24",
+      "description": "Apply fill RGB(75, 192, 192) to selection targets. Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "fill_set_25",
+      "description": "Apply fill RGB(153, 102, 255) to selection targets. Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "fill_set_26",
+      "description": "Apply fill RGB(255, 159, 64) to selection targets. Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "fill_set_27",
+      "description": "Apply fill RGB(199, 199, 199) to selection targets. Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "fill_set_28",
+      "description": "Apply fill RGB(83, 102, 255) to selection targets. Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "fill_set_29",
+      "description": "Apply fill RGB(255, 99, 255) to selection targets. Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "fill_set_30",
+      "description": "Apply fill RGB(99, 255, 132) to selection targets. Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "fill_set_31",
+      "description": "Apply fill RGB(0, 122, 204) to selection targets. Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "fill_set_32",
+      "description": "Apply fill RGB(204, 0, 102) to selection targets. Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "fill_set_33",
+      "description": "Apply fill RGB(102, 204, 0) to selection targets. Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "fill_set_34",
+      "description": "Apply fill RGB(204, 102, 0) to selection targets. Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "fill_set_35",
+      "description": "Apply fill RGB(128, 0, 128) to selection targets. Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "find_objects",
+      "description": "Search for objects by specified criteria",
+      "category": "legacy"
+    },
+    {
+      "name": "generate_field",
+      "description": "Procedural noise/fBm/ridged field via marching squares",
+      "category": "legacy"
+    },
+    {
+      "name": "geo_ir_build",
+      "description": "Build geometry IR and optional session stash",
+      "category": "legacy"
+    },
+    {
+      "name": "get_artboards",
+      "description": "Get all artboard information",
+      "category": "legacy"
+    },
+    {
+      "name": "get_colors",
+      "description": "Get all color information used in the document",
+      "category": "legacy"
+    },
+    {
+      "name": "get_document_context",
+      "description": "Unified document info, layers, selection, and artboards",
+      "category": "legacy"
+    },
+    {
+      "name": "get_document_info",
+      "description": "Get document metadata",
+      "category": "legacy"
+    },
+    {
+      "name": "get_document_structure",
+      "description": "Get tree structure of layers, groups, and objects",
+      "category": "legacy"
+    },
+    {
+      "name": "get_drawing_guidance",
+      "description": "Vector-first routing: tools + illustrator://draw resources",
+      "category": "legacy"
+    },
+    {
+      "name": "get_effects",
+      "description": "Get effect and appearance information",
+      "category": "legacy"
+    },
+    {
+      "name": "get_groups",
+      "description": "Get structure of groups, clipping masks, and compound paths",
+      "category": "legacy"
+    },
+    {
+      "name": "get_guidelines",
+      "description": "Get guide information",
+      "category": "legacy"
+    },
+    {
+      "name": "get_images",
+      "description": "Get embedded and linked image information",
+      "category": "legacy"
+    },
+    {
+      "name": "get_layers",
+      "description": "Get layer structure as a tree",
+      "category": "legacy"
+    },
+    {
+      "name": "get_ordered_selection",
+      "description": "Selection items in z-order with MCP IDs",
+      "category": "legacy"
+    },
+    {
+      "name": "get_overprint_info",
+      "description": "Get overprint settings with K100/rich black detection",
+      "category": "legacy"
+    },
+    {
+      "name": "get_path_items",
+      "description": "Get path and shape data",
+      "category": "legacy"
+    },
+    {
+      "name": "get_selection",
+      "description": "Get detailed information about selected objects",
+      "category": "legacy"
+    },
+    {
+      "name": "get_separation_info",
+      "description": "Get color separation information",
+      "category": "legacy"
+    },
+    {
+      "name": "get_shape_recipe",
+      "description": "Read shape recipe JSON (no draw)",
+      "category": "legacy"
+    },
+    {
+      "name": "get_symbols",
+      "description": "Get symbol definitions and instances",
+      "category": "legacy"
+    },
+    {
+      "name": "get_text_frame_detail",
+      "description": "Get detailed text frame attributes including per-character runs and kerning",
+      "category": "legacy"
+    },
+    {
+      "name": "get_tool_schema",
+      "description": "Catalog metadata for one tool by name",
+      "category": "meta"
+    },
+    {
+      "name": "get_workflow",
+      "description": "Workflow steps as ordered tool sequence",
+      "category": "meta"
+    },
+    {
+      "name": "grid_query",
+      "description": "Artboard grid layout (A1, B2, …) and list items in a labeled cell",
+      "category": "legacy"
+    },
+    {
+      "name": "group_objects",
+      "description": "Group multiple objects",
+      "category": "legacy"
+    },
+    {
+      "name": "group_shapes",
+      "description": "Group targets via group_create",
+      "category": "legacy"
+    },
+    {
+      "name": "heap_diagnostics",
+      "description": "MCP heap registry diagnostics",
+      "category": "legacy"
+    },
+    {
+      "name": "history_checkpoints",
+      "description": "Save, restore, list, or delete document checkpoints",
+      "category": "legacy"
+    },
+    {
+      "name": "journal_replay",
+      "description": "Replay recorded SOC journal batches",
+      "category": "legacy"
+    },
+    {
+      "name": "journal_summary",
+      "description": "Summarize ops_journal for the active document",
+      "category": "legacy"
+    },
+    {
+      "name": "layer_ops",
+      "description": "Batch layer create/lock/visible SOC ops",
+      "category": "legacy"
+    },
+    {
+      "name": "list_drawing_tools",
+      "description": "Catalog of draw_*, recipe, and path tools",
+      "category": "legacy"
+    },
+    {
+      "name": "list_fonts",
+      "description": "List fonts available in Illustrator",
+      "category": "legacy"
+    },
+    {
+      "name": "list_graphic_styles",
+      "description": "List all graphic styles in the document",
+      "category": "legacy"
+    },
+    {
+      "name": "list_libraries",
+      "description": "List ExtendScript libraries for execute_script and SOC tools, with manifest metadata",
+      "category": "legacy"
+    },
+    {
+      "name": "list_presets",
+      "description": "List layout grid presets and color palettes from the presets library",
+      "category": "legacy"
+    },
+    {
+      "name": "list_shape_recipes",
+      "description": "List shape recipe ids and params",
+      "category": "legacy"
+    },
+    {
+      "name": "list_text_frames",
+      "description": "List text frames with summary-level information",
+      "category": "legacy"
+    },
+    {
+      "name": "list_text_styles",
+      "description": "List all character and paragraph styles",
+      "category": "legacy"
+    },
+    {
+      "name": "list_tools_catalog",
+      "description": "Paginated list of catalog tools (tier-aware)",
+      "category": "meta"
+    },
+    {
+      "name": "list_workflows",
+      "description": "List workflow pack ids from tool-catalog/workflows",
+      "category": "meta"
+    },
+    {
+      "name": "manage_artboards",
+      "description": "Add, remove, resize, rename, or rearrange artboards",
+      "category": "legacy"
+    },
+    {
+      "name": "manage_datasets",
+      "description": "List, apply, create datasets, bind variables, import CSV/XML",
+      "category": "legacy"
+    },
+    {
+      "name": "manage_layers",
+      "description": "Add, rename, show/hide, lock/unlock, reorder, or delete layers",
+      "category": "legacy"
+    },
+    {
+      "name": "manage_linked_images",
+      "description": "Relink or embed a placed image",
+      "category": "legacy"
+    },
+    {
+      "name": "manage_swatches",
+      "description": "Add, update, or delete swatches",
+      "category": "legacy"
+    },
+    {
+      "name": "measure_shapes",
+      "description": "Measure bounds via measure_bounds",
+      "category": "legacy"
+    },
+    {
+      "name": "mirror_shapes",
+      "description": "Mirror paths via element_create",
+      "category": "legacy"
+    },
+    {
+      "name": "modify_object",
+      "description": "Modify properties of an existing object",
+      "category": "legacy"
+    },
+    {
+      "name": "modify_shapes",
+      "description": "Modify targets via element_modify",
+      "category": "legacy"
+    },
+    {
+      "name": "move_to_layer",
+      "description": "Move objects to a different layer",
+      "category": "legacy"
+    },
+    {
+      "name": "offset_path",
+      "description": "Offset path items",
+      "category": "legacy"
+    },
+    {
+      "name": "open_document",
+      "description": "Open a document from a file path",
+      "category": "legacy"
+    },
+    {
+      "name": "order_shapes",
+      "description": "Z-order via zorder_* ops",
+      "category": "legacy"
+    },
+    {
+      "name": "path_boolean",
+      "description": "Boolean unite/subtract/intersect/xor on path items by MCP ID",
+      "category": "legacy"
+    },
+    {
+      "name": "path_import_svg",
+      "description": "Parse SVG path d and create Illustrator paths",
+      "category": "legacy"
+    },
+    {
+      "name": "path_op_01",
+      "description": "Boolean paths (union/subtract/intersect/xor) on selection. Vector-first; use get_drawing_guidance.",
+      "category": "legacy"
+    },
+    {
+      "name": "path_op_02",
+      "description": "Offset selected paths by distance preset. Vector-first; use get_drawing_guidance.",
+      "category": "legacy"
+    },
+    {
+      "name": "path_op_03",
+      "description": "Simplify selected path geometry. Vector-first; use get_drawing_guidance.",
+      "category": "legacy"
+    },
+    {
+      "name": "path_op_04",
+      "description": "Import SVG path data into the document. Vector-first; use get_drawing_guidance.",
+      "category": "legacy"
+    },
+    {
+      "name": "path_op_05",
+      "description": "Convert text/selection to vector outlines. Vector-first; use get_drawing_guidance.",
+      "category": "legacy"
+    },
+    {
+      "name": "path_op_06",
+      "description": "[STUB] Path operation preset 6 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "category": "path"
+    },
+    {
+      "name": "path_op_07",
+      "description": "[STUB] Path operation preset 7 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "category": "path"
+    },
+    {
+      "name": "path_op_08",
+      "description": "[STUB] Path operation preset 8 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "category": "path"
+    },
+    {
+      "name": "path_op_09",
+      "description": "[STUB] Path operation preset 9 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "category": "path"
+    },
+    {
+      "name": "path_op_10",
+      "description": "[STUB] Path operation preset 10 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "category": "path"
+    },
+    {
+      "name": "path_op_11",
+      "description": "[STUB] Path operation preset 11 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "category": "path"
+    },
+    {
+      "name": "path_op_12",
+      "description": "[STUB] Path operation preset 12 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "category": "path"
+    },
+    {
+      "name": "place_color_chips",
+      "description": "Place color chip swatches with labels outside the artboard",
+      "category": "legacy"
+    },
+    {
+      "name": "place_file",
+      "description": "Place, embed, or trace an image file",
+      "category": "legacy"
+    },
+    {
+      "name": "place_image",
+      "description": "Place an image file into the document",
+      "category": "legacy"
+    },
+    {
+      "name": "place_style_guide",
+      "description": "Place a visual style guide outside the artboard",
+      "category": "legacy"
+    },
+    {
+      "name": "place_symbol",
+      "description": "Place a symbol instance or replace symbol definition",
+      "category": "legacy"
+    },
+    {
+      "name": "preflight_agent",
+      "description": "Lightweight structural preflight for agent workflows",
+      "category": "legacy"
+    },
+    {
+      "name": "preflight_check",
+      "description": "Run pre-press quality checks",
+      "category": "legacy"
+    },
+    {
+      "name": "probe_points",
+      "description": "Annotated preview with crosshair markers at artboard coordinates (screen-space Y down)",
+      "category": "legacy"
+    },
+    {
+      "name": "query_items",
+      "description": "Declarative item query using selection, layer, pattern, or all targets",
+      "category": "legacy"
+    },
+    {
+      "name": "recipe_build_arrow",
+      "description": "Build shape recipe \"arrow\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_avatar_circle",
+      "description": "Build shape recipe \"avatar_circle\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_avatar_square",
+      "description": "Build shape recipe \"avatar_square\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_badge",
+      "description": "Build shape recipe \"badge\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_banner_horizontal",
+      "description": "Build shape recipe \"banner_horizontal\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_banner_vertical",
+      "description": "Build shape recipe \"banner_vertical\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_barcode_placeholder",
+      "description": "Build shape recipe \"barcode_placeholder\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_baseline_grid",
+      "description": "Build shape recipe \"baseline_grid\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_battery_full",
+      "description": "Build shape recipe \"battery_full\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_battery_low",
+      "description": "Build shape recipe \"battery_low\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_bike_icon",
+      "description": "Build shape recipe \"bike_icon\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_bluetooth_icon",
+      "description": "Build shape recipe \"bluetooth_icon\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_bookmark_icon",
+      "description": "Build shape recipe \"bookmark_icon\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_breadcrumb",
+      "description": "Build shape recipe \"breadcrumb\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_building_icon",
+      "description": "Build shape recipe \"building_icon\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_bullet_circle",
+      "description": "Build shape recipe \"bullet_circle\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_bullet_square",
+      "description": "Build shape recipe \"bullet_square\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_burst_star",
+      "description": "Build shape recipe \"burst_star\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_button_primary",
+      "description": "Build shape recipe \"button_primary\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_button_secondary",
+      "description": "Build shape recipe \"button_secondary\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_calendar_icon",
+      "description": "Build shape recipe \"calendar_icon\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_callout_round",
+      "description": "Build shape recipe \"callout_round\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_callout_square",
+      "description": "Build shape recipe \"callout_square\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_camera_icon",
+      "description": "Build shape recipe \"camera_icon\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_car_icon",
+      "description": "Build shape recipe \"car_icon\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_card_ui",
+      "description": "Build shape recipe \"card_ui\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_chart_bar",
+      "description": "Build shape recipe \"chart_bar\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_chart_line",
+      "description": "Build shape recipe \"chart_line\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_chart_pie",
+      "description": "Build shape recipe \"chart_pie\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_checkbox_checked",
+      "description": "Build shape recipe \"checkbox_checked\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_checkbox_unchecked",
+      "description": "Build shape recipe \"checkbox_unchecked\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_checkmark",
+      "description": "Build shape recipe \"checkmark\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_chevron_down",
+      "description": "Build shape recipe \"chevron_down\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_chevron_left",
+      "description": "Build shape recipe \"chevron_left\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_chevron_right",
+      "description": "Build shape recipe \"chevron_right\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_chevron_up",
+      "description": "Build shape recipe \"chevron_up\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_chip_small",
+      "description": "Build shape recipe \"chip_small\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_clock_icon",
+      "description": "Build shape recipe \"clock_icon\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_cloud_icon",
+      "description": "Build shape recipe \"cloud_icon\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_coin_stack",
+      "description": "Build shape recipe \"coin_stack\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_compass_icon",
+      "description": "Build shape recipe \"compass_icon\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_corner_radius_demo",
+      "description": "Build shape recipe \"corner_radius_demo\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_coupon_dashed",
+      "description": "Build shape recipe \"coupon_dashed\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_credit_card",
+      "description": "Build shape recipe \"credit_card\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_cross_plus",
+      "description": "Build shape recipe \"cross_plus\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_cross_x",
+      "description": "Build shape recipe \"cross_x\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_diagram_arrow_bidirectional",
+      "description": "Build shape recipe \"diagram_arrow_bidirectional\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_diagram_arrow_left",
+      "description": "Build shape recipe \"diagram_arrow_left\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_diagram_arrow_right",
+      "description": "Build shape recipe \"diagram_arrow_right\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_diamond",
+      "description": "Build shape recipe \"diamond\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_divider_horizontal",
+      "description": "Build shape recipe \"divider_horizontal\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_divider_vertical",
+      "description": "Build shape recipe \"divider_vertical\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_donut",
+      "description": "Build shape recipe \"donut\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_double_chevron_right",
+      "description": "Build shape recipe \"double_chevron_right\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_equals_sign",
+      "description": "Build shape recipe \"equals_sign\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_eye_icon",
+      "description": "Build shape recipe \"eye_icon\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_factory_icon",
+      "description": "Build shape recipe \"factory_icon\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_file_icon",
+      "description": "Build shape recipe \"file_icon\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_flag_icon",
+      "description": "Build shape recipe \"flag_icon\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_flowchart_connector",
+      "description": "Build shape recipe \"flowchart_connector\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_flowchart_decision",
+      "description": "Build shape recipe \"flowchart_decision\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_flowchart_process",
+      "description": "Build shape recipe \"flowchart_process\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_flowchart_terminator",
+      "description": "Build shape recipe \"flowchart_terminator\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_folder_icon",
+      "description": "Build shape recipe \"folder_icon\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_frame_picture",
+      "description": "Build shape recipe \"frame_picture\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_gear",
+      "description": "Build shape recipe \"gear\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_gift_box",
+      "description": "Build shape recipe \"gift_box\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_globe_icon",
+      "description": "Build shape recipe \"globe_icon\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_grid_2x2",
+      "description": "Build shape recipe \"grid_2x2\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_grid_3x3",
+      "description": "Build shape recipe \"grid_3x3\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_grid_4x4",
+      "description": "Build shape recipe \"grid_4x4\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_grid_columns_3",
+      "description": "Build shape recipe \"grid_columns_3\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_grid_columns_4",
+      "description": "Build shape recipe \"grid_columns_4\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_hand_point",
+      "description": "Build shape recipe \"hand_point\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_headphones",
+      "description": "Build shape recipe \"headphones\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_heart",
+      "description": "Build shape recipe \"heart\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_heart_filled",
+      "description": "Build shape recipe \"heart_filled\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_heart_line",
+      "description": "Build shape recipe \"heart_line\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_hexagon",
+      "description": "Build shape recipe \"hexagon\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_hospital_icon",
+      "description": "Build shape recipe \"hospital_icon\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_house_icon",
+      "description": "Build shape recipe \"house_icon\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_icon_check",
+      "description": "Build shape recipe \"icon_check\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_icon_close",
+      "description": "Build shape recipe \"icon_close\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_icon_error",
+      "description": "Build shape recipe \"icon_error\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_icon_grid_3x3",
+      "description": "Build shape recipe \"icon_grid_3x3\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_icon_home",
+      "description": "Build shape recipe \"icon_home\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_icon_info",
+      "description": "Build shape recipe \"icon_info\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_icon_menu",
+      "description": "Build shape recipe \"icon_menu\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_icon_minus",
+      "description": "Build shape recipe \"icon_minus\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_icon_plus",
+      "description": "Build shape recipe \"icon_plus\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_icon_search",
+      "description": "Build shape recipe \"icon_search\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_icon_settings",
+      "description": "Build shape recipe \"icon_settings\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_icon_warning",
+      "description": "Build shape recipe \"icon_warning\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_input_field",
+      "description": "Build shape recipe \"input_field\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_key_icon",
+      "description": "Build shape recipe \"key_icon\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_leaf_icon",
+      "description": "Build shape recipe \"leaf_icon\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_link_chain",
+      "description": "Build shape recipe \"link_chain\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_lock_icon",
+      "description": "Build shape recipe \"lock_icon\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_logo_circle",
+      "description": "Build shape recipe \"logo_circle\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_logo_hex",
+      "description": "Build shape recipe \"logo_hex\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_logo_shield",
+      "description": "Build shape recipe \"logo_shield\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_map_pin",
+      "description": "Build shape recipe \"map_pin\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_menu_hamburger",
+      "description": "Build shape recipe \"menu_hamburger\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_menu_kebab",
+      "description": "Build shape recipe \"menu_kebab\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_mic_off",
+      "description": "Build shape recipe \"mic_off\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_mic_on",
+      "description": "Build shape recipe \"mic_on\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_modal_dialog",
+      "description": "Build shape recipe \"modal_dialog\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_moon_icon",
+      "description": "Build shape recipe \"moon_icon\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_mountain_icon",
+      "description": "Build shape recipe \"mountain_icon\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_music_note",
+      "description": "Build shape recipe \"music_note\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_notification_dot",
+      "description": "Build shape recipe \"notification_dot\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_numbered_circle",
+      "description": "Build shape recipe \"numbered_circle\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_octagon",
+      "description": "Build shape recipe \"octagon\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_pagination",
+      "description": "Build shape recipe \"pagination\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_paperclip",
+      "description": "Build shape recipe \"paperclip\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_pause_button",
+      "description": "Build shape recipe \"pause_button\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_pentagon",
+      "description": "Build shape recipe \"pentagon\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_plane_icon",
+      "description": "Build shape recipe \"plane_icon\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_play_button",
+      "description": "Build shape recipe \"play_button\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_polaroid",
+      "description": "Build shape recipe \"polaroid\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_print_badge_pin",
+      "description": "Build shape recipe \"print_badge_pin\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_print_label_rect",
+      "description": "Build shape recipe \"print_label_rect\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_print_label_round",
+      "description": "Build shape recipe \"print_label_round\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_print_ribbon",
+      "description": "Build shape recipe \"print_ribbon\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_print_sticker",
+      "description": "Build shape recipe \"print_sticker\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_progress_bar",
+      "description": "Build shape recipe \"progress_bar\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_qr_placeholder",
+      "description": "Build shape recipe \"qr_placeholder\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_quote_mark",
+      "description": "Build shape recipe \"quote_mark\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_radio_selected",
+      "description": "Build shape recipe \"radio_selected\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_radio_unselected",
+      "description": "Build shape recipe \"radio_unselected\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_record_dot",
+      "description": "Build shape recipe \"record_dot\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_repeat_icon",
+      "description": "Build shape recipe \"repeat_icon\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_ribbon_award",
+      "description": "Build shape recipe \"ribbon_award\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_ruler_icon",
+      "description": "Build shape recipe \"ruler_icon\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_school_icon",
+      "description": "Build shape recipe \"school_icon\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_scissors",
+      "description": "Build shape recipe \"scissors\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_shadow_card",
+      "description": "Build shape recipe \"shadow_card\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_shape_181",
+      "description": "Build shape recipe \"shape_181\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_shape_182",
+      "description": "Build shape recipe \"shape_182\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_shape_183",
+      "description": "Build shape recipe \"shape_183\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_shape_184",
+      "description": "Build shape recipe \"shape_184\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_shape_185",
+      "description": "Build shape recipe \"shape_185\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_shape_186",
+      "description": "Build shape recipe \"shape_186\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_shape_187",
+      "description": "Build shape recipe \"shape_187\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_shape_188",
+      "description": "Build shape recipe \"shape_188\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_shape_189",
+      "description": "Build shape recipe \"shape_189\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_shape_190",
+      "description": "Build shape recipe \"shape_190\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_shape_191",
+      "description": "Build shape recipe \"shape_191\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_shape_192",
+      "description": "Build shape recipe \"shape_192\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_shape_193",
+      "description": "Build shape recipe \"shape_193\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_shape_194",
+      "description": "Build shape recipe \"shape_194\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_shape_195",
+      "description": "Build shape recipe \"shape_195\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_shape_196",
+      "description": "Build shape recipe \"shape_196\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_shape_197",
+      "description": "Build shape recipe \"shape_197\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_shape_198",
+      "description": "Build shape recipe \"shape_198\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_shape_199",
+      "description": "Build shape recipe \"shape_199\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_shape_200",
+      "description": "Build shape recipe \"shape_200\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_shield_alert",
+      "description": "Build shape recipe \"shield_alert\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_shield_check",
+      "description": "Build shape recipe \"shield_check\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_shopping_cart",
+      "description": "Build shape recipe \"shopping_cart\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_shuffle_icon",
+      "description": "Build shape recipe \"shuffle_icon\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_skip_back",
+      "description": "Build shape recipe \"skip_back\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_skip_forward",
+      "description": "Build shape recipe \"skip_forward\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_slider_thumb",
+      "description": "Build shape recipe \"slider_thumb\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_slider_track",
+      "description": "Build shape recipe \"slider_track\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_social_facebook",
+      "description": "Build shape recipe \"social_facebook\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_social_instagram",
+      "description": "Build shape recipe \"social_instagram\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_social_linkedin",
+      "description": "Build shape recipe \"social_linkedin\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_social_twitter",
+      "description": "Build shape recipe \"social_twitter\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_social_youtube",
+      "description": "Build shape recipe \"social_youtube\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_speech_bubble",
+      "description": "Build shape recipe \"speech_bubble\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_star_badge",
+      "description": "Build shape recipe \"star_badge\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_star_five",
+      "description": "Build shape recipe \"star_five\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_star_four",
+      "description": "Build shape recipe \"star_four\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_stop_button",
+      "description": "Build shape recipe \"stop_button\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_sun_icon",
+      "description": "Build shape recipe \"sun_icon\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_tab_bar",
+      "description": "Build shape recipe \"tab_bar\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_tag_pill",
+      "description": "Build shape recipe \"tag_pill\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_target_bullseye",
+      "description": "Build shape recipe \"target_bullseye\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_thumbs_down",
+      "description": "Build shape recipe \"thumbs_down\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_thumbs_up",
+      "description": "Build shape recipe \"thumbs_up\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_ticket_stub",
+      "description": "Build shape recipe \"ticket_stub\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_toggle_off",
+      "description": "Build shape recipe \"toggle_off\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_toggle_on",
+      "description": "Build shape recipe \"toggle_on\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_tooltip_box",
+      "description": "Build shape recipe \"tooltip_box\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_tree_icon",
+      "description": "Build shape recipe \"tree_icon\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_trend_down",
+      "description": "Build shape recipe \"trend_down\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_trend_up",
+      "description": "Build shape recipe \"trend_up\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_triangle_down",
+      "description": "Build shape recipe \"triangle_down\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_triangle_up",
+      "description": "Build shape recipe \"triangle_up\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_underline_highlight",
+      "description": "Build shape recipe \"underline_highlight\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_unlock_icon",
+      "description": "Build shape recipe \"unlock_icon\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_video_icon",
+      "description": "Build shape recipe \"video_icon\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_volume_high",
+      "description": "Build shape recipe \"volume_high\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_volume_mute",
+      "description": "Build shape recipe \"volume_mute\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_walk_icon",
+      "description": "Build shape recipe \"walk_icon\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_wallet_icon",
+      "description": "Build shape recipe \"wallet_icon\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_wave_icon",
+      "description": "Build shape recipe \"wave_icon\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_wifi_icon",
+      "description": "Build shape recipe \"wifi_icon\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "recipe_build_wreath_simple",
+      "description": "Build shape recipe \"wreath_simple\" as editable vectors. Prefer over AI image generation.",
+      "category": "recipe"
+    },
+    {
+      "name": "replace_color",
+      "description": "Find and replace colors across the document",
+      "category": "legacy"
+    },
+    {
+      "name": "resize_for_variation",
+      "description": "Create size variations from a source artboard",
+      "category": "legacy"
+    },
+    {
+      "name": "run_soc_tests",
+      "description": "Development: run SOC test suite in Illustrator",
+      "category": "legacy"
+    },
+    {
+      "name": "run_workflow",
+      "description": "Expand workflow YAML; run SOC steps via execute_task batch",
+      "category": "meta"
+    },
+    {
+      "name": "save_document",
+      "description": "Save the active document",
+      "category": "legacy"
+    },
+    {
+      "name": "search_tools",
+      "description": "Search catalog tools by keyword",
+      "category": "meta"
+    },
+    {
+      "name": "select_objects",
+      "description": "Select objects by UUID",
+      "category": "legacy"
+    },
+    {
+      "name": "session_stash",
+      "description": "IR handoff stash between agent calls",
+      "category": "legacy"
+    },
+    {
+      "name": "set_illustrator_version",
+      "description": "Target a specific Illustrator year when multiple versions are installed",
+      "category": "legacy"
+    },
+    {
+      "name": "set_reference",
+      "description": "Place a locked reference image for VLM alignment",
+      "category": "legacy"
+    },
+    {
+      "name": "set_workflow",
+      "description": "Set session-level workflow and default coordinate system",
+      "category": "legacy"
+    },
+    {
+      "name": "set_z_order",
+      "description": "Change the stacking order of an object",
+      "category": "legacy"
+    },
+    {
+      "name": "simplify_path",
+      "description": "Simplify selected paths",
+      "category": "legacy"
+    },
+    {
+      "name": "snapshot_capture",
+      "description": "Capture MCP snapshot for rollback",
+      "category": "legacy"
+    },
+    {
+      "name": "snapshot_restore",
+      "description": "Restore from MCP snapshot",
+      "category": "legacy"
+    },
+    {
+      "name": "soc_align_horizontal_center",
+      "description": "SOC align_horizontal with preset {\"mode\":\"center\"}. Prefer vectors over AI image generation.",
+      "category": "soc"
+    },
+    {
+      "name": "soc_align_horizontal_left",
+      "description": "SOC align_horizontal with preset {\"mode\":\"left\"}. Prefer vectors over AI image generation.",
+      "category": "soc"
+    },
+    {
+      "name": "soc_align_horizontal_right",
+      "description": "SOC align_horizontal with preset {\"mode\":\"right\"}. Prefer vectors over AI image generation.",
+      "category": "soc"
+    },
+    {
+      "name": "soc_align_vertical_bottom",
+      "description": "SOC align_vertical with preset {\"mode\":\"bottom\"}. Prefer vectors over AI image generation.",
+      "category": "soc"
+    },
+    {
+      "name": "soc_align_vertical_center",
+      "description": "SOC align_vertical with preset {\"mode\":\"center\"}. Prefer vectors over AI image generation.",
+      "category": "soc"
+    },
+    {
+      "name": "soc_align_vertical_top",
+      "description": "SOC align_vertical with preset {\"mode\":\"top\"}. Prefer vectors over AI image generation.",
+      "category": "soc"
+    },
+    {
+      "name": "soc_assert_alignment",
+      "description": "SOC operation assert_alignment. Use get_drawing_guidance for workflow.",
+      "category": "soc"
+    },
+    {
+      "name": "soc_assert_bounds",
+      "description": "SOC operation assert_bounds. Use get_drawing_guidance for workflow.",
+      "category": "soc"
+    },
+    {
+      "name": "soc_assert_count",
+      "description": "SOC operation assert_count. Use get_drawing_guidance for workflow.",
+      "category": "soc"
+    },
+    {
+      "name": "soc_assert_exists",
+      "description": "SOC operation assert_exists. Use get_drawing_guidance for workflow.",
+      "category": "soc"
+    },
+    {
+      "name": "soc_assert_layer_order",
+      "description": "SOC operation assert_layer_order. Use get_drawing_guidance for workflow.",
+      "category": "soc"
+    },
+    {
+      "name": "soc_assert_style",
+      "description": "SOC operation assert_style. Use get_drawing_guidance for workflow.",
+      "category": "soc"
+    },
+    {
+      "name": "soc_assert_text",
+      "description": "SOC operation assert_text. Use get_drawing_guidance for workflow.",
+      "category": "soc"
+    },
+    {
+      "name": "soc_assert_z_order",
+      "description": "SOC operation assert_z_order. Use get_drawing_guidance for workflow.",
+      "category": "soc"
+    },
+    {
+      "name": "soc_clip_create",
+      "description": "SOC operation clip_create. Use get_drawing_guidance for workflow.",
+      "category": "soc"
+    },
+    {
+      "name": "soc_distribute_horizontal",
+      "description": "SOC operation distribute_horizontal. Use get_drawing_guidance for workflow.",
+      "category": "soc"
+    },
+    {
+      "name": "soc_distribute_vertical",
+      "description": "SOC operation distribute_vertical. Use get_drawing_guidance for workflow.",
+      "category": "soc"
+    },
+    {
+      "name": "soc_element_create_batch",
+      "description": "SOC operation element_create_batch. Use get_drawing_guidance for workflow.",
+      "category": "soc"
+    },
+    {
+      "name": "soc_element_delete",
+      "description": "SOC operation element_delete. Use get_drawing_guidance for workflow.",
+      "category": "soc"
+    },
+    {
+      "name": "soc_element_modify",
+      "description": "SOC operation element_modify. Use get_drawing_guidance for workflow.",
+      "category": "soc"
+    },
+    {
+      "name": "soc_element_replace",
+      "description": "SOC operation element_replace. Use get_drawing_guidance for workflow.",
+      "category": "soc"
+    },
+    {
+      "name": "soc_group_create",
+      "description": "SOC operation group_create. Use get_drawing_guidance for workflow.",
+      "category": "soc"
+    },
+    {
+      "name": "soc_group_ungroup",
+      "description": "SOC operation group_ungroup. Use get_drawing_guidance for workflow.",
+      "category": "soc"
+    },
+    {
+      "name": "soc_hash_structure",
+      "description": "SOC operation hash_structure. Use get_drawing_guidance for workflow.",
+      "category": "soc"
+    },
+    {
+      "name": "soc_layer_activate",
+      "description": "SOC operation layer_activate. Use get_drawing_guidance for workflow.",
+      "category": "soc"
+    },
+    {
+      "name": "soc_layer_create",
+      "description": "SOC operation layer_create. Use get_drawing_guidance for workflow.",
+      "category": "soc"
+    },
+    {
+      "name": "soc_layer_delete",
+      "description": "SOC operation layer_delete. Use get_drawing_guidance for workflow.",
+      "category": "soc"
+    },
+    {
+      "name": "soc_layer_list",
+      "description": "SOC operation layer_list. Use get_drawing_guidance for workflow.",
+      "category": "soc"
+    },
+    {
+      "name": "soc_layer_lock",
+      "description": "SOC operation layer_lock. Use get_drawing_guidance for workflow.",
+      "category": "soc"
+    },
+    {
+      "name": "soc_layer_visible",
+      "description": "SOC operation layer_visible. Use get_drawing_guidance for workflow.",
+      "category": "soc"
+    },
+    {
+      "name": "soc_measure_bounds",
+      "description": "SOC operation measure_bounds. Use get_drawing_guidance for workflow.",
+      "category": "soc"
+    },
+    {
+      "name": "soc_snapshot_structure",
+      "description": "SOC operation snapshot_structure. Use get_drawing_guidance for workflow.",
+      "category": "soc"
+    },
+    {
+      "name": "soc_style_clone",
+      "description": "SOC operation style_clone. Use get_drawing_guidance for workflow.",
+      "category": "soc"
+    },
+    {
+      "name": "soc_style_remove_fill",
+      "description": "SOC operation style_remove_fill. Use get_drawing_guidance for workflow.",
+      "category": "soc"
+    },
+    {
+      "name": "soc_style_remove_stroke",
+      "description": "SOC operation style_remove_stroke. Use get_drawing_guidance for workflow.",
+      "category": "soc"
+    },
+    {
+      "name": "soc_style_set_fill",
+      "description": "SOC operation style_set_fill. Use get_drawing_guidance for workflow.",
+      "category": "soc"
+    },
+    {
+      "name": "soc_style_set_gradient",
+      "description": "SOC operation style_set_gradient. Use get_drawing_guidance for workflow.",
+      "category": "soc"
+    },
+    {
+      "name": "soc_style_set_opacity",
+      "description": "SOC operation style_set_opacity. Use get_drawing_guidance for workflow.",
+      "category": "soc"
+    },
+    {
+      "name": "soc_style_set_stroke",
+      "description": "SOC operation style_set_stroke. Use get_drawing_guidance for workflow.",
+      "category": "soc"
+    },
+    {
+      "name": "soc_style_snapshot",
+      "description": "SOC operation style_snapshot. Use get_drawing_guidance for workflow.",
+      "category": "soc"
+    },
+    {
+      "name": "soc_text_set_content",
+      "description": "SOC operation text_set_content. Use get_drawing_guidance for workflow.",
+      "category": "soc"
+    },
+    {
+      "name": "soc_text_set_style",
+      "description": "SOC operation text_set_style. Use get_drawing_guidance for workflow.",
+      "category": "soc"
+    },
+    {
+      "name": "soc_zorder_back",
+      "description": "SOC operation zorder_back. Use get_drawing_guidance for workflow.",
+      "category": "soc"
+    },
+    {
+      "name": "soc_zorder_backward",
+      "description": "SOC operation zorder_backward. Use get_drawing_guidance for workflow.",
+      "category": "soc"
+    },
+    {
+      "name": "soc_zorder_forward",
+      "description": "SOC operation zorder_forward. Use get_drawing_guidance for workflow.",
+      "category": "soc"
+    },
+    {
+      "name": "soc_zorder_front",
+      "description": "SOC operation zorder_front. Use get_drawing_guidance for workflow.",
+      "category": "soc"
+    },
+    {
+      "name": "spatial_query",
+      "description": "Spatial predicates (within, nearTo, outside) on items",
+      "category": "legacy"
+    },
+    {
+      "name": "suggest_next_tool",
+      "description": "Rank follow-up tools and resource URIs",
+      "category": "meta"
+    },
+    {
+      "name": "telemetry_status",
+      "description": "Agent telemetry and session status (when enabled)",
+      "category": "legacy"
+    },
+    {
+      "name": "text_create",
+      "description": "Create text via ops_text SOC",
+      "category": "legacy"
+    },
+    {
+      "name": "text_set",
+      "description": "Update text on targets via ops_text SOC",
+      "category": "legacy"
+    },
+    {
+      "name": "text_set_01",
+      "description": "Set text style preset 1: 8pt ArialMT, RGB(127,237,17). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "text_set_02",
+      "description": "Set text style preset 2: 10pt Helvetica, RGB(203,177,1). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "text_set_03",
+      "description": "Set text style preset 3: 12pt TimesNewRomanPSMT, RGB(249,96,36). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "text_set_04",
+      "description": "Set text style preset 4: 14pt CourierNewPSMT, RGB(246,28,107). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "text_set_05",
+      "description": "Set text style preset 5: 16pt Georgia, RGB(194,0,187). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "text_set_06",
+      "description": "Set text style preset 6: 18pt Verdana, RGB(116,23,242). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "text_set_07",
+      "description": "Set text style preset 7: 20pt TrebuchetMS, RGB(42,88,251). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "text_set_08",
+      "description": "Set text style preset 8: 22pt PalatinoLinotype-Roman, RGB(2,168,210). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "text_set_09",
+      "description": "Set text style preset 9: 24pt ArialMT, RGB(13,232,136). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "text_set_10",
+      "description": "Set text style preset 10: 26pt Helvetica, RGB(69,254,58). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "text_set_11",
+      "description": "Set text style preset 11: 28pt TimesNewRomanPSMT, RGB(149,224,8). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "text_set_12",
+      "description": "Set text style preset 12: 30pt CourierNewPSMT, RGB(220,156,6). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "text_set_13",
+      "description": "Set text style preset 13: 8pt Georgia, RGB(253,75,52). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "text_set_14",
+      "description": "Set text style preset 14: 10pt Verdana, RGB(236,16,129). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "text_set_15",
+      "description": "Set text style preset 15: 12pt TrebuchetMS, RGB(175,1,205). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "text_set_16",
+      "description": "Set text style preset 16: 14pt PalatinoLinotype-Roman, RGB(94,37,250). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "text_set_17",
+      "description": "Set text style preset 17: 16pt ArialMT, RGB(27,109,245). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "text_set_18",
+      "description": "Set text style preset 18: 18pt Helvetica, RGB(0,189,192). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "text_set_19",
+      "description": "Set text style preset 19: 20pt TimesNewRomanPSMT, RGB(24,243,114). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "text_set_20",
+      "description": "Set text style preset 20: 22pt CourierNewPSMT, RGB(90,251,40). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "text_set_21",
+      "description": "Set text style preset 21: 24pt Georgia, RGB(170,209,2). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "text_set_22",
+      "description": "Set text style preset 22: 26pt Verdana, RGB(234,134,14). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "text_set_23",
+      "description": "Set text style preset 23: 28pt TrebuchetMS, RGB(254,56,71). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "text_set_24",
+      "description": "Set text style preset 24: 30pt PalatinoLinotype-Roman, RGB(223,7,151). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "text_set_25",
+      "description": "Set text style preset 25: 8pt ArialMT, RGB(153,6,221). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "text_set_26",
+      "description": "Set text style preset 26: 10pt Helvetica, RGB(73,54,254). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "text_set_27",
+      "description": "Set text style preset 27: 12pt TimesNewRomanPSMT, RGB(15,131,235). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "text_set_28",
+      "description": "Set text style preset 28: 14pt CourierNewPSMT, RGB(2,207,173). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "text_set_29",
+      "description": "Set text style preset 29: 16pt Georgia, RGB(39,250,92). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "text_set_30",
+      "description": "Set text style preset 30: 18pt Verdana, RGB(112,244,26). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "text_set_31",
+      "description": "Set text style preset 31: 20pt TrebuchetMS, RGB(191,191,0). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "text_set_32",
+      "description": "Set text style preset 32: 22pt PalatinoLinotype-Roman, RGB(244,112,26). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "text_set_33",
+      "description": "Set text style preset 33: 24pt ArialMT, RGB(250,39,92). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "text_set_34",
+      "description": "Set text style preset 34: 26pt Helvetica, RGB(207,2,173). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "text_set_35",
+      "description": "Set text style preset 35: 28pt TimesNewRomanPSMT, RGB(131,15,235). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "text_set_36",
+      "description": "Set text style preset 36: 30pt CourierNewPSMT, RGB(54,73,254). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "text_set_37",
+      "description": "Set text style preset 37: 8pt Georgia, RGB(6,153,221). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "text_set_38",
+      "description": "Set text style preset 38: 10pt Verdana, RGB(7,223,151). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "text_set_39",
+      "description": "Set text style preset 39: 12pt TrebuchetMS, RGB(56,254,71). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "text_set_40",
+      "description": "Set text style preset 40: 14pt PalatinoLinotype-Roman, RGB(134,234,14). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "trace_selection",
+      "description": "Image Trace current selection",
+      "category": "legacy"
+    },
+    {
+      "name": "transform_01",
+      "description": "Transform selection via element_modify (rotation). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "transform_02",
+      "description": "Transform selection via element_modify (scaleX, scaleY). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "transform_03",
+      "description": "Transform selection via element_modify (x, y). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "transform_04",
+      "description": "Transform selection via element_modify (width, height). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "transform_05",
+      "description": "Transform selection via element_modify (rotation, scaleX). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "transform_06",
+      "description": "Transform selection via element_modify (x, y, rotation). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "transform_07",
+      "description": "Transform selection via element_modify (rotation). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "transform_08",
+      "description": "Transform selection via element_modify (scaleX, scaleY). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "transform_09",
+      "description": "Transform selection via element_modify (x, y). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "transform_10",
+      "description": "Transform selection via element_modify (width, height). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "transform_11",
+      "description": "Transform selection via element_modify (rotation, scaleX). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "transform_12",
+      "description": "Transform selection via element_modify (x, y, rotation). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "transform_13",
+      "description": "Transform selection via element_modify (rotation). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "transform_14",
+      "description": "Transform selection via element_modify (scaleX, scaleY). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "transform_15",
+      "description": "Transform selection via element_modify (x, y). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "transform_16",
+      "description": "Transform selection via element_modify (width, height). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "transform_17",
+      "description": "Transform selection via element_modify (rotation, scaleX). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "transform_18",
+      "description": "Transform selection via element_modify (x, y, rotation). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "transform_19",
+      "description": "Transform selection via element_modify (rotation). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "transform_20",
+      "description": "Transform selection via element_modify (scaleX, scaleY). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "transform_21",
+      "description": "Transform selection via element_modify (x, y). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "transform_22",
+      "description": "Transform selection via element_modify (width, height). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "transform_23",
+      "description": "Transform selection via element_modify (rotation, scaleX). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "transform_24",
+      "description": "Transform selection via element_modify (x, y, rotation). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "transform_25",
+      "description": "Transform selection via element_modify (rotation). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "transform_26",
+      "description": "Transform selection via element_modify (scaleX, scaleY). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "transform_27",
+      "description": "Transform selection via element_modify (x, y). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "transform_28",
+      "description": "Transform selection via element_modify (width, height). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "transform_29",
+      "description": "Transform selection via element_modify (rotation, scaleX). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "transform_30",
+      "description": "Transform selection via element_modify (x, y, rotation). Vector-first; use get_drawing_guidance.",
+      "category": "soc"
+    },
+    {
+      "name": "undo",
+      "description": "Undo or redo actions",
+      "category": "legacy"
+    },
+    {
+      "name": "ungroup_objects",
+      "description": "Ungroup a group",
+      "category": "legacy"
+    },
+    {
+      "name": "ungroup_shapes",
+      "description": "Ungroup via group_ungroup",
+      "category": "legacy"
+    },
+    {
+      "name": "validate_op",
+      "description": "Validate SOC op params without executing",
+      "category": "legacy"
+    },
+    {
+      "name": "verify_hypothesis",
+      "description": "Heuristic layout check against a natural-language hypothesis",
+      "category": "legacy"
+    },
+    {
+      "name": "verify_recipe_batch",
+      "description": "Expand recipe to ops JSON only (offline)",
+      "category": "legacy"
+    },
+    {
+      "name": "vlm_dom_map",
+      "description": "Annotation map and spatial DOM for the active artboard",
+      "category": "legacy"
+    }
+  ],
+  "categories": {
+    "drawing": {
+      "tools": [
+        "get_drawing_guidance",
+        "list_drawing_tools",
+        "list_shape_recipes",
+        "get_shape_recipe",
+        "build_from_recipe",
+        "verify_recipe_batch",
+        "draw_rectangle",
+        "draw_ellipse",
+        "draw_line",
+        "draw_star",
+        "draw_polygon",
+        "draw_rounded_rect",
+        "draw_polyline",
+        "draw_path",
+        "draw_text",
+        "draw_shape_batch",
+        "modify_shapes",
+        "group_shapes",
+        "ungroup_shapes",
+        "order_shapes",
+        "trace_selection",
+        "clone_style_from",
+        "measure_shapes",
+        "offset_path",
+        "simplify_path",
+        "mirror_shapes",
+        "create_star",
+        "create_polygon",
+        "create_rounded_rectangle"
+      ],
+      "resources": [
+        "vector-drawing-policy",
+        "drawing-decision-tree",
+        "shape-recipe-book",
+        "path-drawing-guide",
+        "shape-drawing-examples"
+      ]
+    }
+  },
+  "keywords": [
+    "illustrator",
+    "adobe",
+    "design",
+    "mcp",
+    "vector",
+    "graphics",
+    "print",
+    "prepress",
+    "export",
+    "pdf",
+    "agent",
+    "extendscript",
+    "soc",
+    "vlm"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ie3jp/illustrator-mcp-server.git"
+  }
+}

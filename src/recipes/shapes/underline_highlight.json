@@ -1,0 +1,40 @@
+{
+  "id": "underline_highlight",
+  "title": "Underline highlight",
+  "description": "Rounded rect highlight bar",
+  "params": {
+    "x": {
+      "type": "number",
+      "default": 100
+    },
+    "y": {
+      "type": "number",
+      "default": 220
+    },
+    "w": {
+      "type": "number",
+      "default": 160
+    },
+    "h": {
+      "type": "number",
+      "default": 8
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "highlight-bar",
+        "x": "{{x}}",
+        "y": "{{y}}",
+        "width": "{{w}}",
+        "height": "{{h}}",
+        "cornerRadius": 4
+      },
+      "targets": {
+        "type": "document"
+      }
+    }
+  ]
+}

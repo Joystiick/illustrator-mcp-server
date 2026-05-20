@@ -1,0 +1,58 @@
+{
+  "id": "ruler_icon",
+  "title": "Ruler Icon",
+  "description": "Ruler body with tick marks",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Bounding box size in points"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "ruler_icon_body",
+        "x": 6,
+        "y": 14,
+        "width": 36,
+        "height": 20,
+        "cornerRadius": 2,
+        "noFill": true,
+        "stroke": { "r": 51, "g": 65, "b": 85 },
+        "strokeWidth": 2
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create_batch",
+      "params": {
+        "template": {
+          "type": "line",
+          "points": [[0, 0], [0, 6]],
+          "noFill": true,
+          "stroke": { "r": 51, "g": 65, "b": 85 },
+          "strokeWidth": 1.5
+        },
+        "array": {
+          "count": 5,
+          "cols": 5,
+          "startX": 12,
+          "startY": 18,
+          "spacingX": 6,
+          "spacingY": 0
+        }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["ruler_icon_body"]
+      }
+    }
+  ]
+}

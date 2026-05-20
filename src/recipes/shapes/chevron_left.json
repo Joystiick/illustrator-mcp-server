@@ -1,0 +1,81 @@
+{
+  "id": "chevron_left",
+  "title": "Chevron left",
+  "description": "Left-pointing chevron polyline with stroke",
+  "params": {
+    "p1x": {
+      "type": "number",
+      "default": 112,
+      "description": "Top wing X"
+    },
+    "p1y": {
+      "type": "number",
+      "default": 88,
+      "description": "Top wing Y"
+    },
+    "p2x": {
+      "type": "number",
+      "default": 94,
+      "description": "Apex X"
+    },
+    "p2y": {
+      "type": "number",
+      "default": 100,
+      "description": "Apex Y"
+    },
+    "p3x": {
+      "type": "number",
+      "default": 112,
+      "description": "Bottom wing X"
+    },
+    "p3y": {
+      "type": "number",
+      "default": 112,
+      "description": "Bottom wing Y"
+    },
+    "strokeWidth": {
+      "type": "number",
+      "default": 2,
+      "description": "Stroke width in points"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "polyline",
+        "id": "chevron-left",
+        "closed": false,
+        "noFill": true,
+        "points": [
+          ["{{p1x}}", "{{p1y}}"],
+          ["{{p2x}}", "{{p2y}}"],
+          ["{{p3x}}", "{{p3y}}"]
+        ]
+      },
+      "targets": {
+        "type": "document"
+      }
+    },
+    {
+      "task": "style_set_stroke",
+      "targets": {
+        "type": "id",
+        "ids": ["chevron-left"]
+      },
+      "params": {
+        "r": 51,
+        "g": 51,
+        "b": 51,
+        "width": "{{strokeWidth}}"
+      }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["chevron-left"]
+      }
+    }
+  ]
+}

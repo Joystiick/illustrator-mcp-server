@@ -1,0 +1,125 @@
+{
+  "id": "walk_icon",
+  "title": "Walk Icon",
+  "description": "Pedestrian stick figure — head, torso, arms, and legs",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    },
+    "half": {
+      "type": "number",
+      "default": 24,
+      "description": "Horizontal center (size ÷ 2)"
+    },
+    "headY": {
+      "type": "number",
+      "default": 10,
+      "description": "Head center Y"
+    },
+    "shoulderY": {
+      "type": "number",
+      "default": 22,
+      "description": "Arm line Y"
+    },
+    "hipY": {
+      "type": "number",
+      "default": 30,
+      "description": "Leg origin Y"
+    },
+    "footY": {
+      "type": "number",
+      "default": 42,
+      "description": "Foot Y"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "walk_icon_head",
+        "cx": "{{half}}",
+        "cy": "{{headY}}",
+        "width": 8,
+        "height": 8,
+        "fill": { "r": 51, "g": 65, "b": 85 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "walk_icon_torso",
+        "x1": "{{half}}",
+        "y1": 14,
+        "x2": "{{half}}",
+        "y2": "{{hipY}}",
+        "stroke": { "r": 51, "g": 65, "b": 85 },
+        "strokeWidth": 3,
+        "noFill": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "walk_icon_arms",
+        "x1": 16,
+        "y1": "{{shoulderY}}",
+        "x2": 32,
+        "y2": "{{shoulderY}}",
+        "stroke": { "r": 51, "g": 65, "b": 85 },
+        "strokeWidth": 3,
+        "noFill": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "walk_icon_leg_l",
+        "x1": "{{half}}",
+        "y1": "{{hipY}}",
+        "x2": 18,
+        "y2": "{{footY}}",
+        "stroke": { "r": 51, "g": 65, "b": 85 },
+        "strokeWidth": 3,
+        "noFill": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "walk_icon_leg_r",
+        "x1": "{{half}}",
+        "y1": "{{hipY}}",
+        "x2": 30,
+        "y2": "{{footY}}",
+        "stroke": { "r": 51, "g": 65, "b": 85 },
+        "strokeWidth": 3,
+        "noFill": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": [
+          "walk_icon_head",
+          "walk_icon_torso",
+          "walk_icon_arms",
+          "walk_icon_leg_l",
+          "walk_icon_leg_r"
+        ]
+      }
+    }
+  ]
+}

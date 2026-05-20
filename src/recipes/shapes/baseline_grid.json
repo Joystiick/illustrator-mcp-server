@@ -1,0 +1,70 @@
+{
+  "id": "baseline_grid",
+  "title": "Baseline grid",
+  "description": "Horizontal baseline rules for typography layout",
+  "params": {
+    "x": {
+      "type": "number",
+      "default": 80,
+      "description": "Left edge (document)"
+    },
+    "y": {
+      "type": "number",
+      "default": 120,
+      "description": "Top baseline (document)"
+    },
+    "w": {
+      "type": "number",
+      "default": 320,
+      "description": "Line width"
+    },
+    "lines": {
+      "type": "number",
+      "default": 6,
+      "description": "Number of baselines"
+    },
+    "spacing": {
+      "type": "number",
+      "default": 14,
+      "description": "Vertical spacing between lines"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create_batch",
+      "params": {
+        "template": {
+          "type": "line",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              "{{w}}",
+              0
+            ]
+          ],
+          "noFill": true,
+          "stroke": {
+            "r": 209,
+            "g": 213,
+            "b": 219
+          },
+          "strokeWidth": 0.5
+        },
+        "array": {
+          "count": "{{lines}}",
+          "cols": 1,
+          "startX": "{{x}}",
+          "startY": "{{y}}",
+          "spacingX": 0,
+          "spacingY": "{{spacing}}"
+        }
+      },
+      "targets": {
+        "type": "document"
+      }
+    }
+  ]
+}

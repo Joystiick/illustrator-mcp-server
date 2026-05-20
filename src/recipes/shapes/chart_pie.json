@@ -1,0 +1,56 @@
+{
+  "id": "chart_pie",
+  "title": "Chart Pie",
+  "description": "Pie chart disc with a highlighted slice wedge",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "chart_pie_base",
+        "cx": 24,
+        "cy": 24,
+        "width": 36,
+        "height": 36,
+        "fill": { "r": 203, "g": 213, "b": 225 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "chart_pie_slice",
+        "closed": true,
+        "points": [[24, 24], [24, 6], [40, 14], [38, 32], [24, 24]],
+        "fill": { "r": 59, "g": 130, "b": 246 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "chart_pie_slice_alt",
+        "closed": true,
+        "points": [[24, 24], [10, 18], [12, 34], [24, 24]],
+        "fill": { "r": 34, "g": 197, "b": 94 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["chart_pie_base", "chart_pie_slice", "chart_pie_slice_alt"]
+      }
+    }
+  ]
+}

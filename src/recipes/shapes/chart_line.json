@@ -1,0 +1,135 @@
+{
+  "id": "chart_line",
+  "title": "Chart Line",
+  "description": "Line chart with axes and upward trend polyline",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "chart_line_axis_x",
+        "x1": 6,
+        "y1": 40,
+        "x2": 42,
+        "y2": 40,
+        "stroke": { "r": 148, "g": 163, "b": 184 },
+        "strokeWidth": 2
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "chart_line_axis_y",
+        "x1": 6,
+        "y1": 40,
+        "x2": 6,
+        "y2": 8,
+        "stroke": { "r": 148, "g": 163, "b": 184 },
+        "strokeWidth": 2
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "polyline",
+        "id": "chart_line_trend",
+        "closed": false,
+        "points": [[10, 34], [18, 28], [26, 30], [34, 18], [40, 14]],
+        "stroke": { "r": 59, "g": 130, "b": 246 },
+        "strokeWidth": 3
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "chart_line_dot_1",
+        "cx": 10,
+        "cy": 34,
+        "width": 4,
+        "height": 4,
+        "fill": { "r": 59, "g": 130, "b": 246 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "chart_line_dot_2",
+        "cx": 18,
+        "cy": 28,
+        "width": 4,
+        "height": 4,
+        "fill": { "r": 59, "g": 130, "b": 246 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "chart_line_dot_3",
+        "cx": 26,
+        "cy": 30,
+        "width": 4,
+        "height": 4,
+        "fill": { "r": 59, "g": 130, "b": 246 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "chart_line_dot_4",
+        "cx": 34,
+        "cy": 18,
+        "width": 4,
+        "height": 4,
+        "fill": { "r": 59, "g": 130, "b": 246 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "chart_line_dot_5",
+        "cx": 40,
+        "cy": 14,
+        "width": 4,
+        "height": 4,
+        "fill": { "r": 34, "g": 197, "b": 94 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": [
+          "chart_line_axis_x",
+          "chart_line_axis_y",
+          "chart_line_trend",
+          "chart_line_dot_1",
+          "chart_line_dot_2",
+          "chart_line_dot_3",
+          "chart_line_dot_4",
+          "chart_line_dot_5"
+        ]
+      }
+    }
+  ]
+}

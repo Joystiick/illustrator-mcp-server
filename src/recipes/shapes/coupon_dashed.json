@@ -1,0 +1,193 @@
+{
+  "id": "coupon_dashed",
+  "title": "Coupon Dashed",
+  "description": "Coupon card with side cutouts and dashed border segments",
+  "params": {
+    "size": { "type": "number", "default": 48, "description": "Bounding box (pt)" },
+    "half": { "type": "number", "default": 24, "description": "Vertical center" },
+    "cardX": { "type": "number", "default": 6, "description": "Card left" },
+    "cardY": { "type": "number", "default": 10, "description": "Card top" },
+    "cardW": { "type": "number", "default": 36, "description": "Card width" },
+    "cardH": { "type": "number", "default": 28, "description": "Card height" }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "coupon_dashed_body",
+        "x": "{{cardX}}",
+        "y": "{{cardY}}",
+        "width": "{{cardW}}",
+        "height": "{{cardH}}",
+        "cornerRadius": 4
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "style_set_fill",
+      "params": { "r": 255, "g": 255, "b": 255 },
+      "targets": { "type": "id", "ids": ["coupon_dashed_body"] }
+    },
+    {
+      "task": "style_set_stroke",
+      "params": { "r": 148, "g": 163, "b": 184, "width": 1.5 },
+      "targets": { "type": "id", "ids": ["coupon_dashed_body"] }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "coupon_dashed_cut_left",
+        "cx": 4,
+        "cy": "{{half}}",
+        "width": 8,
+        "height": 8,
+        "fill": { "r": 255, "g": 255, "b": 255 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "coupon_dashed_cut_right",
+        "cx": 44,
+        "cy": "{{half}}",
+        "width": 8,
+        "height": 8,
+        "fill": { "r": 255, "g": 255, "b": 255 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "coupon_dash_top_1",
+        "x": 10,
+        "y": 9,
+        "width": 5,
+        "height": 2,
+        "fill": { "r": 148, "g": 163, "b": 184 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "coupon_dash_top_2",
+        "x": 18,
+        "y": 9,
+        "width": 5,
+        "height": 2,
+        "fill": { "r": 148, "g": 163, "b": 184 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "coupon_dash_top_3",
+        "x": 26,
+        "y": 9,
+        "width": 5,
+        "height": 2,
+        "fill": { "r": 148, "g": 163, "b": 184 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "coupon_dash_top_4",
+        "x": 34,
+        "y": 9,
+        "width": 5,
+        "height": 2,
+        "fill": { "r": 148, "g": 163, "b": 184 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "coupon_dash_bottom_1",
+        "x": 10,
+        "y": 37,
+        "width": 5,
+        "height": 2,
+        "fill": { "r": 148, "g": 163, "b": 184 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "coupon_dash_bottom_2",
+        "x": 18,
+        "y": 37,
+        "width": 5,
+        "height": 2,
+        "fill": { "r": 148, "g": 163, "b": 184 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "coupon_dash_bottom_3",
+        "x": 26,
+        "y": 37,
+        "width": 5,
+        "height": 2,
+        "fill": { "r": 148, "g": 163, "b": 184 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "coupon_dash_bottom_4",
+        "x": 34,
+        "y": 37,
+        "width": 5,
+        "height": 2,
+        "fill": { "r": 148, "g": 163, "b": 184 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": [
+          "coupon_dashed_body",
+          "coupon_dashed_cut_left",
+          "coupon_dashed_cut_right",
+          "coupon_dash_top_1",
+          "coupon_dash_top_2",
+          "coupon_dash_top_3",
+          "coupon_dash_top_4"
+        ]
+      }
+    }
+  ]
+}

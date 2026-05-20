@@ -1,0 +1,87 @@
+{
+  "id": "flowchart_terminator",
+  "title": "Flowchart Terminator",
+  "description": "Flowchart start/end capsule (rounded rect)",
+  "params": {
+    "x": {
+      "type": "number",
+      "default": 80,
+      "description": "Left edge (document pt)"
+    },
+    "y": {
+      "type": "number",
+      "default": 80,
+      "description": "Top edge (document pt)"
+    },
+    "w": {
+      "type": "number",
+      "default": 120,
+      "description": "Width"
+    },
+    "h": {
+      "type": "number",
+      "default": 40,
+      "description": "Height"
+    },
+    "corner": {
+      "type": "number",
+      "default": 20,
+      "description": "Corner radius (use h/2 for pill)"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "flowchart-terminator-body",
+        "x": "{{x}}",
+        "y": "{{y}}",
+        "width": "{{w}}",
+        "height": "{{h}}",
+        "cornerRadius": "{{corner}}"
+      },
+      "targets": {
+        "type": "document"
+      }
+    },
+    {
+      "task": "style_set_fill",
+      "params": {
+        "r": 230,
+        "g": 245,
+        "b": 255
+      },
+      "targets": {
+        "type": "id",
+        "ids": [
+          "flowchart-terminator-body"
+        ]
+      }
+    },
+    {
+      "task": "style_set_stroke",
+      "params": {
+        "r": 51,
+        "g": 102,
+        "b": 153,
+        "width": 1.5
+      },
+      "targets": {
+        "type": "id",
+        "ids": [
+          "flowchart-terminator-body"
+        ]
+      }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": [
+          "flowchart-terminator-body"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "icon_home",
+  "title": "Icon Home",
+  "description": "Home icon: pitched roof, body, and door from paths.",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Bounding box size in points"
+    },
+    "cx": {
+      "type": "number",
+      "default": 24,
+      "description": "Roof peak X (size / 2 at default)"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "icon_home-roof",
+        "closed": true,
+        "points": [["{{cx}}", 6], [42, 24], [6, 24]],
+        "fill": { "r": 51, "g": 65, "b": 85 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "icon_home-body",
+        "closed": true,
+        "points": [[10, 24], [38, 24], [38, 42], [10, 42]],
+        "fill": { "r": 51, "g": 65, "b": 85 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "icon_home-door",
+        "closed": true,
+        "points": [[18, 30], [30, 30], [30, 42], [18, 42]],
+        "fill": { "r": 203, "g": 213, "b": 225 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["icon_home-roof", "icon_home-body", "icon_home-door"]
+      }
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "wifi_icon",
+  "title": "Wifi Icon",
+  "description": "Wi‑Fi signal arcs with center dot",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    },
+    "half": {
+      "type": "number",
+      "default": 24,
+      "description": "Horizontal center (size ÷ 2)"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "polyline",
+        "id": "wifi_icon_arc_small",
+        "points": [[18, 34], [20, 30], ["{{half}}", 28], [28, 30], [30, 34]],
+        "closed": false,
+        "noFill": true,
+        "stroke": { "r": 37, "g": 99, "b": 235, "width": 2.5 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "polyline",
+        "id": "wifi_icon_arc_mid",
+        "points": [[14, 34], [17, 26], ["{{half}}", 22], [31, 26], [34, 34]],
+        "closed": false,
+        "noFill": true,
+        "stroke": { "r": 37, "g": 99, "b": 235, "width": 2.5 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "polyline",
+        "id": "wifi_icon_arc_large",
+        "points": [[10, 34], [14, 20], ["{{half}}", 14], [34, 20], [38, 34]],
+        "closed": false,
+        "noFill": true,
+        "stroke": { "r": 37, "g": 99, "b": 235, "width": 2.5 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "wifi_icon_dot",
+        "cx": "{{half}}",
+        "cy": 36,
+        "width": 4,
+        "height": 4,
+        "fill": { "r": 37, "g": 99, "b": 235 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["wifi_icon_arc_small", "wifi_icon_arc_mid", "wifi_icon_arc_large", "wifi_icon_dot"]
+      }
+    }
+  ]
+}

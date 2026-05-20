@@ -1,0 +1,128 @@
+{
+  "id": "diagram_arrow_right",
+  "title": "Diagram Arrow Right",
+  "description": "Block arrow pointing right (filled path)",
+  "params": {
+    "x": {
+      "type": "number",
+      "default": 60,
+      "description": "Tail left X"
+    },
+    "yTop": {
+      "type": "number",
+      "default": 94,
+      "description": "Shaft top Y"
+    },
+    "yBottom": {
+      "type": "number",
+      "default": 106,
+      "description": "Shaft bottom Y"
+    },
+    "shaftEnd": {
+      "type": "number",
+      "default": 150,
+      "description": "Shaft right X before head"
+    },
+    "tipX": {
+      "type": "number",
+      "default": 180,
+      "description": "Arrow tip X"
+    },
+    "yMid": {
+      "type": "number",
+      "default": 100,
+      "description": "Vertical center / tip Y"
+    },
+    "headTop": {
+      "type": "number",
+      "default": 88,
+      "description": "Head top Y at shaft junction"
+    },
+    "headBottom": {
+      "type": "number",
+      "default": 112,
+      "description": "Head bottom Y at shaft junction"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "polyline",
+        "id": "diagram-arrow-right",
+        "closed": true,
+        "points": [
+          [
+            "{{x}}",
+            "{{yTop}}"
+          ],
+          [
+            "{{shaftEnd}}",
+            "{{yTop}}"
+          ],
+          [
+            "{{shaftEnd}}",
+            "{{headTop}}"
+          ],
+          [
+            "{{tipX}}",
+            "{{yMid}}"
+          ],
+          [
+            "{{shaftEnd}}",
+            "{{headBottom}}"
+          ],
+          [
+            "{{shaftEnd}}",
+            "{{yBottom}}"
+          ],
+          [
+            "{{x}}",
+            "{{yBottom}}"
+          ]
+        ]
+      },
+      "targets": {
+        "type": "document"
+      }
+    },
+    {
+      "task": "style_set_fill",
+      "params": {
+        "r": 64,
+        "g": 64,
+        "b": 64
+      },
+      "targets": {
+        "type": "id",
+        "ids": [
+          "diagram-arrow-right"
+        ]
+      }
+    },
+    {
+      "task": "style_set_stroke",
+      "params": {
+        "r": 40,
+        "g": 40,
+        "b": 40,
+        "width": 1
+      },
+      "targets": {
+        "type": "id",
+        "ids": [
+          "diagram-arrow-right"
+        ]
+      }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": [
+          "diagram-arrow-right"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "credit_card",
+  "title": "Credit Card",
+  "description": "Payment card with chip and magnetic stripe",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "credit_card_body",
+        "x": 4,
+        "y": 10,
+        "width": 40,
+        "height": 28,
+        "cornerRadius": 4,
+        "fill": { "r": 59, "g": 130, "b": 246 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "credit_card_chip",
+        "x": 8,
+        "y": 16,
+        "width": 10,
+        "height": 8,
+        "cornerRadius": 2,
+        "fill": { "r": 250, "g": 204, "b": 21 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "credit_card_stripe",
+        "x": 4,
+        "y": 30,
+        "width": 40,
+        "height": 4,
+        "fill": { "r": 30, "g": 64, "b": 175 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "credit_card_number_bar",
+        "x": 22,
+        "y": 18,
+        "width": 18,
+        "height": 3,
+        "fill": { "r": 191, "g": 219, "b": 254 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": [
+          "credit_card_body",
+          "credit_card_chip",
+          "credit_card_stripe",
+          "credit_card_number_bar"
+        ]
+      }
+    }
+  ]
+}

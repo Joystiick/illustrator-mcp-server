@@ -1,0 +1,128 @@
+{
+  "id": "frame_picture",
+  "title": "Picture frame",
+  "description": "Outer frame with mat opening for a photo or artwork",
+  "params": {
+    "x": {
+      "type": "number",
+      "default": 80,
+      "description": "Outer frame top-left X"
+    },
+    "y": {
+      "type": "number",
+      "default": 60,
+      "description": "Outer frame top-left Y"
+    },
+    "w": {
+      "type": "number",
+      "default": 160,
+      "description": "Outer frame width"
+    },
+    "h": {
+      "type": "number",
+      "default": 200,
+      "description": "Outer frame height"
+    },
+    "inset": {
+      "type": "number",
+      "default": 16,
+      "description": "Mat inset from outer edge"
+    },
+    "matX": {
+      "type": "number",
+      "default": 96,
+      "description": "Mat opening top-left X (x + inset)"
+    },
+    "matY": {
+      "type": "number",
+      "default": 76,
+      "description": "Mat opening top-left Y (y + inset)"
+    },
+    "matW": {
+      "type": "number",
+      "default": 128,
+      "description": "Mat opening width (w - 2*inset)"
+    },
+    "matH": {
+      "type": "number",
+      "default": 168,
+      "description": "Mat opening height (h - 2*inset)"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "frame-outer",
+        "x": "{{x}}",
+        "y": "{{y}}",
+        "width": "{{w}}",
+        "height": "{{h}}",
+        "noFill": true
+      },
+      "targets": {
+        "type": "document"
+      }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "frame-mat",
+        "x": "{{matX}}",
+        "y": "{{matY}}",
+        "width": "{{matW}}",
+        "height": "{{matH}}"
+      },
+      "targets": {
+        "type": "document"
+      }
+    },
+    {
+      "task": "style_set_fill",
+      "targets": {
+        "type": "id",
+        "ids": ["frame-mat"]
+      },
+      "params": {
+        "r": 241,
+        "g": 245,
+        "b": 249
+      }
+    },
+    {
+      "task": "style_set_stroke",
+      "targets": {
+        "type": "id",
+        "ids": ["frame-outer"]
+      },
+      "params": {
+        "r": 120,
+        "g": 83,
+        "b": 45,
+        "width": 8
+      }
+    },
+    {
+      "task": "style_set_stroke",
+      "targets": {
+        "type": "id",
+        "ids": ["frame-mat"]
+      },
+      "params": {
+        "r": 203,
+        "g": 213,
+        "b": 225,
+        "width": 1
+      }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["frame-outer", "frame-mat"]
+      }
+    }
+  ]
+}

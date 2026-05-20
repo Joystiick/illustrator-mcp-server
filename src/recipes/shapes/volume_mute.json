@@ -1,0 +1,61 @@
+{
+  "id": "volume_mute",
+  "title": "Volume Mute",
+  "description": "Speaker with mute slash (no sound)",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "volume_mute_body",
+        "x": 10,
+        "y": 18,
+        "width": 10,
+        "height": 12,
+        "cornerRadius": 1,
+        "fill": { "r": 51, "g": 65, "b": 85 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "volume_mute_cone",
+        "closed": true,
+        "points": [[20, 18], [20, 30], [28, 24]],
+        "fill": { "r": 51, "g": 65, "b": 85 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "volume_mute_slash",
+        "x1": 32,
+        "y1": 16,
+        "x2": 44,
+        "y2": 32,
+        "stroke": { "r": 239, "g": 68, "b": 68 },
+        "strokeWidth": 3,
+        "noFill": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["volume_mute_body", "volume_mute_cone", "volume_mute_slash"]
+      }
+    }
+  ]
+}

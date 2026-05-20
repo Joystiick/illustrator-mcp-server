@@ -1,0 +1,47 @@
+{
+  "id": "flag_icon",
+  "title": "Flag Icon",
+  "description": "Flag on pole (outline pole, filled pennant)",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Bounding box size in points"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "flag_icon_pole",
+        "x1": 14,
+        "y1": 8,
+        "x2": 14,
+        "y2": 42,
+        "noFill": true,
+        "stroke": { "r": 51, "g": 65, "b": 85 },
+        "strokeWidth": 2.5
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "flag_icon_pennant",
+        "closed": true,
+        "points": [[14, 10], [38, 16], [38, 28], [14, 24]],
+        "fill": { "r": 59, "g": 130, "b": 246 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["flag_icon_pole", "flag_icon_pennant"]
+      }
+    }
+  ]
+}

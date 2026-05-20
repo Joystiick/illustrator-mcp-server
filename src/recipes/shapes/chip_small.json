@@ -1,0 +1,34 @@
+{
+  "id": "chip_small",
+  "title": "Chip Small",
+  "description": "Compact filter chip (small rounded capsule)",
+  "params": {
+    "x": { "type": "number", "default": 100, "description": "Top-left X" },
+    "y": { "type": "number", "default": 150, "description": "Top-left Y" },
+    "w": { "type": "number", "default": 56, "description": "Width (pt)" },
+    "h": { "type": "number", "default": 24, "description": "Height (pt)" },
+    "corner": { "type": "number", "default": 12, "description": "Corner radius" }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "chip-small-body",
+        "x": "{{x}}",
+        "y": "{{y}}",
+        "width": "{{w}}",
+        "height": "{{h}}",
+        "cornerRadius": "{{corner}}",
+        "fill": { "r": 241, "g": 245, "b": 249 },
+        "stroke": { "r": 203, "g": 213, "b": 225, "width": 1 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": { "ids": ["chip-small-body"] }
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "social_twitter",
+  "title": "Social Twitter",
+  "description": "X (Twitter) logo — black square with white X",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    },
+    "pad": {
+      "type": "number",
+      "default": 4,
+      "description": "Background inset"
+    },
+    "bg": {
+      "type": "number",
+      "default": 40,
+      "description": "Background size (size − 2×pad)"
+    },
+    "inset": {
+      "type": "number",
+      "default": 12,
+      "description": "X arm inset from background edge"
+    },
+    "outer": {
+      "type": "number",
+      "default": 36,
+      "description": "X arm outer coordinate"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "social_twitter_bg",
+        "x": "{{pad}}",
+        "y": "{{pad}}",
+        "width": "{{bg}}",
+        "height": "{{bg}}",
+        "cornerRadius": 8,
+        "fill": { "r": 0, "g": 0, "b": 0 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "social_twitter_x1",
+        "x1": "{{inset}}",
+        "y1": "{{inset}}",
+        "x2": "{{outer}}",
+        "y2": "{{outer}}",
+        "stroke": { "r": 255, "g": 255, "b": 255 },
+        "strokeWidth": 3,
+        "noFill": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "social_twitter_x2",
+        "x1": "{{outer}}",
+        "y1": "{{inset}}",
+        "x2": "{{inset}}",
+        "y2": "{{outer}}",
+        "stroke": { "r": 255, "g": 255, "b": 255 },
+        "strokeWidth": 3,
+        "noFill": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["social_twitter_bg", "social_twitter_x1", "social_twitter_x2"]
+      }
+    }
+  ]
+}

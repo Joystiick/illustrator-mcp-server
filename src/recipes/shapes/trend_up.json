@@ -1,0 +1,62 @@
+{
+  "id": "trend_up",
+  "title": "Trend Up",
+  "description": "Rising line chart with upward arrowhead",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Bounding box size in points"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "trend_up_axis",
+        "x1": 6,
+        "y1": 38,
+        "x2": 42,
+        "y2": 38,
+        "noFill": true,
+        "stroke": { "r": 203, "g": 213, "b": 225 },
+        "strokeWidth": 1.5
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "polyline",
+        "id": "trend_up_line",
+        "closed": false,
+        "points": [[8, 34], [16, 26], [24, 28], [32, 18], [36, 14]],
+        "noFill": true,
+        "stroke": { "r": 51, "g": 65, "b": 85 },
+        "strokeWidth": 3
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "polyline",
+        "id": "trend_up_arrow",
+        "closed": false,
+        "points": [[32, 18], [40, 8], [40, 18]],
+        "noFill": true,
+        "stroke": { "r": 51, "g": 65, "b": 85 },
+        "strokeWidth": 3
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["trend_up_axis", "trend_up_line", "trend_up_arrow"]
+      }
+    }
+  ]
+}

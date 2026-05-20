@@ -1,0 +1,504 @@
+{
+  "tools": [
+    {
+      "id": "read_get_03",
+      "name": "read_get_03",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_artboards",
+      "description": "Read document state via get_artboards (preset 3). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_04",
+      "name": "read_get_04",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_layers",
+      "description": "Read document state via get_layers (preset 4). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_05",
+      "name": "read_get_05",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "list_text_frames",
+      "description": "Read document state via list_text_frames (preset 5). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_06",
+      "name": "read_get_06",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_text_frame_detail",
+      "description": "Read document state via get_text_frame_detail (preset 6). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_07",
+      "name": "read_get_07",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_colors",
+      "description": "Read document state via get_colors (preset 7). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_08",
+      "name": "read_get_08",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_path_items",
+      "description": "Read document state via get_path_items (preset 8). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_09",
+      "name": "read_get_09",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_guidelines",
+      "description": "Read document state via get_guidelines (preset 9). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_10",
+      "name": "read_get_10",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_groups",
+      "description": "Read document state via get_groups (preset 10). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_11",
+      "name": "read_get_11",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_effects",
+      "description": "Read document state via get_effects (preset 11). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_12",
+      "name": "read_get_12",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_images",
+      "description": "Read document state via get_images (preset 12). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_13",
+      "name": "read_get_13",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_symbols",
+      "description": "Read document state via get_symbols (preset 13). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_14",
+      "name": "read_get_14",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_document_structure",
+      "description": "Read document state via get_document_structure (preset 14). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_15",
+      "name": "read_get_15",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "find_objects",
+      "description": "Read document state via find_objects (preset 15). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_16",
+      "name": "read_get_16",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "check_contrast",
+      "description": "Read document state via check_contrast (preset 16). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_17",
+      "name": "read_get_17",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "extract_design_tokens",
+      "description": "Read document state via extract_design_tokens (preset 17). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_18",
+      "name": "read_get_18",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_overprint_info",
+      "description": "Read document state via get_overprint_info (preset 18). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_19",
+      "name": "read_get_19",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_separation_info",
+      "description": "Read document state via get_separation_info (preset 19). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_20",
+      "name": "read_get_20",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_ordered_selection",
+      "description": "Read document state via get_ordered_selection (preset 20). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_21",
+      "name": "read_get_21",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "query_items",
+      "description": "Read document state via query_items (preset 21). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_22",
+      "name": "read_get_22",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_document_context",
+      "description": "Read document state via get_document_context (preset 22). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_23",
+      "name": "read_get_23",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "list_libraries",
+      "description": "Read document state via list_libraries (preset 23). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_24",
+      "name": "read_get_24",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "capture_preview",
+      "description": "Read document state via capture_preview (preset 24). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_25",
+      "name": "read_get_25",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "preflight_check",
+      "description": "Read document state via preflight_check (preset 25). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_26",
+      "name": "read_get_26",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "check_text_consistency",
+      "description": "Read document state via check_text_consistency (preset 26). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_27",
+      "name": "read_get_27",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_document_info",
+      "description": "Read document state via get_document_info (preset 27). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_28",
+      "name": "read_get_28",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_selection",
+      "description": "Read document state via get_selection (preset 28). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_29",
+      "name": "read_get_29",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_artboards",
+      "description": "Read document state via get_artboards (preset 29). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_30",
+      "name": "read_get_30",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_layers",
+      "description": "Read document state via get_layers (preset 30). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_31",
+      "name": "read_get_31",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "list_text_frames",
+      "description": "Read document state via list_text_frames (preset 31). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_32",
+      "name": "read_get_32",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_text_frame_detail",
+      "description": "Read document state via get_text_frame_detail (preset 32). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_33",
+      "name": "read_get_33",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_colors",
+      "description": "Read document state via get_colors (preset 33). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_34",
+      "name": "read_get_34",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_path_items",
+      "description": "Read document state via get_path_items (preset 34). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_35",
+      "name": "read_get_35",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_guidelines",
+      "description": "Read document state via get_guidelines (preset 35). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_36",
+      "name": "read_get_36",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_groups",
+      "description": "Read document state via get_groups (preset 36). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_37",
+      "name": "read_get_37",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_effects",
+      "description": "Read document state via get_effects (preset 37). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_38",
+      "name": "read_get_38",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_images",
+      "description": "Read document state via get_images (preset 38). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_39",
+      "name": "read_get_39",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_symbols",
+      "description": "Read document state via get_symbols (preset 39). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_40",
+      "name": "read_get_40",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_document_structure",
+      "description": "Read document state via get_document_structure (preset 40). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_41",
+      "name": "read_get_41",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "find_objects",
+      "description": "Read document state via find_objects (preset 41). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_42",
+      "name": "read_get_42",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "check_contrast",
+      "description": "Read document state via check_contrast (preset 42). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_43",
+      "name": "read_get_43",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "extract_design_tokens",
+      "description": "Read document state via extract_design_tokens (preset 43). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_44",
+      "name": "read_get_44",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_overprint_info",
+      "description": "Read document state via get_overprint_info (preset 44). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_45",
+      "name": "read_get_45",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_separation_info",
+      "description": "Read document state via get_separation_info (preset 45). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_46",
+      "name": "read_get_46",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_ordered_selection",
+      "description": "Read document state via get_ordered_selection (preset 46). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_47",
+      "name": "read_get_47",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "query_items",
+      "description": "Read document state via query_items (preset 47). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_48",
+      "name": "read_get_48",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_document_context",
+      "description": "Read document state via get_document_context (preset 48). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_49",
+      "name": "read_get_49",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "list_libraries",
+      "description": "Read document state via list_libraries (preset 49). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_50",
+      "name": "read_get_50",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "capture_preview",
+      "description": "Read document state via capture_preview (preset 50). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_01",
+      "name": "export_preset_01",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export",
+      "description": "Export via export (preset 1). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_02",
+      "name": "export_preset_02",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export_pdf",
+      "description": "Export via export_pdf (preset 2). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    }
+  ]
+}

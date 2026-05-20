@@ -1,0 +1,51 @@
+{
+  "id": "grid_2x2",
+  "title": "Grid 2×2",
+  "description": "Four equal cells in a 2×2 layout grid",
+  "params": {
+    "x": {
+      "type": "number",
+      "default": 100,
+      "description": "Top-left cell origin X (pt)"
+    },
+    "y": {
+      "type": "number",
+      "default": 100,
+      "description": "Top-left cell origin Y (pt)"
+    },
+    "cell": {
+      "type": "number",
+      "default": 24,
+      "description": "Cell size (pt)"
+    },
+    "spacing": {
+      "type": "number",
+      "default": 32,
+      "description": "Horizontal and vertical step (cell + gap, pt)"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create_batch",
+      "params": {
+        "name": "grid-2x2",
+        "template": {
+          "type": "rect",
+          "w": "{{cell}}",
+          "h": "{{cell}}",
+          "fill": { "r": 241, "g": 245, "b": 249 },
+          "stroke": { "r": 203, "g": 213, "b": 225, "width": 1 }
+        },
+        "array": {
+          "count": 4,
+          "cols": 2,
+          "startX": "{{x}}",
+          "startY": "{{y}}",
+          "spacingX": "{{spacing}}",
+          "spacingY": "{{spacing}}"
+        }
+      },
+      "targets": { "type": "document" }
+    }
+  ]
+}

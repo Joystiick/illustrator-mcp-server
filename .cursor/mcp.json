@@ -1,0 +1,26 @@
+// illustrator-mcp-server v2.2.0 (local dev)
+
+// Hand-written tools + generated catalog (500 entries). Tier via env.
+
+// ILLUSTRATOR_MCP_TOOL_TIER: minimal | standard (default) | full
+
+// Requires: Node 20+, Illustrator CC 2024+ running, npm run build
+
+// Docs: CURSOR_SETUP.md, AGENT_FRAMEWORK.md
+
+{
+
+  "mcpServers": {
+    "illustrator": {
+      "command": "node",
+      "args": [
+        "c:\\Users\\thi0014\\Downloads\\illustrator-mcp-server\\dist\\index.js"
+      ],
+      "env": {
+        "ILLUSTRATOR_MCP_TOOL_TIER": "full"
+      }
+    }
+  }
+}
+
+

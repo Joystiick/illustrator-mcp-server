@@ -1,0 +1,52 @@
+{
+  "id": "callout_round",
+  "title": "Callout Round",
+  "description": "Light callout bubble with rounded body and left pointer tail",
+  "params": {
+    "x": { "type": "number", "default": 120, "description": "Body top-left X" },
+    "y": { "type": "number", "default": 100, "description": "Body top-left Y" },
+    "w": { "type": "number", "default": 140, "description": "Body width (pt)" },
+    "h": { "type": "number", "default": 64, "description": "Body height (pt)" },
+    "corner": { "type": "number", "default": 16, "description": "Body corner radius" },
+    "tx1": { "type": "number", "default": 108, "description": "Tail outer X" },
+    "ty1": { "type": "number", "default": 128, "description": "Tail outer Y" },
+    "tx2": { "type": "number", "default": 120, "description": "Tail tip X" },
+    "ty2": { "type": "number", "default": 132, "description": "Tail tip Y" },
+    "tx3": { "type": "number", "default": 120, "description": "Tail inner X" },
+    "ty3": { "type": "number", "default": 124, "description": "Tail inner Y" }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "callout-round-body",
+        "x": "{{x}}",
+        "y": "{{y}}",
+        "width": "{{w}}",
+        "height": "{{h}}",
+        "cornerRadius": "{{corner}}",
+        "fill": { "r": 255, "g": 255, "b": 255 },
+        "stroke": { "r": 203, "g": 213, "b": 225, "width": 1 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "callout-round-tail",
+        "closed": true,
+        "points": [["{{tx1}}", "{{ty1}}"], ["{{tx2}}", "{{ty2}}"], ["{{tx3}}", "{{ty3}}"]],
+        "fill": { "r": 255, "g": 255, "b": 255 },
+        "stroke": { "r": 203, "g": 213, "b": 225, "width": 1 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": { "ids": ["callout-round-body", "callout-round-tail"] }
+    }
+  ]
+}

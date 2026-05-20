@@ -1,0 +1,61 @@
+{
+  "id": "speech_bubble",
+  "title": "Speech bubble",
+  "description": "Rounded rect with tail polyline",
+  "params": {
+    "x": {
+      "type": "number",
+      "default": 100
+    },
+    "y": {
+      "type": "number",
+      "default": 100
+    },
+    "w": {
+      "type": "number",
+      "default": 120
+    },
+    "h": {
+      "type": "number",
+      "default": 70
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "bubble-body",
+        "x": "{{x}}",
+        "y": "{{y}}",
+        "width": "{{w}}",
+        "height": "{{h}}",
+        "cornerRadius": 12
+      },
+      "targets": {
+        "type": "document"
+      }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "polyline",
+        "id": "bubble-tail",
+        "points": [
+          [
+            "{{x}}",
+            "{{y}}"
+          ],
+          [
+            "{{x}}",
+            "{{y}}"
+          ]
+        ],
+        "closed": false
+      },
+      "targets": {
+        "type": "document"
+      }
+    }
+  ]
+}

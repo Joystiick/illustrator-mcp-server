@@ -1,0 +1,50 @@
+{
+  "id": "star_five",
+  "title": "Star Five",
+  "description": "Five-pointed star",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    },
+    "half": {
+      "type": "number",
+      "default": 24,
+      "description": "Center (size ÷ 2)"
+    },
+    "outer": {
+      "type": "number",
+      "default": 20,
+      "description": "Outer radius"
+    },
+    "inner": {
+      "type": "number",
+      "default": 8,
+      "description": "Inner radius"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "star",
+        "id": "star_five_shape",
+        "x": "{{half}}",
+        "y": "{{half}}",
+        "outerRadius": "{{outer}}",
+        "innerRadius": "{{inner}}",
+        "numPoints": 5,
+        "fill": { "r": 250, "g": 204, "b": 21 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["star_five_shape"]
+      }
+    }
+  ]
+}

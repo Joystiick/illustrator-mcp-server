@@ -1,0 +1,86 @@
+{
+  "id": "leaf_icon",
+  "title": "Leaf Icon",
+  "description": "Organic leaf shape with center vein",
+  "params": {
+    "size": { "type": "number", "default": 48, "description": "Bounding box (pt)" },
+    "half": { "type": "number", "default": 24, "description": "Center" },
+    "tipY": { "type": "number", "default": 6, "description": "Leaf tip Y" },
+    "baseY": { "type": "number", "default": 42, "description": "Leaf stem base Y" }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "leaf_icon_body",
+        "closed": true,
+        "smooth": true,
+        "points": [
+          ["{{half}}", "{{tipY}}"],
+          [38, 18],
+          ["{{half}}", "{{baseY}}"],
+          [10, 18]
+        ],
+        "fill": { "r": 34, "g": 197, "b": 94 },
+        "stroke": { "r": 22, "g": 163, "b": 74 },
+        "strokeWidth": 1
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "leaf_icon_vein",
+        "x1": "{{half}}",
+        "y1": "{{tipY}}",
+        "x2": "{{half}}",
+        "y2": 38,
+        "noFill": true,
+        "stroke": { "r": 22, "g": 163, "b": 74, "width": 1.5 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "leaf_icon_vein_left",
+        "x1": "{{half}}",
+        "y1": 20,
+        "x2": 16,
+        "y2": 24,
+        "noFill": true,
+        "stroke": { "r": 22, "g": 163, "b": 74, "width": 1 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "leaf_icon_vein_right",
+        "x1": "{{half}}",
+        "y1": 20,
+        "x2": 32,
+        "y2": 24,
+        "noFill": true,
+        "stroke": { "r": 22, "g": 163, "b": 74, "width": 1 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": [
+          "leaf_icon_body",
+          "leaf_icon_vein",
+          "leaf_icon_vein_left",
+          "leaf_icon_vein_right"
+        ]
+      }
+    }
+  ]
+}

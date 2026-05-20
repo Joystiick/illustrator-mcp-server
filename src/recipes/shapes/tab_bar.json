@@ -1,0 +1,94 @@
+{
+  "id": "tab_bar",
+  "title": "Tab Bar",
+  "description": "Tab bar track with active pill and inactive tab markers",
+  "params": {
+    "x": { "type": "number", "default": 0, "description": "Bar left (pt)" },
+    "y": { "type": "number", "default": 0, "description": "Bar top (pt)" },
+    "width": { "type": "number", "default": 280, "description": "Bar width (pt)" },
+    "height": { "type": "number", "default": 44, "description": "Bar height (pt)" },
+    "activeX": { "type": "number", "default": 8, "description": "Active tab left (pt)" },
+    "activeW": { "type": "number", "default": 88, "description": "Active tab width (pt)" },
+    "activeH": { "type": "number", "default": 32, "description": "Active tab height (pt)" },
+    "activeY": { "type": "number", "default": 6, "description": "Active tab top (pt)" }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "tab_bar_track",
+        "x": "{{x}}",
+        "y": "{{y}}",
+        "width": "{{width}}",
+        "height": "{{height}}",
+        "cornerRadius": 10
+      }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "tab_bar_active",
+        "x": "{{activeX}}",
+        "y": "{{activeY}}",
+        "width": "{{activeW}}",
+        "height": "{{activeH}}",
+        "cornerRadius": 8
+      }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "tab_bar_marker_2",
+        "x1": 120,
+        "y1": 22,
+        "x2": 168,
+        "y2": 22
+      }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "tab_bar_marker_3",
+        "x1": 200,
+        "y1": 22,
+        "x2": 248,
+        "y2": 22
+      }
+    },
+    {
+      "task": "style_set_fill",
+      "params": { "r": 241, "g": 245, "b": 249 },
+      "targets": { "type": "id", "ids": ["tab_bar_track"] }
+    },
+    {
+      "task": "style_set_stroke",
+      "params": { "r": 226, "g": 232, "b": 240, "width": 1 },
+      "targets": { "type": "id", "ids": ["tab_bar_track"] }
+    },
+    {
+      "task": "style_set_fill",
+      "params": { "r": 255, "g": 255, "b": 255 },
+      "targets": { "type": "id", "ids": ["tab_bar_active"] }
+    },
+    {
+      "task": "style_set_stroke",
+      "params": { "r": 203, "g": 213, "b": 225, "width": 1 },
+      "targets": { "type": "id", "ids": ["tab_bar_active"] }
+    },
+    {
+      "task": "style_set_stroke",
+      "params": { "r": 148, "g": 163, "b": 184, "width": 2 },
+      "targets": { "type": "id", "ids": ["tab_bar_marker_2", "tab_bar_marker_3"] }
+    },
+    {
+      "task": "assert_exists",
+      "params": {
+        "ids": ["tab_bar_track", "tab_bar_active", "tab_bar_marker_2", "tab_bar_marker_3"]
+      }
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "heart_filled",
+  "title": "Heart Filled",
+  "description": "Solid filled heart icon.",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Bounding box size in points"
+    },
+    "half": {
+      "type": "number",
+      "default": 24,
+      "description": "Horizontal center (size ÷ 2)"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "heart_filled-shape",
+        "closed": true,
+        "smooth": true,
+        "points": [
+          ["{{half}}", 38],
+          [10, 22],
+          [10, 16],
+          [16, 10],
+          ["{{half}}", 16],
+          [32, 10],
+          [38, 16],
+          [38, 22]
+        ],
+        "fill": { "r": 239, "g": 68, "b": 68 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["heart_filled-shape"]
+      }
+    }
+  ]
+}

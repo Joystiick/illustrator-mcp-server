@@ -1,0 +1,73 @@
+{
+  "id": "wave_icon",
+  "title": "Wave Icon",
+  "description": "Audio equalizer wave: four vertical bars of varying height.",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Bounding box size in points"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "wave_icon-bar1",
+        "x": 8,
+        "y": 22,
+        "width": 5,
+        "height": 16,
+        "fill": { "r": 51, "g": 65, "b": 85 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "wave_icon-bar2",
+        "x": 16,
+        "y": 14,
+        "width": 5,
+        "height": 24,
+        "fill": { "r": 51, "g": 65, "b": 85 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "wave_icon-bar3",
+        "x": 24,
+        "y": 18,
+        "width": 5,
+        "height": 20,
+        "fill": { "r": 51, "g": 65, "b": 85 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "wave_icon-bar4",
+        "x": 32,
+        "y": 10,
+        "width": 5,
+        "height": 28,
+        "fill": { "r": 51, "g": 65, "b": 85 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["wave_icon-bar1", "wave_icon-bar2", "wave_icon-bar3", "wave_icon-bar4"]
+      }
+    }
+  ]
+}

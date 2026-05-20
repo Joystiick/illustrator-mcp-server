@@ -1,0 +1,84 @@
+{
+  "id": "icon_error",
+  "title": "Icon Error",
+  "description": "Error circle with X mark (failure / stop icon)",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    },
+    "half": {
+      "type": "number",
+      "default": 24,
+      "description": "Center (size ÷ 2)"
+    },
+    "diameter": {
+      "type": "number",
+      "default": 44,
+      "description": "Circle diameter (size − 4)"
+    },
+    "inset": {
+      "type": "number",
+      "default": 14,
+      "description": "X arm inset from corner"
+    },
+    "outer": {
+      "type": "number",
+      "default": 34,
+      "description": "X arm outer coordinate (size − inset)"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "icon_error_circle",
+        "cx": "{{half}}",
+        "cy": "{{half}}",
+        "width": "{{diameter}}",
+        "height": "{{diameter}}",
+        "fill": { "r": 239, "g": 68, "b": 68 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "icon_error_x1",
+        "x1": "{{inset}}",
+        "y1": "{{inset}}",
+        "x2": "{{outer}}",
+        "y2": "{{outer}}",
+        "stroke": { "r": 255, "g": 255, "b": 255 },
+        "strokeWidth": 3,
+        "noFill": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "icon_error_x2",
+        "x1": "{{outer}}",
+        "y1": "{{inset}}",
+        "x2": "{{inset}}",
+        "y2": "{{outer}}",
+        "stroke": { "r": 255, "g": 255, "b": 255 },
+        "strokeWidth": 3,
+        "noFill": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["icon_error_circle", "icon_error_x1", "icon_error_x2"]
+      }
+    }
+  ]
+}

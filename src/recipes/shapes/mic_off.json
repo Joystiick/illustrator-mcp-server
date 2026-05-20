@@ -1,0 +1,95 @@
+{
+  "id": "mic_off",
+  "title": "Mic Off",
+  "description": "Microphone with mute slash (recording disabled)",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    },
+    "half": {
+      "type": "number",
+      "default": 24,
+      "description": "Horizontal center (size ÷ 2)"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "mic_off_capsule",
+        "x": 20,
+        "y": 10,
+        "width": 8,
+        "height": 16,
+        "cornerRadius": 4,
+        "fill": { "r": 51, "g": 65, "b": 85 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "mic_off_holder",
+        "closed": false,
+        "points": [[14, 22], [14, 28], [34, 28], [34, 22]],
+        "noFill": true,
+        "stroke": { "r": 51, "g": 65, "b": 85, "width": 2.5 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "mic_off_stem",
+        "x": 22,
+        "y": 28,
+        "width": 4,
+        "height": 8,
+        "fill": { "r": 51, "g": 65, "b": 85 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "mic_off_base",
+        "x1": 16,
+        "y1": 38,
+        "x2": 32,
+        "y2": 38,
+        "stroke": { "r": 51, "g": 65, "b": 85 },
+        "strokeWidth": 2.5,
+        "noFill": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "mic_off_slash",
+        "x1": 12,
+        "y1": 8,
+        "x2": 36,
+        "y2": 40,
+        "stroke": { "r": 239, "g": 68, "b": 68 },
+        "strokeWidth": 3,
+        "noFill": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["mic_off_capsule", "mic_off_holder", "mic_off_stem", "mic_off_base", "mic_off_slash"]
+      }
+    }
+  ]
+}

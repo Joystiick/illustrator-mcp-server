@@ -1,0 +1,119 @@
+{
+  "id": "camera_icon",
+  "title": "Camera Icon",
+  "description": "Camera body with viewfinder bump and lens circle",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    },
+    "half": {
+      "type": "number",
+      "default": 24,
+      "description": "Horizontal center"
+    },
+    "body_x": {
+      "type": "number",
+      "default": 8,
+      "description": "Body top-left X"
+    },
+    "body_y": {
+      "type": "number",
+      "default": 14,
+      "description": "Body top-left Y"
+    },
+    "body_w": {
+      "type": "number",
+      "default": 32,
+      "description": "Body width"
+    },
+    "body_h": {
+      "type": "number",
+      "default": 26,
+      "description": "Body height"
+    },
+    "lens_d": {
+      "type": "number",
+      "default": 18,
+      "description": "Lens diameter"
+    },
+    "lens_cy": {
+      "type": "number",
+      "default": 26,
+      "description": "Lens center Y"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "camera_icon_viewfinder",
+        "x": 16,
+        "y": 8,
+        "width": 16,
+        "height": 8,
+        "cornerRadius": 2,
+        "fill": { "r": 30, "g": 41, "b": 59 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "camera_icon_body",
+        "x": "{{body_x}}",
+        "y": "{{body_y}}",
+        "width": "{{body_w}}",
+        "height": "{{body_h}}",
+        "cornerRadius": 4,
+        "fill": { "r": 30, "g": 41, "b": 59 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "camera_icon_lens_outer",
+        "cx": "{{half}}",
+        "cy": "{{lens_cy}}",
+        "width": "{{lens_d}}",
+        "height": "{{lens_d}}",
+        "fill": { "r": 255, "g": 255, "b": 255 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "camera_icon_lens_inner",
+        "cx": "{{half}}",
+        "cy": "{{lens_cy}}",
+        "width": 10,
+        "height": 10,
+        "fill": { "r": 30, "g": 41, "b": 59 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": [
+          "camera_icon_viewfinder",
+          "camera_icon_body",
+          "camera_icon_lens_outer",
+          "camera_icon_lens_inner"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "icon_warning",
+  "title": "Icon Warning",
+  "description": "Warning triangle with exclamation mark (alert icon)",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    },
+    "pad": {
+      "type": "number",
+      "default": 6,
+      "description": "Inset from edges"
+    },
+    "half": {
+      "type": "number",
+      "default": 24,
+      "description": "Horizontal center (size ÷ 2)"
+    },
+    "base": {
+      "type": "number",
+      "default": 42,
+      "description": "Triangle base Y (size − pad)"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "icon_warning_triangle",
+        "closed": true,
+        "points": [
+          ["{{half}}", "{{pad}}"],
+          ["{{pad}}", "{{base}}"],
+          ["{{base}}", "{{base}}"]
+        ],
+        "fill": { "r": 245, "g": 158, "b": 11 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "icon_warning_bar",
+        "x": 21,
+        "y": 14,
+        "width": 6,
+        "height": 20,
+        "fill": { "r": 255, "g": 255, "b": 255 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "icon_warning_dot",
+        "cx": "{{half}}",
+        "cy": 38,
+        "width": 6,
+        "height": 6,
+        "fill": { "r": 255, "g": 255, "b": 255 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["icon_warning_triangle", "icon_warning_bar", "icon_warning_dot"]
+      }
+    }
+  ]
+}

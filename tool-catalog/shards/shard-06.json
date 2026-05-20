@@ -1,0 +1,522 @@
+{
+  "tools": [
+    {
+      "id": "artboard_08",
+      "name": "artboard_08",
+      "tier": "full",
+      "category": "artboard",
+      "impl": "jsx",
+      "jsx_template": "artboard_08.jsx.inc",
+      "description": "[STUB] Artboard preset 8 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "artboard_09",
+      "name": "artboard_09",
+      "tier": "full",
+      "category": "artboard",
+      "impl": "jsx",
+      "jsx_template": "artboard_09.jsx.inc",
+      "description": "[STUB] Artboard preset 9 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "artboard_10",
+      "name": "artboard_10",
+      "tier": "full",
+      "category": "artboard",
+      "impl": "jsx",
+      "jsx_template": "artboard_10.jsx.inc",
+      "description": "[STUB] Artboard preset 10 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "artboard_11",
+      "name": "artboard_11",
+      "tier": "full",
+      "category": "artboard",
+      "impl": "jsx",
+      "jsx_template": "artboard_11.jsx.inc",
+      "description": "[STUB] Artboard preset 11 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "artboard_12",
+      "name": "artboard_12",
+      "tier": "full",
+      "category": "artboard",
+      "impl": "jsx",
+      "jsx_template": "artboard_12.jsx.inc",
+      "description": "[STUB] Artboard preset 12 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "artboard_13",
+      "name": "artboard_13",
+      "tier": "full",
+      "category": "artboard",
+      "impl": "jsx",
+      "jsx_template": "artboard_13.jsx.inc",
+      "description": "[STUB] Artboard preset 13 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "artboard_14",
+      "name": "artboard_14",
+      "tier": "full",
+      "category": "artboard",
+      "impl": "jsx",
+      "jsx_template": "artboard_14.jsx.inc",
+      "description": "[STUB] Artboard preset 14 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "artboard_15",
+      "name": "artboard_15",
+      "tier": "full",
+      "category": "artboard",
+      "impl": "jsx",
+      "jsx_template": "artboard_15.jsx.inc",
+      "description": "[STUB] Artboard preset 15 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "artboard_16",
+      "name": "artboard_16",
+      "tier": "full",
+      "category": "artboard",
+      "impl": "jsx",
+      "jsx_template": "artboard_16.jsx.inc",
+      "description": "[STUB] Artboard preset 16 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "artboard_17",
+      "name": "artboard_17",
+      "tier": "full",
+      "category": "artboard",
+      "impl": "jsx",
+      "jsx_template": "artboard_17.jsx.inc",
+      "description": "[STUB] Artboard preset 17 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "artboard_18",
+      "name": "artboard_18",
+      "tier": "full",
+      "category": "artboard",
+      "impl": "jsx",
+      "jsx_template": "artboard_18.jsx.inc",
+      "description": "[STUB] Artboard preset 18 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "artboard_19",
+      "name": "artboard_19",
+      "tier": "full",
+      "category": "artboard",
+      "impl": "jsx",
+      "jsx_template": "artboard_19.jsx.inc",
+      "description": "[STUB] Artboard preset 19 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "artboard_20",
+      "name": "artboard_20",
+      "tier": "full",
+      "category": "artboard",
+      "impl": "jsx",
+      "jsx_template": "artboard_20.jsx.inc",
+      "description": "[STUB] Artboard preset 20 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "soc_align_horizontal_left",
+      "name": "soc_align_horizontal_left",
+      "tier": "standard",
+      "category": "layout",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "align_horizontal",
+      "default_params": {
+        "mode": "left"
+      },
+      "description": "SOC align_horizontal with preset {\"mode\":\"left\"}. Prefer vectors over AI image generation."
+    },
+    {
+      "id": "soc_align_horizontal_center",
+      "name": "soc_align_horizontal_center",
+      "tier": "standard",
+      "category": "layout",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "align_horizontal",
+      "default_params": {
+        "mode": "center"
+      },
+      "description": "SOC align_horizontal with preset {\"mode\":\"center\"}. Prefer vectors over AI image generation."
+    },
+    {
+      "id": "soc_align_horizontal_right",
+      "name": "soc_align_horizontal_right",
+      "tier": "standard",
+      "category": "layout",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "align_horizontal",
+      "default_params": {
+        "mode": "right"
+      },
+      "description": "SOC align_horizontal with preset {\"mode\":\"right\"}. Prefer vectors over AI image generation."
+    },
+    {
+      "id": "soc_align_vertical_top",
+      "name": "soc_align_vertical_top",
+      "tier": "standard",
+      "category": "layout",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "align_vertical",
+      "default_params": {
+        "mode": "top"
+      },
+      "description": "SOC align_vertical with preset {\"mode\":\"top\"}. Prefer vectors over AI image generation."
+    },
+    {
+      "id": "soc_align_vertical_center",
+      "name": "soc_align_vertical_center",
+      "tier": "standard",
+      "category": "layout",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "align_vertical",
+      "default_params": {
+        "mode": "center"
+      },
+      "description": "SOC align_vertical with preset {\"mode\":\"center\"}. Prefer vectors over AI image generation."
+    },
+    {
+      "id": "soc_align_vertical_bottom",
+      "name": "soc_align_vertical_bottom",
+      "tier": "standard",
+      "category": "layout",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "align_vertical",
+      "default_params": {
+        "mode": "bottom"
+      },
+      "description": "SOC align_vertical with preset {\"mode\":\"bottom\"}. Prefer vectors over AI image generation."
+    },
+    {
+      "id": "soc_distribute_horizontal",
+      "name": "soc_distribute_horizontal",
+      "tier": "standard",
+      "category": "layout",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "distribute_horizontal",
+      "description": "SOC operation distribute_horizontal. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_distribute_vertical",
+      "name": "soc_distribute_vertical",
+      "tier": "standard",
+      "category": "layout",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "distribute_vertical",
+      "description": "SOC operation distribute_vertical. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_style_set_fill",
+      "name": "soc_style_set_fill",
+      "tier": "standard",
+      "category": "style",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "style_set_fill",
+      "description": "SOC operation style_set_fill. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_style_set_stroke",
+      "name": "soc_style_set_stroke",
+      "tier": "standard",
+      "category": "style",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "style_set_stroke",
+      "description": "SOC operation style_set_stroke. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_style_set_opacity",
+      "name": "soc_style_set_opacity",
+      "tier": "standard",
+      "category": "style",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "style_set_opacity",
+      "description": "SOC operation style_set_opacity. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_style_remove_fill",
+      "name": "soc_style_remove_fill",
+      "tier": "standard",
+      "category": "style",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "style_remove_fill",
+      "description": "SOC operation style_remove_fill. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_style_remove_stroke",
+      "name": "soc_style_remove_stroke",
+      "tier": "standard",
+      "category": "style",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "style_remove_stroke",
+      "description": "SOC operation style_remove_stroke. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_style_snapshot",
+      "name": "soc_style_snapshot",
+      "tier": "standard",
+      "category": "style",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "style_snapshot",
+      "description": "SOC operation style_snapshot. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_style_clone",
+      "name": "soc_style_clone",
+      "tier": "standard",
+      "category": "style",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "style_clone",
+      "description": "SOC operation style_clone. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_style_set_gradient",
+      "name": "soc_style_set_gradient",
+      "tier": "standard",
+      "category": "style",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "style_set_gradient",
+      "description": "SOC operation style_set_gradient. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_layer_create",
+      "name": "soc_layer_create",
+      "tier": "standard",
+      "category": "layer",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "layer_create",
+      "description": "SOC operation layer_create. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_layer_activate",
+      "name": "soc_layer_activate",
+      "tier": "standard",
+      "category": "layer",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "layer_activate",
+      "description": "SOC operation layer_activate. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_layer_lock",
+      "name": "soc_layer_lock",
+      "tier": "standard",
+      "category": "layer",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "layer_lock",
+      "description": "SOC operation layer_lock. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_layer_visible",
+      "name": "soc_layer_visible",
+      "tier": "standard",
+      "category": "layer",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "layer_visible",
+      "description": "SOC operation layer_visible. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_layer_delete",
+      "name": "soc_layer_delete",
+      "tier": "standard",
+      "category": "layer",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "layer_delete",
+      "description": "SOC operation layer_delete. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_layer_list",
+      "name": "soc_layer_list",
+      "tier": "standard",
+      "category": "layer",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "layer_list",
+      "description": "SOC operation layer_list. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_group_create",
+      "name": "soc_group_create",
+      "tier": "standard",
+      "category": "group",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "group_create",
+      "description": "SOC operation group_create. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_group_ungroup",
+      "name": "soc_group_ungroup",
+      "tier": "standard",
+      "category": "group",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "group_ungroup",
+      "description": "SOC operation group_ungroup. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_zorder_front",
+      "name": "soc_zorder_front",
+      "tier": "standard",
+      "category": "group",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "zorder_front",
+      "description": "SOC operation zorder_front. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_zorder_back",
+      "name": "soc_zorder_back",
+      "tier": "standard",
+      "category": "group",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "zorder_back",
+      "description": "SOC operation zorder_back. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_zorder_forward",
+      "name": "soc_zorder_forward",
+      "tier": "standard",
+      "category": "group",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "zorder_forward",
+      "description": "SOC operation zorder_forward. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_zorder_backward",
+      "name": "soc_zorder_backward",
+      "tier": "standard",
+      "category": "group",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "zorder_backward",
+      "description": "SOC operation zorder_backward. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_clip_create",
+      "name": "soc_clip_create",
+      "tier": "standard",
+      "category": "group",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "clip_create",
+      "description": "SOC operation clip_create. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_element_modify",
+      "name": "soc_element_modify",
+      "tier": "standard",
+      "category": "draw",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "element_modify",
+      "description": "SOC operation element_modify. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_element_delete",
+      "name": "soc_element_delete",
+      "tier": "standard",
+      "category": "draw",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "element_delete",
+      "description": "SOC operation element_delete. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_element_replace",
+      "name": "soc_element_replace",
+      "tier": "standard",
+      "category": "draw",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "element_replace",
+      "description": "SOC operation element_replace. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_element_create_batch",
+      "name": "soc_element_create_batch",
+      "tier": "standard",
+      "category": "draw",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "element_create_batch",
+      "description": "SOC operation element_create_batch. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_text_set_content",
+      "name": "soc_text_set_content",
+      "tier": "standard",
+      "category": "text",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "text_set_content",
+      "description": "SOC operation text_set_content. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_text_set_style",
+      "name": "soc_text_set_style",
+      "tier": "standard",
+      "category": "text",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "text_set_style",
+      "description": "SOC operation text_set_style. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_assert_count",
+      "name": "soc_assert_count",
+      "tier": "standard",
+      "category": "assert",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "assert_count",
+      "description": "SOC operation assert_count. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_assert_bounds",
+      "name": "soc_assert_bounds",
+      "tier": "standard",
+      "category": "assert",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "assert_bounds",
+      "description": "SOC operation assert_bounds. Use get_drawing_guidance for workflow."
+    }
+  ]
+}

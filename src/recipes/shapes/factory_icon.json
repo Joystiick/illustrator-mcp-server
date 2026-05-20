@@ -1,0 +1,105 @@
+{
+  "id": "factory_icon",
+  "title": "Factory Icon",
+  "description": "Industrial plant — main hall, chimney, and smoke puffs",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    },
+    "groundY": {
+      "type": "number",
+      "default": 40,
+      "description": "Ground line Y"
+    },
+    "hallH": {
+      "type": "number",
+      "default": 22,
+      "description": "Main hall height"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "factory_icon_hall",
+        "closed": true,
+        "points": [
+          [6, "{{groundY}}"],
+          [30, "{{groundY}}"],
+          [30, 18],
+          [6, 18]
+        ],
+        "fill": { "r": 51, "g": 65, "b": 85 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "factory_icon_chimney",
+        "x": 32,
+        "y": 10,
+        "width": 8,
+        "height": 30,
+        "fill": { "r": 71, "g": 85, "b": 105 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "factory_icon_smoke1",
+        "cx": 36,
+        "cy": 8,
+        "width": 10,
+        "height": 6,
+        "fill": { "r": 148, "g": 163, "b": 184 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "factory_icon_smoke2",
+        "cx": 42,
+        "cy": 5,
+        "width": 8,
+        "height": 5,
+        "fill": { "r": 203, "g": 213, "b": 225 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "factory_icon_door",
+        "x": 14,
+        "y": 30,
+        "width": 8,
+        "height": 10,
+        "fill": { "r": 203, "g": 213, "b": 225 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": [
+          "factory_icon_hall",
+          "factory_icon_chimney",
+          "factory_icon_smoke1",
+          "factory_icon_smoke2",
+          "factory_icon_door"
+        ]
+      }
+    }
+  ]
+}

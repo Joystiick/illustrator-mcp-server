@@ -1,0 +1,93 @@
+{
+  "id": "plane_icon",
+  "title": "Plane Icon",
+  "description": "Side-view airplane — fuselage, wing, and tail",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    },
+    "half": {
+      "type": "number",
+      "default": 24,
+      "description": "Vertical center (size ÷ 2)"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "plane_icon_fuselage",
+        "closed": true,
+        "points": [
+          [8, 22],
+          [36, 20],
+          [40, 24],
+          [36, 28],
+          [8, 26]
+        ],
+        "fill": { "r": 51, "g": 65, "b": 85 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "plane_icon_wing",
+        "closed": true,
+        "points": [
+          [18, 24],
+          [34, 12],
+          [36, 16],
+          [22, 24]
+        ],
+        "fill": { "r": 71, "g": 85, "b": 105 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "plane_icon_tail",
+        "closed": true,
+        "points": [
+          [34, 18],
+          [42, 14],
+          [42, 20],
+          [36, 22]
+        ],
+        "fill": { "r": 51, "g": 65, "b": 85 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "plane_icon_cockpit",
+        "cx": 14,
+        "cy": "{{half}}",
+        "width": 8,
+        "height": 6,
+        "fill": { "r": 147, "g": 197, "b": 253 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": [
+          "plane_icon_fuselage",
+          "plane_icon_wing",
+          "plane_icon_tail",
+          "plane_icon_cockpit"
+        ]
+      }
+    }
+  ]
+}

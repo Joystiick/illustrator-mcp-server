@@ -1,0 +1,59 @@
+{
+  "id": "button_primary",
+  "title": "Button Primary",
+  "description": "Filled primary CTA pill with subtle top highlight",
+  "params": {
+    "x": { "type": "number", "default": 0, "description": "Left edge (pt)" },
+    "y": { "type": "number", "default": 0, "description": "Top edge (pt)" },
+    "width": { "type": "number", "default": 120, "description": "Button width (pt)" },
+    "height": { "type": "number", "default": 40, "description": "Button height (pt)" },
+    "cornerRadius": { "type": "number", "default": 8, "description": "Corner radius (pt)" }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "btn_primary_bg",
+        "x": "{{x}}",
+        "y": "{{y}}",
+        "width": "{{width}}",
+        "height": "{{height}}",
+        "cornerRadius": "{{cornerRadius}}"
+      }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "btn_primary_highlight",
+        "x": "{{x}}",
+        "y": "{{y}}",
+        "width": "{{width}}",
+        "height": 6,
+        "cornerRadius": "{{cornerRadius}}"
+      }
+    },
+    {
+      "task": "style_set_fill",
+      "params": { "r": 37, "g": 99, "b": 235 },
+      "targets": { "type": "id", "ids": ["btn_primary_bg"] }
+    },
+    {
+      "task": "style_set_fill",
+      "params": { "r": 96, "g": 165, "b": 250 },
+      "targets": { "type": "id", "ids": ["btn_primary_highlight"] }
+    },
+    {
+      "task": "style_set_opacity",
+      "params": { "opacity": 55 },
+      "targets": { "type": "id", "ids": ["btn_primary_highlight"] }
+    },
+    {
+      "task": "assert_exists",
+      "params": {
+        "ids": ["btn_primary_bg", "btn_primary_highlight"]
+      }
+    }
+  ]
+}

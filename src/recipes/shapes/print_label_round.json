@@ -1,0 +1,81 @@
+{
+  "id": "print_label_round",
+  "title": "Print Label Round",
+  "description": "Oval/round print label with stroke border",
+  "params": {
+    "x": {
+      "type": "number",
+      "default": 80,
+      "description": "Bounding box left"
+    },
+    "y": {
+      "type": "number",
+      "default": 80,
+      "description": "Bounding box top"
+    },
+    "w": {
+      "type": "number",
+      "default": 140,
+      "description": "Label width"
+    },
+    "h": {
+      "type": "number",
+      "default": 72,
+      "description": "Label height"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "print-label-round-body",
+        "x": "{{x}}",
+        "y": "{{y}}",
+        "width": "{{w}}",
+        "height": "{{h}}"
+      },
+      "targets": {
+        "type": "document"
+      }
+    },
+    {
+      "task": "style_set_fill",
+      "params": {
+        "r": 255,
+        "g": 252,
+        "b": 235
+      },
+      "targets": {
+        "type": "id",
+        "ids": [
+          "print-label-round-body"
+        ]
+      }
+    },
+    {
+      "task": "style_set_stroke",
+      "params": {
+        "r": 180,
+        "g": 140,
+        "b": 60,
+        "width": 1.5
+      },
+      "targets": {
+        "type": "id",
+        "ids": [
+          "print-label-round-body"
+        ]
+      }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": [
+          "print-label-round-body"
+        ]
+      }
+    }
+  ]
+}

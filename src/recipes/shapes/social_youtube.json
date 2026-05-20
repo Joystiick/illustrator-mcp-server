@@ -1,0 +1,70 @@
+{
+  "id": "social_youtube",
+  "title": "Social YouTube",
+  "description": "YouTube logo — red rounded rectangle with white play triangle",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    },
+    "pad": {
+      "type": "number",
+      "default": 6,
+      "description": "Background inset"
+    },
+    "width": {
+      "type": "number",
+      "default": 36,
+      "description": "Background width"
+    },
+    "height": {
+      "type": "number",
+      "default": 26,
+      "description": "Background height"
+    },
+    "top": {
+      "type": "number",
+      "default": 11,
+      "description": "Background top Y"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "social_youtube_bg",
+        "x": "{{pad}}",
+        "y": "{{top}}",
+        "width": "{{width}}",
+        "height": "{{height}}",
+        "cornerRadius": 6,
+        "fill": { "r": 255, "g": 0, "b": 0 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "social_youtube_play",
+        "closed": true,
+        "points": [
+          [20, 16],
+          [20, 32],
+          [34, 24]
+        ],
+        "fill": { "r": 255, "g": 255, "b": 255 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["social_youtube_bg", "social_youtube_play"]
+      }
+    }
+  ]
+}

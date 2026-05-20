@@ -1,0 +1,76 @@
+{
+  "id": "progress_bar",
+  "title": "Progress bar",
+  "description": "Rounded track with filled progress segment",
+  "params": {
+    "x": {
+      "type": "number",
+      "default": 80,
+      "description": "Left edge (document)"
+    },
+    "y": {
+      "type": "number",
+      "default": 180,
+      "description": "Top edge (document)"
+    },
+    "w": {
+      "type": "number",
+      "default": 240,
+      "description": "Track width"
+    },
+    "h": {
+      "type": "number",
+      "default": 8,
+      "description": "Bar height"
+    },
+    "fillW": {
+      "type": "number",
+      "default": 144,
+      "description": "Filled segment width (set from progress externally)"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "progress-track",
+        "x": "{{x}}",
+        "y": "{{y}}",
+        "width": "{{w}}",
+        "height": "{{h}}",
+        "cornerRadius": 4,
+        "fill": {
+          "r": 229,
+          "g": 231,
+          "b": 235
+        },
+        "noStroke": true
+      },
+      "targets": {
+        "type": "document"
+      }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "progress-fill",
+        "x": "{{x}}",
+        "y": "{{y}}",
+        "width": "{{fillW}}",
+        "height": "{{h}}",
+        "cornerRadius": 4,
+        "fill": {
+          "r": 59,
+          "g": 130,
+          "b": 246
+        },
+        "noStroke": true
+      },
+      "targets": {
+        "type": "document"
+      }
+    }
+  ]
+}

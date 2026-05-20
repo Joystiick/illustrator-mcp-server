@@ -1,0 +1,81 @@
+{
+  "id": "scissors",
+  "title": "Scissors",
+  "description": "Scissors with finger holes and crossed blades",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Bounding box size in points"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "scissors_hole_top",
+        "cx": 16,
+        "cy": 14,
+        "width": 12,
+        "height": 12,
+        "noFill": true,
+        "stroke": { "r": 51, "g": 65, "b": 85 },
+        "strokeWidth": 2.5
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "scissors_hole_bottom",
+        "cx": 16,
+        "cy": 34,
+        "width": 12,
+        "height": 12,
+        "noFill": true,
+        "stroke": { "r": 51, "g": 65, "b": 85 },
+        "strokeWidth": 2.5
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "scissors_blade_a",
+        "x1": 20,
+        "y1": 20,
+        "x2": 42,
+        "y2": 8,
+        "noFill": true,
+        "stroke": { "r": 51, "g": 65, "b": 85 },
+        "strokeWidth": 2.5
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "scissors_blade_b",
+        "x1": 20,
+        "y1": 28,
+        "x2": 42,
+        "y2": 40,
+        "noFill": true,
+        "stroke": { "r": 51, "g": 65, "b": 85 },
+        "strokeWidth": 2.5
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["scissors_hole_top", "scissors_hole_bottom", "scissors_blade_a", "scissors_blade_b"]
+      }
+    }
+  ]
+}

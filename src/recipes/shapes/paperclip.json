@@ -1,0 +1,51 @@
+{
+  "id": "paperclip",
+  "title": "Paperclip",
+  "description": "Paperclip outline (open path)",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Bounding box size in points"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "paperclip_shape",
+        "closed": false,
+        "points": [
+          [30, 8],
+          [22, 8],
+          [16, 14],
+          [16, 34],
+          [22, 40],
+          [28, 40],
+          [32, 36],
+          [32, 24],
+          [26, 20],
+          [22, 24],
+          [22, 32],
+          [26, 36],
+          [30, 32],
+          [30, 14],
+          [26, 10],
+          [30, 8]
+        ],
+        "noFill": true,
+        "stroke": { "r": 51, "g": 65, "b": 85 },
+        "strokeWidth": 2.5
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["paperclip_shape"]
+      }
+    }
+  ]
+}

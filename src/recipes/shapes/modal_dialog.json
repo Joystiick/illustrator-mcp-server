@@ -1,0 +1,115 @@
+{
+  "id": "modal_dialog",
+  "title": "Modal Dialog",
+  "description": "Modal overlay, dialog panel, title rule, and close mark",
+  "params": {
+    "x": { "type": "number", "default": 40, "description": "Dialog left (pt)" },
+    "y": { "type": "number", "default": 40, "description": "Dialog top (pt)" },
+    "width": { "type": "number", "default": 320, "description": "Dialog width (pt)" },
+    "height": { "type": "number", "default": 200, "description": "Dialog height (pt)" },
+    "cornerRadius": { "type": "number", "default": 12, "description": "Dialog corner radius (pt)" },
+    "overlayW": { "type": "number", "default": 400, "description": "Scrim width (pt)" },
+    "overlayH": { "type": "number", "default": 300, "description": "Scrim height (pt)" },
+    "ruleY": { "type": "number", "default": 88, "description": "Title separator Y (pt)" },
+    "closeX": { "type": "number", "default": 344, "description": "Close icon left (pt)" },
+    "closeY": { "type": "number", "default": 52, "description": "Close icon top (pt)" },
+    "closeX2": { "type": "number", "default": 356, "description": "Close mark right (pt)" },
+    "closeY2": { "type": "number", "default": 64, "description": "Close mark bottom (pt)" },
+    "ruleX2": { "type": "number", "default": 360, "description": "Title rule end X (pt)" }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "modal_overlay",
+        "x": 0,
+        "y": 0,
+        "width": "{{overlayW}}",
+        "height": "{{overlayH}}",
+        "cornerRadius": 0
+      }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "modal_panel",
+        "x": "{{x}}",
+        "y": "{{y}}",
+        "width": "{{width}}",
+        "height": "{{height}}",
+        "cornerRadius": "{{cornerRadius}}"
+      }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "modal_title_rule",
+        "x1": "{{x}}",
+        "y1": "{{ruleY}}",
+        "x2": "{{ruleX2}}",
+        "y2": "{{ruleY}}"
+      }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "modal_close_a",
+        "x1": "{{closeX}}",
+        "y1": "{{closeY}}",
+        "x2": "{{closeX2}}",
+        "y2": "{{closeY2}}"
+      }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "modal_close_b",
+        "x1": "{{closeX2}}",
+        "y1": "{{closeY}}",
+        "x2": "{{closeX}}",
+        "y2": "{{closeY2}}"
+      }
+    },
+    {
+      "task": "style_set_fill",
+      "params": { "r": 15, "g": 23, "b": 42 },
+      "targets": { "type": "id", "ids": ["modal_overlay"] }
+    },
+    {
+      "task": "style_set_opacity",
+      "params": { "opacity": 35 },
+      "targets": { "type": "id", "ids": ["modal_overlay"] }
+    },
+    {
+      "task": "style_set_fill",
+      "params": { "r": 255, "g": 255, "b": 255 },
+      "targets": { "type": "id", "ids": ["modal_panel"] }
+    },
+    {
+      "task": "style_set_stroke",
+      "params": { "r": 226, "g": 232, "b": 240, "width": 1 },
+      "targets": { "type": "id", "ids": ["modal_panel"] }
+    },
+    {
+      "task": "style_set_stroke",
+      "params": { "r": 203, "g": 213, "b": 225, "width": 1 },
+      "targets": { "type": "id", "ids": ["modal_title_rule"] }
+    },
+    {
+      "task": "style_set_stroke",
+      "params": { "r": 100, "g": 116, "b": 139, "width": 1.5 },
+      "targets": { "type": "id", "ids": ["modal_close_a", "modal_close_b"] }
+    },
+    {
+      "task": "assert_exists",
+      "params": {
+        "ids": ["modal_overlay", "modal_panel", "modal_title_rule", "modal_close_a", "modal_close_b"]
+      }
+    }
+  ]
+}

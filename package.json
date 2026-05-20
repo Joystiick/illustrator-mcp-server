@@ -1,0 +1,69 @@
+{
+  "name": "illustrator-mcp-server",
+  "version": "2.3.0",
+  "mcpName": "io.github.ie3jp/illustrator-mcp-server",
+  "description": "MCP server for Adobe Illustrator — Agent Framework powered by SOC ExtendScript libraries (src/jsx/libraries/)",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "illustrator-mcp-server": "dist/index.js"
+  },
+  "files": [
+    "dist/**/*",
+    "THIRD_PARTY_NOTICES.md",
+    "LICENSE.jinkeda-libraries"
+  ],
+  "scripts": {
+    "build": "tsc && node -e \"require('fs').cpSync('src/jsx','dist/jsx',{recursive:true})\" && node -e \"require('fs').cpSync('src/recipes','dist/recipes',{recursive:true})\" && node -e \"require('esbuild').buildSync({entryPoints:['src/index.ts'],bundle:true,platform:'node',format:'cjs',outfile:'dist/bundle.cjs',define:{'import.meta.url':'_importMetaUrl'},banner:{js:'const _importMetaUrl = require(\\\"url\\\").pathToFileURL(__filename).href;'}})\"",
+    "dev": "node -e \"require('fs').cpSync('src/jsx','dist/jsx',{recursive:true})\" && tsc --watch",
+    "start": "node dist/index.js",
+    "codegen:manifest": "tsx scripts/codegen-manifest.ts",
+    "prepublishOnly": "npm run catalog:build && npm run codegen:manifest && npm run build",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:agent-smoke": "tsx scripts/agent-smoke-test.ts",
+    "test:shape-recipes": "tsx scripts/shape-recipe-smoke-test.ts",
+    "test:mcp-stdio": "tsx scripts/mcp-stdio-smoke.ts",
+    "catalog:seed": "tsx scripts/seed-catalog-500.ts",
+    "catalog:merge": "tsx scripts/merge-catalog.ts",
+    "codegen:tools": "tsx scripts/codegen-tools.ts",
+    "catalog:build": "npm run catalog:seed && npm run catalog:merge && npm run codegen:tools",
+    "recipes:stub": "tsx scripts/generate-stub-recipes.ts",
+    "pack:mcpb": "npm run build && npm ci --omit=dev && npx @anthropic-ai/mcpb pack && npm install",
+    "release": "npm run build && npm test && git push && git push --tags"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "illustrator",
+    "adobe",
+    "extendscript",
+    "jsx",
+    "design",
+    "svg"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ie3jp/illustrator-mcp-server.git"
+  },
+  "homepage": "https://github.com/ie3jp/illustrator-mcp-server",
+  "bugs": {
+    "url": "https://github.com/ie3jp/illustrator-mcp-server/issues"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.1",
+    "p-limit": "^7.3.0",
+    "polygon-clipping": "^0.15.7",
+    "sharp": "^0.34.2"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.2",
+    "vitest": "^4.1.1"
+  }
+}

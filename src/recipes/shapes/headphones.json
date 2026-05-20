@@ -1,0 +1,95 @@
+{
+  "id": "headphones",
+  "title": "Headphones",
+  "description": "Over-ear headphones with arched band and padded cups",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "headphones_band",
+        "closed": false,
+        "points": [[8, 22], [24, 6], [40, 22]],
+        "stroke": { "r": 51, "g": 65, "b": 85 },
+        "strokeWidth": 3
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "headphones_cup_left",
+        "x": 4,
+        "y": 22,
+        "width": 12,
+        "height": 20,
+        "cornerRadius": 6,
+        "fill": { "r": 51, "g": 65, "b": 85 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "headphones_cup_right",
+        "x": 32,
+        "y": 22,
+        "width": 12,
+        "height": 20,
+        "cornerRadius": 6,
+        "fill": { "r": 51, "g": 65, "b": 85 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "headphones_pad_left",
+        "x": 7,
+        "y": 26,
+        "width": 6,
+        "height": 12,
+        "cornerRadius": 3,
+        "fill": { "r": 203, "g": 213, "b": 225 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "headphones_pad_right",
+        "x": 35,
+        "y": 26,
+        "width": 6,
+        "height": 12,
+        "cornerRadius": 3,
+        "fill": { "r": 203, "g": 213, "b": 225 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": [
+          "headphones_band",
+          "headphones_cup_left",
+          "headphones_cup_right",
+          "headphones_pad_left",
+          "headphones_pad_right"
+        ]
+      }
+    }
+  ]
+}

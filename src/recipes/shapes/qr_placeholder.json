@@ -1,0 +1,264 @@
+{
+  "id": "qr_placeholder",
+  "title": "QR Placeholder",
+  "description": "Stylized QR code block with corner finder patterns and data modules",
+  "params": {
+    "size": { "type": "number", "default": 48, "description": "Icon bounding box (pt)" },
+    "pad": { "type": "number", "default": 2, "description": "Outer inset" },
+    "frame": { "type": "number", "default": 44, "description": "Frame size (size − 2×pad)" }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "qr_placeholder_frame",
+        "x": "{{pad}}",
+        "y": "{{pad}}",
+        "width": "{{frame}}",
+        "height": "{{frame}}",
+        "fill": { "r": 255, "g": 255, "b": 255 },
+        "stroke": { "r": 30, "g": 41, "b": 59 },
+        "strokeWidth": 1
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "qr_finder_tl_outer",
+        "x": 5,
+        "y": 5,
+        "width": 12,
+        "height": 12,
+        "fill": { "r": 15, "g": 23, "b": 42 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "qr_finder_tl_inner",
+        "x": 7,
+        "y": 7,
+        "width": 8,
+        "height": 8,
+        "fill": { "r": 255, "g": 255, "b": 255 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "qr_finder_tl_core",
+        "x": 9,
+        "y": 9,
+        "width": 4,
+        "height": 4,
+        "fill": { "r": 15, "g": 23, "b": 42 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "qr_finder_tr_outer",
+        "x": 31,
+        "y": 5,
+        "width": 12,
+        "height": 12,
+        "fill": { "r": 15, "g": 23, "b": 42 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "qr_finder_tr_inner",
+        "x": 33,
+        "y": 7,
+        "width": 8,
+        "height": 8,
+        "fill": { "r": 255, "g": 255, "b": 255 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "qr_finder_tr_core",
+        "x": 35,
+        "y": 9,
+        "width": 4,
+        "height": 4,
+        "fill": { "r": 15, "g": 23, "b": 42 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "qr_finder_bl_outer",
+        "x": 5,
+        "y": 31,
+        "width": 12,
+        "height": 12,
+        "fill": { "r": 15, "g": 23, "b": 42 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "qr_finder_bl_inner",
+        "x": 7,
+        "y": 33,
+        "width": 8,
+        "height": 8,
+        "fill": { "r": 255, "g": 255, "b": 255 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "qr_finder_bl_core",
+        "x": 9,
+        "y": 35,
+        "width": 4,
+        "height": 4,
+        "fill": { "r": 15, "g": 23, "b": 42 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "qr_module_1",
+        "x": 20,
+        "y": 8,
+        "width": 3,
+        "height": 3,
+        "fill": { "r": 15, "g": 23, "b": 42 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "qr_module_2",
+        "x": 24,
+        "y": 8,
+        "width": 3,
+        "height": 3,
+        "fill": { "r": 15, "g": 23, "b": 42 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "qr_module_3",
+        "x": 20,
+        "y": 20,
+        "width": 3,
+        "height": 3,
+        "fill": { "r": 15, "g": 23, "b": 42 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "qr_module_4",
+        "x": 28,
+        "y": 24,
+        "width": 3,
+        "height": 3,
+        "fill": { "r": 15, "g": 23, "b": 42 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "qr_module_5",
+        "x": 32,
+        "y": 32,
+        "width": 3,
+        "height": 3,
+        "fill": { "r": 15, "g": 23, "b": 42 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "qr_module_6",
+        "x": 36,
+        "y": 28,
+        "width": 3,
+        "height": 3,
+        "fill": { "r": 15, "g": 23, "b": 42 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "qr_module_7",
+        "x": 24,
+        "y": 36,
+        "width": 3,
+        "height": 3,
+        "fill": { "r": 15, "g": 23, "b": 42 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": [
+          "qr_placeholder_frame",
+          "qr_finder_tl_outer",
+          "qr_finder_tr_outer",
+          "qr_finder_bl_outer",
+          "qr_module_1"
+        ]
+      }
+    }
+  ]
+}

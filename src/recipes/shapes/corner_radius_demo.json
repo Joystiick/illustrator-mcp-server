@@ -1,0 +1,131 @@
+{
+  "id": "corner_radius_demo",
+  "title": "Corner radius demo",
+  "description": "Three rounded rectangles showing small, medium, and large corner radii",
+  "params": {
+    "x": {
+      "type": "number",
+      "default": 80,
+      "description": "Left card X"
+    },
+    "y": {
+      "type": "number",
+      "default": 100,
+      "description": "Top Y"
+    },
+    "w": {
+      "type": "number",
+      "default": 56,
+      "description": "Card width"
+    },
+    "h": {
+      "type": "number",
+      "default": 56,
+      "description": "Card height"
+    },
+    "x2": {
+      "type": "number",
+      "default": 152,
+      "description": "Center card X"
+    },
+    "x3": {
+      "type": "number",
+      "default": 224,
+      "description": "Right card X"
+    },
+    "r1": {
+      "type": "number",
+      "default": 4,
+      "description": "Small corner radius"
+    },
+    "r2": {
+      "type": "number",
+      "default": 12,
+      "description": "Medium corner radius"
+    },
+    "r3": {
+      "type": "number",
+      "default": 24,
+      "description": "Large corner radius"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "radius-demo-sm",
+        "x": "{{x}}",
+        "y": "{{y}}",
+        "width": "{{w}}",
+        "height": "{{h}}",
+        "cornerRadius": "{{r1}}"
+      },
+      "targets": {
+        "type": "document"
+      }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "radius-demo-md",
+        "x": "{{x2}}",
+        "y": "{{y}}",
+        "width": "{{w}}",
+        "height": "{{h}}",
+        "cornerRadius": "{{r2}}"
+      },
+      "targets": {
+        "type": "document"
+      }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "radius-demo-lg",
+        "x": "{{x3}}",
+        "y": "{{y}}",
+        "width": "{{w}}",
+        "height": "{{h}}",
+        "cornerRadius": "{{r3}}"
+      },
+      "targets": {
+        "type": "document"
+      }
+    },
+    {
+      "task": "style_set_fill",
+      "targets": {
+        "type": "id",
+        "ids": ["radius-demo-sm", "radius-demo-md", "radius-demo-lg"]
+      },
+      "params": {
+        "r": 230,
+        "g": 236,
+        "b": 245
+      }
+    },
+    {
+      "task": "style_set_stroke",
+      "targets": {
+        "type": "id",
+        "ids": ["radius-demo-sm", "radius-demo-md", "radius-demo-lg"]
+      },
+      "params": {
+        "r": 148,
+        "g": 163,
+        "b": 184,
+        "width": 1
+      }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["radius-demo-sm", "radius-demo-md", "radius-demo-lg"]
+      }
+    }
+  ]
+}

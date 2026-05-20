@@ -1,0 +1,49 @@
+{
+  "id": "cross_x",
+  "title": "Cross X",
+  "description": "X mark from two diagonal strokes",
+  "params": {
+    "x1a": { "type": "number", "default": 180, "description": "Diagonal A start X (pt)" },
+    "y1a": { "type": "number", "default": 180, "description": "Diagonal A start Y (pt)" },
+    "x2a": { "type": "number", "default": 220, "description": "Diagonal A end X (pt)" },
+    "y2a": { "type": "number", "default": 220, "description": "Diagonal A end Y (pt)" },
+    "x1b": { "type": "number", "default": 220, "description": "Diagonal B start X (pt)" },
+    "y1b": { "type": "number", "default": 180, "description": "Diagonal B start Y (pt)" },
+    "x2b": { "type": "number", "default": 180, "description": "Diagonal B end X (pt)" },
+    "y2b": { "type": "number", "default": 220, "description": "Diagonal B end Y (pt)" },
+    "strokeWidth": { "type": "number", "default": 4, "description": "Stroke width (pt)" }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "cross-x-a",
+        "x1": "{{x1a}}",
+        "y1": "{{y1a}}",
+        "x2": "{{x2a}}",
+        "y2": "{{y2a}}"
+      }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "cross-x-b",
+        "x1": "{{x1b}}",
+        "y1": "{{y1b}}",
+        "x2": "{{x2b}}",
+        "y2": "{{y2b}}"
+      }
+    },
+    {
+      "task": "style_set_stroke",
+      "params": { "r": 51, "g": 102, "b": 153, "width": "{{strokeWidth}}" },
+      "targets": { "type": "id", "ids": ["cross-x-a", "cross-x-b"] }
+    },
+    {
+      "task": "assert_exists",
+      "params": { "ids": ["cross-x-a", "cross-x-b"] }
+    }
+  ]
+}

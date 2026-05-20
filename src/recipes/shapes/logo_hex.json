@@ -1,0 +1,63 @@
+{
+  "id": "logo_hex",
+  "title": "Logo Hex",
+  "description": "Hexagonal logo mark with inner hex accent",
+  "params": {
+    "size": { "type": "number", "default": 48, "description": "Bounding box (pt)" },
+    "half": { "type": "number", "default": 24, "description": "Center X/Y" },
+    "outerR": { "type": "number", "default": 22, "description": "Outer hex radius" },
+    "innerR": { "type": "number", "default": 12, "description": "Inner hex radius" }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "polygon",
+        "id": "logo_hex_outer",
+        "x": "{{half}}",
+        "y": "{{half}}",
+        "radius": "{{outerR}}",
+        "sides": 6,
+        "fill": { "r": 16, "g": 185, "b": 129 },
+        "stroke": { "r": 5, "g": 150, "b": 105 },
+        "strokeWidth": 1.5
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "polygon",
+        "id": "logo_hex_inner",
+        "x": "{{half}}",
+        "y": "{{half}}",
+        "radius": "{{innerR}}",
+        "sides": 6,
+        "fill": { "r": 209, "g": 250, "b": 229 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "logo_hex_center",
+        "cx": "{{half}}",
+        "cy": "{{half}}",
+        "width": 6,
+        "height": 6,
+        "fill": { "r": 5, "g": 150, "b": 105 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["logo_hex_outer", "logo_hex_inner", "logo_hex_center"]
+      }
+    }
+  ]
+}

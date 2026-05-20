@@ -1,0 +1,80 @@
+{
+  "id": "shield_alert",
+  "title": "Shield Alert",
+  "description": "Security shield with exclamation mark (warning / caution)",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    },
+    "half": {
+      "type": "number",
+      "default": 24,
+      "description": "Horizontal center (size ÷ 2)"
+    },
+    "pad": {
+      "type": "number",
+      "default": 6,
+      "description": "Inset from edges"
+    },
+    "base": {
+      "type": "number",
+      "default": 42,
+      "description": "Shield tip Y (size − pad)"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "shield_alert_body",
+        "closed": true,
+        "points": [
+          ["{{half}}", 8],
+          ["{{pad}}", 14],
+          [10, 30],
+          ["{{half}}", "{{base}}"],
+          [38, 30],
+          [42, 14]
+        ],
+        "fill": { "r": 245, "g": 158, "b": 11 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "shield_alert_bar",
+        "x": 21,
+        "y": 14,
+        "width": 6,
+        "height": 18,
+        "fill": { "r": 255, "g": 255, "b": 255 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "shield_alert_dot",
+        "cx": "{{half}}",
+        "cy": 36,
+        "width": 6,
+        "height": 6,
+        "fill": { "r": 255, "g": 255, "b": 255 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["shield_alert_body", "shield_alert_bar", "shield_alert_dot"]
+      }
+    }
+  ]
+}

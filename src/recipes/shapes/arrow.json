@@ -1,0 +1,50 @@
+{
+  "id": "arrow",
+  "title": "Arrow",
+  "description": "Arrow shaft and head from polylines",
+  "params": {
+    "x": {
+      "type": "number",
+      "default": 200,
+      "description": "Tip X (document)"
+    },
+    "y": {
+      "type": "number",
+      "default": 200,
+      "description": "Tip Y (document)"
+    },
+    "length": {
+      "type": "number",
+      "default": 80,
+      "description": "Shaft length"
+    },
+    "head": {
+      "type": "number",
+      "default": 24,
+      "description": "Head size"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "polyline",
+        "id": "arrow-shaft",
+        "points": [
+          [
+            "{{x}}",
+            "{{y}}"
+          ],
+          [
+            "{{x}}",
+            "{{y}}"
+          ]
+        ],
+        "closed": false
+      },
+      "targets": {
+        "type": "document"
+      }
+    }
+  ]
+}

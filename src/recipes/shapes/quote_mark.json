@@ -1,0 +1,55 @@
+{
+  "id": "quote_mark",
+  "title": "Quote marks",
+  "description": "Opening curly double-quote pair for editorial layout",
+  "params": {
+    "x": {
+      "type": "number",
+      "default": 100,
+      "description": "Left quote position (document)"
+    },
+    "y": {
+      "type": "number",
+      "default": 120,
+      "description": "Baseline (document)"
+    },
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Font size in points"
+    },
+    "x2": {
+      "type": "number",
+      "default": 128,
+      "description": "Right quote X (document)"
+    }
+  },
+  "ops": [
+    {
+      "task": "text_create",
+      "params": {
+        "id": "quote-left",
+        "contents": "\u201c",
+        "x": "{{x}}",
+        "y": "{{y}}",
+        "fontSize": "{{size}}"
+      },
+      "targets": {
+        "type": "document"
+      }
+    },
+    {
+      "task": "text_create",
+      "params": {
+        "id": "quote-right",
+        "contents": "\u201c",
+        "x": "{{x2}}",
+        "y": "{{y}}",
+        "fontSize": "{{size}}"
+      },
+      "targets": {
+        "type": "document"
+      }
+    }
+  ]
+}

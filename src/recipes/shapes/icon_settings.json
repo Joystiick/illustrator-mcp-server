@@ -1,0 +1,58 @@
+{
+  "id": "icon_settings",
+  "title": "Icon Settings",
+  "description": "Settings gear: 8-point star cog with center cutout ellipse.",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Bounding box size in points"
+    },
+    "cx": {
+      "type": "number",
+      "default": 24,
+      "description": "Gear center X"
+    },
+    "cy": {
+      "type": "number",
+      "default": 24,
+      "description": "Gear center Y"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "star",
+        "id": "icon_settings-cog",
+        "x": "{{cx}}",
+        "y": "{{cy}}",
+        "outerRadius": 18,
+        "innerRadius": 10,
+        "numPoints": 8,
+        "fill": { "r": 51, "g": 65, "b": 85 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "icon_settings-hole",
+        "cx": "{{cx}}",
+        "cy": "{{cy}}",
+        "width": 12,
+        "height": 12,
+        "fill": { "r": 255, "g": 255, "b": 255 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["icon_settings-cog", "icon_settings-hole"]
+      }
+    }
+  ]
+}

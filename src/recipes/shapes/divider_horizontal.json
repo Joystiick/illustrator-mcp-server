@@ -1,0 +1,49 @@
+{
+  "id": "divider_horizontal",
+  "title": "Horizontal divider",
+  "description": "Thin horizontal rule for layout separation",
+  "params": {
+    "x": {
+      "type": "number",
+      "default": 80,
+      "description": "Left edge (document)"
+    },
+    "y": {
+      "type": "number",
+      "default": 200,
+      "description": "Vertical position (document)"
+    },
+    "w": {
+      "type": "number",
+      "default": 280,
+      "description": "Rule width"
+    },
+    "h": {
+      "type": "number",
+      "default": 1,
+      "description": "Rule thickness"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "divider-h",
+        "x": "{{x}}",
+        "y": "{{y}}",
+        "width": "{{w}}",
+        "height": "{{h}}",
+        "fill": {
+          "r": 209,
+          "g": 213,
+          "b": 219
+        },
+        "noStroke": true
+      },
+      "targets": {
+        "type": "document"
+      }
+    }
+  ]
+}

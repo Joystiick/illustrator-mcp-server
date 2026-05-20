@@ -1,0 +1,60 @@
+{
+  "id": "toggle_off",
+  "title": "Toggle Off",
+  "description": "Switch track (off) with knob on the left",
+  "params": {
+    "x": { "type": "number", "default": 0, "description": "Track left (pt)" },
+    "y": { "type": "number", "default": 0, "description": "Track top (pt)" },
+    "trackW": { "type": "number", "default": 52, "description": "Track width (pt)" },
+    "trackH": { "type": "number", "default": 28, "description": "Track height (pt)" },
+    "knobX": { "type": "number", "default": 4, "description": "Knob left (pt)" },
+    "knobY": { "type": "number", "default": 4, "description": "Knob top (pt)" },
+    "knobSize": { "type": "number", "default": 20, "description": "Knob diameter (pt)" }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "toggle_off_track",
+        "x": "{{x}}",
+        "y": "{{y}}",
+        "width": "{{trackW}}",
+        "height": "{{trackH}}",
+        "cornerRadius": 14
+      }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "toggle_off_knob",
+        "x": "{{knobX}}",
+        "y": "{{knobY}}",
+        "width": "{{knobSize}}",
+        "height": "{{knobSize}}"
+      }
+    },
+    {
+      "task": "style_set_fill",
+      "params": { "r": 203, "g": 213, "b": 225 },
+      "targets": { "type": "id", "ids": ["toggle_off_track"] }
+    },
+    {
+      "task": "style_set_fill",
+      "params": { "r": 255, "g": 255, "b": 255 },
+      "targets": { "type": "id", "ids": ["toggle_off_knob"] }
+    },
+    {
+      "task": "style_set_stroke",
+      "params": { "r": 148, "g": 163, "b": 184, "width": 0.75 },
+      "targets": { "type": "id", "ids": ["toggle_off_knob"] }
+    },
+    {
+      "task": "assert_exists",
+      "params": {
+        "ids": ["toggle_off_track", "toggle_off_knob"]
+      }
+    }
+  ]
+}

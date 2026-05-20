@@ -1,0 +1,92 @@
+{
+  "id": "hospital_icon",
+  "title": "Hospital Icon",
+  "description": "Medical building — block with red cross emblem",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    },
+    "half": {
+      "type": "number",
+      "default": 24,
+      "description": "Horizontal center (size ÷ 2)"
+    },
+    "pad": {
+      "type": "number",
+      "default": 8,
+      "description": "Building side inset"
+    },
+    "top": {
+      "type": "number",
+      "default": 10,
+      "description": "Building top Y"
+    },
+    "bottom": {
+      "type": "number",
+      "default": 42,
+      "description": "Building bottom Y"
+    },
+    "crossArm": {
+      "type": "number",
+      "default": 6,
+      "description": "Cross bar half-length"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "hospital_icon_block",
+        "x": "{{pad}}",
+        "y": "{{top}}",
+        "width": 32,
+        "height": 32,
+        "cornerRadius": 3,
+        "fill": { "r": 255, "g": 255, "b": 255 },
+        "stroke": { "r": 51, "g": 65, "b": 85 },
+        "strokeWidth": 2
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "hospital_icon_cross_v",
+        "x": 21,
+        "y": 18,
+        "width": 6,
+        "height": 16,
+        "fill": { "r": 239, "g": 68, "b": 68 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "hospital_icon_cross_h",
+        "x": 17,
+        "y": 22,
+        "width": 14,
+        "height": 6,
+        "fill": { "r": 239, "g": 68, "b": 68 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": [
+          "hospital_icon_block",
+          "hospital_icon_cross_v",
+          "hospital_icon_cross_h"
+        ]
+      }
+    }
+  ]
+}

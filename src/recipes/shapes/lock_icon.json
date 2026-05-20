@@ -1,0 +1,59 @@
+{
+  "id": "lock_icon",
+  "title": "Lock Icon",
+  "description": "Closed padlock: shackle arc and body.",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Bounding box size in points"
+    },
+    "half": {
+      "type": "number",
+      "default": 24,
+      "description": "Horizontal center (size ÷ 2)"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "lock_icon-shackle",
+        "closed": false,
+        "points": [
+          [16, 26],
+          [16, 16],
+          ["{{half}}", 10],
+          [32, 16],
+          [32, 26]
+        ],
+        "noFill": true,
+        "stroke": { "r": 51, "g": 65, "b": 85 },
+        "strokeWidth": 3
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "lock_icon-body",
+        "x": 13,
+        "y": 26,
+        "width": 22,
+        "height": 17,
+        "cornerRadius": 3,
+        "fill": { "r": 51, "g": 65, "b": 85 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["lock_icon-shackle", "lock_icon-body"]
+      }
+    }
+  ]
+}

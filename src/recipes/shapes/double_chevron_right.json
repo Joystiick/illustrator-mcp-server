@@ -1,0 +1,68 @@
+{
+  "id": "double_chevron_right",
+  "title": "Double chevron right",
+  "description": "Two right-pointing chevron polylines (fast-forward style)",
+  "params": {
+    "strokeWidth": {
+      "type": "number",
+      "default": 2,
+      "description": "Stroke width in points"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "polyline",
+        "id": "chevron-right-inner",
+        "closed": false,
+        "noFill": true,
+        "points": [
+          [94, 88],
+          [106, 100],
+          [94, 112]
+        ]
+      },
+      "targets": {
+        "type": "document"
+      }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "polyline",
+        "id": "chevron-right-outer",
+        "closed": false,
+        "noFill": true,
+        "points": [
+          [102, 88],
+          [114, 100],
+          [102, 112]
+        ]
+      },
+      "targets": {
+        "type": "document"
+      }
+    },
+    {
+      "task": "style_set_stroke",
+      "targets": {
+        "type": "id",
+        "ids": ["chevron-right-inner", "chevron-right-outer"]
+      },
+      "params": {
+        "r": 51,
+        "g": 51,
+        "b": 51,
+        "width": "{{strokeWidth}}"
+      }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["chevron-right-inner", "chevron-right-outer"]
+      }
+    }
+  ]
+}

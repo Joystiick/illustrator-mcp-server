@@ -1,0 +1,133 @@
+{
+  "id": "print_ribbon",
+  "title": "Print Ribbon",
+  "description": "Banner ribbon with V-notch tail (closed path)",
+  "params": {
+    "x": {
+      "type": "number",
+      "default": 80,
+      "description": "Ribbon left"
+    },
+    "y": {
+      "type": "number",
+      "default": 80,
+      "description": "Ribbon top"
+    },
+    "xRight": {
+      "type": "number",
+      "default": 240,
+      "description": "Ribbon right edge"
+    },
+    "yBottom": {
+      "type": "number",
+      "default": 128,
+      "description": "Ribbon body bottom before tail"
+    },
+    "notchY": {
+      "type": "number",
+      "default": 140,
+      "description": "Side notch Y"
+    },
+    "notchLeftX": {
+      "type": "number",
+      "default": 120,
+      "description": "Left notch point X"
+    },
+    "notchRightX": {
+      "type": "number",
+      "default": 200,
+      "description": "Right notch point X"
+    },
+    "notchCenterX": {
+      "type": "number",
+      "default": 160,
+      "description": "Center tail tip X"
+    },
+    "notchCenterY": {
+      "type": "number",
+      "default": 155,
+      "description": "Center tail tip Y"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "polyline",
+        "id": "print-ribbon-body",
+        "closed": true,
+        "points": [
+          [
+            "{{x}}",
+            "{{y}}"
+          ],
+          [
+            "{{xRight}}",
+            "{{y}}"
+          ],
+          [
+            "{{xRight}}",
+            "{{yBottom}}"
+          ],
+          [
+            "{{notchRightX}}",
+            "{{notchY}}"
+          ],
+          [
+            "{{notchCenterX}}",
+            "{{notchCenterY}}"
+          ],
+          [
+            "{{notchLeftX}}",
+            "{{notchY}}"
+          ],
+          [
+            "{{x}}",
+            "{{yBottom}}"
+          ]
+        ]
+      },
+      "targets": {
+        "type": "document"
+      }
+    },
+    {
+      "task": "style_set_fill",
+      "params": {
+        "r": 200,
+        "g": 48,
+        "b": 64
+      },
+      "targets": {
+        "type": "id",
+        "ids": [
+          "print-ribbon-body"
+        ]
+      }
+    },
+    {
+      "task": "style_set_stroke",
+      "params": {
+        "r": 140,
+        "g": 24,
+        "b": 40,
+        "width": 1.5
+      },
+      "targets": {
+        "type": "id",
+        "ids": [
+          "print-ribbon-body"
+        ]
+      }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": [
+          "print-ribbon-body"
+        ]
+      }
+    }
+  ]
+}

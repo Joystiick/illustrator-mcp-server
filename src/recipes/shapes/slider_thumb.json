@@ -1,0 +1,49 @@
+{
+  "id": "slider_thumb",
+  "title": "Slider thumb",
+  "description": "Circular slider handle",
+  "params": {
+    "cx": {
+      "type": "number",
+      "default": 180,
+      "description": "Center X (document)"
+    },
+    "cy": {
+      "type": "number",
+      "default": 202,
+      "description": "Center Y (document)"
+    },
+    "size": {
+      "type": "number",
+      "default": 16,
+      "description": "Thumb diameter"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "slider-thumb",
+        "cx": "{{cx}}",
+        "cy": "{{cy}}",
+        "width": "{{size}}",
+        "height": "{{size}}",
+        "fill": {
+          "r": 255,
+          "g": 255,
+          "b": 255
+        },
+        "stroke": {
+          "r": 156,
+          "g": 163,
+          "b": 175,
+          "width": 1
+        }
+      },
+      "targets": {
+        "type": "document"
+      }
+    }
+  ]
+}

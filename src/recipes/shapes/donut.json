@@ -1,0 +1,53 @@
+{
+  "id": "donut",
+  "title": "Donut ring",
+  "description": "Outer minus inner ellipse via boolean",
+  "params": {
+    "cx": {
+      "type": "number",
+      "default": 200
+    },
+    "cy": {
+      "type": "number",
+      "default": 200
+    },
+    "outer": {
+      "type": "number",
+      "default": 60
+    },
+    "inner": {
+      "type": "number",
+      "default": 35
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "donut-outer",
+        "x": "{{cx}}",
+        "y": "{{cy}}",
+        "width": "{{outer}}",
+        "height": "{{outer}}"
+      },
+      "targets": {
+        "type": "document"
+      }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "donut-inner",
+        "x": "{{cx}}",
+        "y": "{{cy}}",
+        "width": "{{inner}}",
+        "height": "{{inner}}"
+      },
+      "targets": {
+        "type": "document"
+      }
+    }
+  ]
+}

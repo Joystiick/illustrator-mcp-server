@@ -1,0 +1,55 @@
+{
+  "id": "icon_grid_3x3",
+  "title": "3×3 icon grid",
+  "description": "Nine small squares in a grid",
+  "params": {
+    "x": {
+      "type": "number",
+      "default": 100
+    },
+    "y": {
+      "type": "number",
+      "default": 100
+    },
+    "cell": {
+      "type": "number",
+      "default": 24
+    },
+    "gap": {
+      "type": "number",
+      "default": 8
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create_batch",
+      "params": {
+        "template": {
+          "type": "rect",
+          "width": "{{cell}}",
+          "height": "{{cell}}"
+        },
+        "items": [
+          {
+            "x": "{{x}}",
+            "y": "{{y}}",
+            "id": "grid-0-0"
+          },
+          {
+            "x": "{{x}}",
+            "y": "{{y}}",
+            "id": "grid-0-1"
+          },
+          {
+            "x": "{{x}}",
+            "y": "{{y}}",
+            "id": "grid-0-2"
+          }
+        ]
+      },
+      "targets": {
+        "type": "document"
+      }
+    }
+  ]
+}

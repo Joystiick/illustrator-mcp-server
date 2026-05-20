@@ -1,0 +1,43 @@
+{
+  "id": "record_dot",
+  "title": "Record Dot",
+  "description": "Red filled circle (recording indicator)",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    },
+    "half": {
+      "type": "number",
+      "default": 24,
+      "description": "Center (size ÷ 2)"
+    },
+    "diameter": {
+      "type": "number",
+      "default": 18,
+      "description": "Record dot diameter"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "record_dot_circle",
+        "cx": "{{half}}",
+        "cy": "{{half}}",
+        "width": "{{diameter}}",
+        "height": "{{diameter}}",
+        "fill": { "r": 239, "g": 68, "b": 68 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": { "ids": ["record_dot_circle"] }
+    }
+  ]
+}

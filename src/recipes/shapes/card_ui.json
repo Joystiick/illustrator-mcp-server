@@ -1,0 +1,84 @@
+{
+  "id": "card_ui",
+  "title": "Card UI",
+  "description": "Elevated card with shadow, body, and header strip",
+  "params": {
+    "x": { "type": "number", "default": 0, "description": "Card left (pt)" },
+    "y": { "type": "number", "default": 0, "description": "Card top (pt)" },
+    "width": { "type": "number", "default": 240, "description": "Card width (pt)" },
+    "height": { "type": "number", "default": 160, "description": "Card height (pt)" },
+    "cornerRadius": { "type": "number", "default": 12, "description": "Corner radius (pt)" },
+    "headerH": { "type": "number", "default": 48, "description": "Header height (pt)" },
+    "shadowDx": { "type": "number", "default": 4, "description": "Shadow offset X (pt)" },
+    "shadowDy": { "type": "number", "default": 6, "description": "Shadow offset Y (pt)" }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "card_ui_shadow",
+        "x": "{{shadowDx}}",
+        "y": "{{shadowDy}}",
+        "width": "{{width}}",
+        "height": "{{height}}",
+        "cornerRadius": "{{cornerRadius}}"
+      }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "card_ui_body",
+        "x": "{{x}}",
+        "y": "{{y}}",
+        "width": "{{width}}",
+        "height": "{{height}}",
+        "cornerRadius": "{{cornerRadius}}"
+      }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "card_ui_header",
+        "x": "{{x}}",
+        "y": "{{y}}",
+        "width": "{{width}}",
+        "height": "{{headerH}}",
+        "cornerRadius": "{{cornerRadius}}"
+      }
+    },
+    {
+      "task": "style_set_fill",
+      "params": { "r": 15, "g": 23, "b": 42 },
+      "targets": { "type": "id", "ids": ["card_ui_shadow"] }
+    },
+    {
+      "task": "style_set_opacity",
+      "params": { "opacity": 12 },
+      "targets": { "type": "id", "ids": ["card_ui_shadow"] }
+    },
+    {
+      "task": "style_set_fill",
+      "params": { "r": 255, "g": 255, "b": 255 },
+      "targets": { "type": "id", "ids": ["card_ui_body"] }
+    },
+    {
+      "task": "style_set_stroke",
+      "params": { "r": 226, "g": 232, "b": 240, "width": 1 },
+      "targets": { "type": "id", "ids": ["card_ui_body"] }
+    },
+    {
+      "task": "style_set_fill",
+      "params": { "r": 241, "g": 245, "b": 249 },
+      "targets": { "type": "id", "ids": ["card_ui_header"] }
+    },
+    {
+      "task": "assert_exists",
+      "params": {
+        "ids": ["card_ui_shadow", "card_ui_body", "card_ui_header"]
+      }
+    }
+  ]
+}

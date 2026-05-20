@@ -1,0 +1,126 @@
+{
+  "id": "bike_icon",
+  "title": "Bike Icon",
+  "description": "Bicycle — two wheels and diamond frame",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    },
+    "wheelL": {
+      "type": "number",
+      "default": 14,
+      "description": "Left wheel center X"
+    },
+    "wheelR": {
+      "type": "number",
+      "default": 34,
+      "description": "Right wheel center X"
+    },
+    "wheelY": {
+      "type": "number",
+      "default": 30,
+      "description": "Wheel center Y"
+    },
+    "wheelD": {
+      "type": "number",
+      "default": 18,
+      "description": "Wheel diameter"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "bike_icon_wheel_l",
+        "cx": "{{wheelL}}",
+        "cy": "{{wheelY}}",
+        "width": "{{wheelD}}",
+        "height": "{{wheelD}}",
+        "noFill": true,
+        "stroke": { "r": 51, "g": 65, "b": 85 },
+        "strokeWidth": 2.5
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "bike_icon_wheel_r",
+        "cx": "{{wheelR}}",
+        "cy": "{{wheelY}}",
+        "width": "{{wheelD}}",
+        "height": "{{wheelD}}",
+        "noFill": true,
+        "stroke": { "r": 51, "g": 65, "b": 85 },
+        "strokeWidth": 2.5
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "polyline",
+        "id": "bike_icon_frame",
+        "closed": false,
+        "points": [
+          ["{{wheelL}}", "{{wheelY}}"],
+          [24, 12],
+          ["{{wheelR}}", "{{wheelY}}"],
+          [24, 22],
+          ["{{wheelL}}", "{{wheelY}}"]
+        ],
+        "stroke": { "r": 51, "g": 65, "b": 85 },
+        "strokeWidth": 2.5,
+        "noFill": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "bike_icon_handlebar",
+        "x1": 20,
+        "y1": 12,
+        "x2": 30,
+        "y2": 10,
+        "stroke": { "r": 51, "g": 65, "b": 85 },
+        "strokeWidth": 2.5,
+        "noFill": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "bike_icon_seat",
+        "x1": 22,
+        "y1": 18,
+        "x2": 28,
+        "y2": 16,
+        "stroke": { "r": 51, "g": 65, "b": 85 },
+        "strokeWidth": 2.5,
+        "noFill": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": [
+          "bike_icon_wheel_l",
+          "bike_icon_wheel_r",
+          "bike_icon_frame",
+          "bike_icon_handlebar",
+          "bike_icon_seat"
+        ]
+      }
+    }
+  ]
+}

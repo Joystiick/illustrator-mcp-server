@@ -1,0 +1,762 @@
+{
+  "tools": [
+    {
+      "id": "text_set_33",
+      "name": "text_set_33",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 24,
+        "fontName": "ArialMT",
+        "r": 250,
+        "g": 39,
+        "b": 92
+      },
+      "description": "Set text style preset 33: 24pt ArialMT, RGB(250,39,92). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_34",
+      "name": "text_set_34",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 26,
+        "fontName": "Helvetica",
+        "r": 207,
+        "g": 2,
+        "b": 173
+      },
+      "description": "Set text style preset 34: 26pt Helvetica, RGB(207,2,173). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_35",
+      "name": "text_set_35",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 28,
+        "fontName": "TimesNewRomanPSMT",
+        "r": 131,
+        "g": 15,
+        "b": 235
+      },
+      "description": "Set text style preset 35: 28pt TimesNewRomanPSMT, RGB(131,15,235). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_36",
+      "name": "text_set_36",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 30,
+        "fontName": "CourierNewPSMT",
+        "r": 54,
+        "g": 73,
+        "b": 254
+      },
+      "description": "Set text style preset 36: 30pt CourierNewPSMT, RGB(54,73,254). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_37",
+      "name": "text_set_37",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 8,
+        "fontName": "Georgia",
+        "r": 6,
+        "g": 153,
+        "b": 221
+      },
+      "description": "Set text style preset 37: 8pt Georgia, RGB(6,153,221). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_38",
+      "name": "text_set_38",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 10,
+        "fontName": "Verdana",
+        "r": 7,
+        "g": 223,
+        "b": 151
+      },
+      "description": "Set text style preset 38: 10pt Verdana, RGB(7,223,151). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_39",
+      "name": "text_set_39",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 12,
+        "fontName": "TrebuchetMS",
+        "r": 56,
+        "g": 254,
+        "b": 71
+      },
+      "description": "Set text style preset 39: 12pt TrebuchetMS, RGB(56,254,71). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_40",
+      "name": "text_set_40",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 14,
+        "fontName": "PalatinoLinotype-Roman",
+        "r": 134,
+        "g": 234,
+        "b": 14
+      },
+      "description": "Set text style preset 40: 14pt PalatinoLinotype-Roman, RGB(134,234,14). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_01",
+      "name": "fill_set_01",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 0,
+        "g": 0,
+        "b": 0
+      },
+      "description": "Apply fill RGB(0, 0, 0) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_02",
+      "name": "fill_set_02",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 255,
+        "g": 255,
+        "b": 255
+      },
+      "description": "Apply fill RGB(255, 255, 255) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_03",
+      "name": "fill_set_03",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 231,
+        "g": 76,
+        "b": 60
+      },
+      "description": "Apply fill RGB(231, 76, 60) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_04",
+      "name": "fill_set_04",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 46,
+        "g": 204,
+        "b": 113
+      },
+      "description": "Apply fill RGB(46, 204, 113) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_05",
+      "name": "fill_set_05",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 52,
+        "g": 152,
+        "b": 219
+      },
+      "description": "Apply fill RGB(52, 152, 219) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_06",
+      "name": "fill_set_06",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 155,
+        "g": 89,
+        "b": 182
+      },
+      "description": "Apply fill RGB(155, 89, 182) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_07",
+      "name": "fill_set_07",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 241,
+        "g": 196,
+        "b": 15
+      },
+      "description": "Apply fill RGB(241, 196, 15) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_08",
+      "name": "fill_set_08",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 230,
+        "g": 126,
+        "b": 34
+      },
+      "description": "Apply fill RGB(230, 126, 34) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_09",
+      "name": "fill_set_09",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 26,
+        "g": 188,
+        "b": 156
+      },
+      "description": "Apply fill RGB(26, 188, 156) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_10",
+      "name": "fill_set_10",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 149,
+        "g": 165,
+        "b": 166
+      },
+      "description": "Apply fill RGB(149, 165, 166) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_11",
+      "name": "fill_set_11",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 44,
+        "g": 62,
+        "b": 80
+      },
+      "description": "Apply fill RGB(44, 62, 80) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_12",
+      "name": "fill_set_12",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 192,
+        "g": 57,
+        "b": 43
+      },
+      "description": "Apply fill RGB(192, 57, 43) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_13",
+      "name": "fill_set_13",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 39,
+        "g": 174,
+        "b": 96
+      },
+      "description": "Apply fill RGB(39, 174, 96) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_14",
+      "name": "fill_set_14",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 41,
+        "g": 128,
+        "b": 185
+      },
+      "description": "Apply fill RGB(41, 128, 185) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_15",
+      "name": "fill_set_15",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 142,
+        "g": 68,
+        "b": 173
+      },
+      "description": "Apply fill RGB(142, 68, 173) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_16",
+      "name": "fill_set_16",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 243,
+        "g": 156,
+        "b": 18
+      },
+      "description": "Apply fill RGB(243, 156, 18) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_17",
+      "name": "fill_set_17",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 211,
+        "g": 84,
+        "b": 0
+      },
+      "description": "Apply fill RGB(211, 84, 0) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_18",
+      "name": "fill_set_18",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 22,
+        "g": 160,
+        "b": 133
+      },
+      "description": "Apply fill RGB(22, 160, 133) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_19",
+      "name": "fill_set_19",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 127,
+        "g": 140,
+        "b": 141
+      },
+      "description": "Apply fill RGB(127, 140, 141) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_20",
+      "name": "fill_set_20",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 52,
+        "g": 73,
+        "b": 94
+      },
+      "description": "Apply fill RGB(52, 73, 94) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_21",
+      "name": "fill_set_21",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 255,
+        "g": 99,
+        "b": 132
+      },
+      "description": "Apply fill RGB(255, 99, 132) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_22",
+      "name": "fill_set_22",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 54,
+        "g": 162,
+        "b": 235
+      },
+      "description": "Apply fill RGB(54, 162, 235) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_23",
+      "name": "fill_set_23",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 255,
+        "g": 206,
+        "b": 86
+      },
+      "description": "Apply fill RGB(255, 206, 86) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_24",
+      "name": "fill_set_24",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 75,
+        "g": 192,
+        "b": 192
+      },
+      "description": "Apply fill RGB(75, 192, 192) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_25",
+      "name": "fill_set_25",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 153,
+        "g": 102,
+        "b": 255
+      },
+      "description": "Apply fill RGB(153, 102, 255) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_26",
+      "name": "fill_set_26",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 255,
+        "g": 159,
+        "b": 64
+      },
+      "description": "Apply fill RGB(255, 159, 64) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_27",
+      "name": "fill_set_27",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 199,
+        "g": 199,
+        "b": 199
+      },
+      "description": "Apply fill RGB(199, 199, 199) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_28",
+      "name": "fill_set_28",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 83,
+        "g": 102,
+        "b": 255
+      },
+      "description": "Apply fill RGB(83, 102, 255) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_29",
+      "name": "fill_set_29",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 255,
+        "g": 99,
+        "b": 255
+      },
+      "description": "Apply fill RGB(255, 99, 255) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_30",
+      "name": "fill_set_30",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 99,
+        "g": 255,
+        "b": 132
+      },
+      "description": "Apply fill RGB(99, 255, 132) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_31",
+      "name": "fill_set_31",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 0,
+        "g": 122,
+        "b": 204
+      },
+      "description": "Apply fill RGB(0, 122, 204) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_32",
+      "name": "fill_set_32",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 204,
+        "g": 0,
+        "b": 102
+      },
+      "description": "Apply fill RGB(204, 0, 102) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_33",
+      "name": "fill_set_33",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 102,
+        "g": 204,
+        "b": 0
+      },
+      "description": "Apply fill RGB(102, 204, 0) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_34",
+      "name": "fill_set_34",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 204,
+        "g": 102,
+        "b": 0
+      },
+      "description": "Apply fill RGB(204, 102, 0) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_35",
+      "name": "fill_set_35",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 128,
+        "g": 0,
+        "b": 128
+      },
+      "description": "Apply fill RGB(128, 0, 128) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_01",
+      "name": "transform_01",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "rotation": 15
+      },
+      "description": "Transform selection via element_modify (rotation). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_02",
+      "name": "transform_02",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "scaleX": 1.1,
+        "scaleY": 1.1
+      },
+      "description": "Transform selection via element_modify (scaleX, scaleY). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_03",
+      "name": "transform_03",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "x": 20,
+        "y": 16
+      },
+      "description": "Transform selection via element_modify (x, y). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_04",
+      "name": "transform_04",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "width": 112,
+        "height": 56
+      },
+      "description": "Transform selection via element_modify (width, height). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_05",
+      "name": "transform_05",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "rotation": -50,
+        "scaleX": 0.9
+      },
+      "description": "Transform selection via element_modify (rotation, scaleX). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_06",
+      "name": "transform_06",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "x": 25,
+        "y": 15,
+        "rotation": 15
+      },
+      "description": "Transform selection via element_modify (x, y, rotation). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_07",
+      "name": "transform_07",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "rotation": 105
+      },
+      "description": "Transform selection via element_modify (rotation). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    }
+  ]
+}

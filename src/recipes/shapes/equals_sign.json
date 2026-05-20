@@ -1,0 +1,45 @@
+{
+  "id": "equals_sign",
+  "title": "Equals Sign",
+  "description": "Equals sign from two horizontal bars",
+  "params": {
+    "barX": { "type": "number", "default": 180, "description": "Bar left X (pt)" },
+    "barW": { "type": "number", "default": 40, "description": "Bar width (pt)" },
+    "barH": { "type": "number", "default": 6, "description": "Bar height (pt)" },
+    "topY": { "type": "number", "default": 192, "description": "Top bar Y (pt)" },
+    "bottomY": { "type": "number", "default": 204, "description": "Bottom bar Y (pt)" }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "equals-top",
+        "x": "{{barX}}",
+        "y": "{{topY}}",
+        "width": "{{barW}}",
+        "height": "{{barH}}"
+      }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "equals-bottom",
+        "x": "{{barX}}",
+        "y": "{{bottomY}}",
+        "width": "{{barW}}",
+        "height": "{{barH}}"
+      }
+    },
+    {
+      "task": "style_set_fill",
+      "params": { "r": 51, "g": 102, "b": 153 },
+      "targets": { "type": "id", "ids": ["equals-top", "equals-bottom"] }
+    },
+    {
+      "task": "assert_exists",
+      "params": { "ids": ["equals-top", "equals-bottom"] }
+    }
+  ]
+}

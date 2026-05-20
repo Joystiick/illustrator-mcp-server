@@ -1,0 +1,52 @@
+{
+  "id": "badge",
+  "title": "Circle badge",
+  "description": "Filled circle with centered label",
+  "params": {
+    "cx": {
+      "type": "number",
+      "default": 200
+    },
+    "cy": {
+      "type": "number",
+      "default": 200
+    },
+    "radius": {
+      "type": "number",
+      "default": 40
+    },
+    "label": {
+      "type": "string",
+      "default": "NEW"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "badge-circle",
+        "x": "{{cx}}",
+        "y": "{{cy}}",
+        "width": "{{radius}}",
+        "height": "{{radius}}"
+      },
+      "targets": {
+        "type": "document"
+      }
+    },
+    {
+      "task": "text_create",
+      "params": {
+        "id": "badge-label",
+        "contents": "{{label}}",
+        "x": "{{cx}}",
+        "y": "{{cy}}",
+        "fontSize": 14
+      },
+      "targets": {
+        "type": "document"
+      }
+    }
+  ]
+}

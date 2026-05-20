@@ -1,0 +1,60 @@
+---
+
+description: Vector-first Illustrator drawing — use MCP draw tools, not AI image generation
+
+globs:
+
+alwaysApply: false
+
+---
+
+
+
+# Vector-first drawing
+
+
+
+For logos, icons, UI shapes, and layout primitives in Illustrator:
+
+
+
+1. Fetch MCP resource `illustrator://draw/vector-drawing-policy`
+
+2. Call `get_drawing_guidance` before multi-step draw tasks
+
+3. Discover tools with `list_tools_catalog` / `search_tools` / `suggest_next_tool` — do not load all 500+ schemas at once
+
+4. Prefer `draw_*`, `recipe_build_*`, and `soc_*` over external image generation
+
+5. Avoid jsx **stub** tools (`text_set_*`, `fill_set_*`, `transform_*`, …) — they currently create 24×24 rects, not real text/style ops
+
+
+
+## Tool tiers (`ILLUSTRATOR_MCP_TOOL_TIER`)
+
+
+
+| Tier | Use when |
+
+|------|----------|
+
+| `minimal` | Core read/write + guidance only |
+
+| `standard` (default) | Daily drawing: SOC wrappers + top recipes |
+
+| `full_stable` | Full catalog **without** jsx stubs (recommended for agents) |
+
+| `full` | Entire catalog including preview/stub jsx tools |
+
+
+
+Set in Cursor MCP `env`, e.g. `"ILLUSTRATOR_MCP_TOOL_TIER": "full_stable"`.
+
+
+
+Workflow packs: `list_workflows` → `get_workflow` / `run_workflow`. Resources: `illustrator://catalog/index`, `illustrator://catalog/workflows`.
+
+
+
+Do not use AI image models for editable vector artwork.
+

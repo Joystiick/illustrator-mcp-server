@@ -1,0 +1,85 @@
+{
+  "id": "map_pin",
+  "title": "Map Pin",
+  "description": "Location map pin teardrop with center dot",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    },
+    "half": {
+      "type": "number",
+      "default": 24,
+      "description": "Horizontal center (size ÷ 2)"
+    },
+    "top": {
+      "type": "number",
+      "default": 4,
+      "description": "Pin head top Y"
+    },
+    "mid": {
+      "type": "number",
+      "default": 20,
+      "description": "Pin shoulder Y"
+    },
+    "bottom": {
+      "type": "number",
+      "default": 44,
+      "description": "Pin tip Y"
+    },
+    "side": {
+      "type": "number",
+      "default": 6,
+      "description": "Left edge X"
+    },
+    "sideOuter": {
+      "type": "number",
+      "default": 42,
+      "description": "Right edge X"
+    },
+    "dotY": {
+      "type": "number",
+      "default": 16,
+      "description": "Center dot Y"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "map_pin_body",
+        "closed": true,
+        "points": [
+          ["{{half}}", "{{top}}"],
+          ["{{sideOuter}}", "{{mid}}"],
+          ["{{half}}", "{{bottom}}"],
+          ["{{side}}", "{{mid}}"]
+        ],
+        "fill": { "r": 229, "g": 57, "b": 53 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "map_pin_dot",
+        "cx": "{{half}}",
+        "cy": "{{dotY}}",
+        "width": 10,
+        "height": 10,
+        "fill": { "r": 255, "g": 255, "b": 255 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["map_pin_body", "map_pin_dot"]
+      }
+    }
+  ]
+}

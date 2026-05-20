@@ -1,0 +1,89 @@
+{
+  "id": "social_facebook",
+  "title": "Social Facebook",
+  "description": "Facebook logo — blue rounded square with white f",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    },
+    "pad": {
+      "type": "number",
+      "default": 4,
+      "description": "Background inset"
+    },
+    "bg": {
+      "type": "number",
+      "default": 40,
+      "description": "Background size (size − 2×pad)"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "social_facebook_bg",
+        "x": "{{pad}}",
+        "y": "{{pad}}",
+        "width": "{{bg}}",
+        "height": "{{bg}}",
+        "cornerRadius": 8,
+        "fill": { "r": 24, "g": 119, "b": 242 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "social_facebook_stem",
+        "x": 20,
+        "y": 16,
+        "width": 7,
+        "height": 24,
+        "fill": { "r": 255, "g": 255, "b": 255 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "social_facebook_hook",
+        "x": 14,
+        "y": 16,
+        "width": 13,
+        "height": 7,
+        "fill": { "r": 255, "g": 255, "b": 255 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "social_facebook_cross",
+        "x": 20,
+        "y": 24,
+        "width": 10,
+        "height": 7,
+        "fill": { "r": 255, "g": 255, "b": 255 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": [
+          "social_facebook_bg",
+          "social_facebook_stem",
+          "social_facebook_hook",
+          "social_facebook_cross"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "thumbs_up",
+  "title": "Thumbs Up",
+  "description": "Thumbs-up gesture: fist block and raised thumb.",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Bounding box size in points"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "thumbs_up-fist",
+        "x": 18,
+        "y": 24,
+        "width": 18,
+        "height": 18,
+        "cornerRadius": 5,
+        "fill": { "r": 51, "g": 65, "b": 85 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "thumbs_up-thumb",
+        "closed": true,
+        "smooth": true,
+        "points": [
+          [18, 28],
+          [10, 22],
+          [10, 12],
+          [16, 6],
+          [22, 10],
+          [22, 28]
+        ],
+        "fill": { "r": 51, "g": 65, "b": 85 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["thumbs_up-fist", "thumbs_up-thumb"]
+      }
+    }
+  ]
+}

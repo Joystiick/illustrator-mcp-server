@@ -1,0 +1,174 @@
+{
+  "id": "sun_icon",
+  "title": "Sun Icon",
+  "description": "Sun disc with eight radial rays",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    },
+    "half": {
+      "type": "number",
+      "default": 24,
+      "description": "Center (size ÷ 2)"
+    },
+    "core": {
+      "type": "number",
+      "default": 20,
+      "description": "Sun disc diameter"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "sun_disc",
+        "cx": "{{half}}",
+        "cy": "{{half}}",
+        "width": "{{core}}",
+        "height": "{{core}}",
+        "fill": { "r": 250, "g": 204, "b": 21 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "sun_ray_n",
+        "x1": "{{half}}",
+        "y1": 4,
+        "x2": "{{half}}",
+        "y2": 10,
+        "stroke": { "r": 250, "g": 204, "b": 21 },
+        "strokeWidth": 3,
+        "noFill": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "sun_ray_s",
+        "x1": "{{half}}",
+        "y1": 38,
+        "x2": "{{half}}",
+        "y2": 44,
+        "stroke": { "r": 250, "g": 204, "b": 21 },
+        "strokeWidth": 3,
+        "noFill": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "sun_ray_e",
+        "x1": 38,
+        "y1": "{{half}}",
+        "x2": 44,
+        "y2": "{{half}}",
+        "stroke": { "r": 250, "g": 204, "b": 21 },
+        "strokeWidth": 3,
+        "noFill": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "sun_ray_w",
+        "x1": 4,
+        "y1": "{{half}}",
+        "x2": 10,
+        "y2": "{{half}}",
+        "stroke": { "r": 250, "g": 204, "b": 21 },
+        "strokeWidth": 3,
+        "noFill": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "sun_ray_ne",
+        "x1": 33,
+        "y1": 9,
+        "x2": 37,
+        "y2": 13,
+        "stroke": { "r": 250, "g": 204, "b": 21 },
+        "strokeWidth": 2,
+        "noFill": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "sun_ray_se",
+        "x1": 33,
+        "y1": 35,
+        "x2": 37,
+        "y2": 39,
+        "stroke": { "r": 250, "g": 204, "b": 21 },
+        "strokeWidth": 2,
+        "noFill": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "sun_ray_sw",
+        "x1": 11,
+        "y1": 35,
+        "x2": 15,
+        "y2": 39,
+        "stroke": { "r": 250, "g": 204, "b": 21 },
+        "strokeWidth": 2,
+        "noFill": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "line",
+        "id": "sun_ray_nw",
+        "x1": 11,
+        "y1": 9,
+        "x2": 15,
+        "y2": 13,
+        "stroke": { "r": 250, "g": 204, "b": 21 },
+        "strokeWidth": 2,
+        "noFill": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": [
+          "sun_disc",
+          "sun_ray_n",
+          "sun_ray_s",
+          "sun_ray_e",
+          "sun_ray_w",
+          "sun_ray_ne",
+          "sun_ray_se",
+          "sun_ray_sw",
+          "sun_ray_nw"
+        ]
+      }
+    }
+  ]
+}

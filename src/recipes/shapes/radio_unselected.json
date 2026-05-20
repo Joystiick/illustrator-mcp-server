@@ -1,0 +1,31 @@
+{
+  "id": "radio_unselected",
+  "title": "Radio Unselected",
+  "description": "Circle outline (unselected radio button)",
+  "params": {
+    "x": { "type": "number", "default": 100, "description": "Bounding box top-left X" },
+    "y": { "type": "number", "default": 150, "description": "Bounding box top-left Y" },
+    "size": { "type": "number", "default": 20, "description": "Outer diameter (pt)" }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "radio-unselected-ring",
+        "x": "{{x}}",
+        "y": "{{y}}",
+        "width": "{{size}}",
+        "height": "{{size}}",
+        "fill": { "r": 255, "g": 255, "b": 255 },
+        "stroke": { "r": 148, "g": 163, "b": 184, "width": 1.5 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": { "ids": ["radio-unselected-ring"] }
+    }
+  ]
+}

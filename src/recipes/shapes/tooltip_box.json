@@ -1,0 +1,52 @@
+{
+  "id": "tooltip_box",
+  "title": "Tooltip Box",
+  "description": "Dark rounded tooltip with downward pointer tail",
+  "params": {
+    "x": { "type": "number", "default": 100, "description": "Body top-left X" },
+    "y": { "type": "number", "default": 120, "description": "Body top-left Y" },
+    "w": { "type": "number", "default": 120, "description": "Body width (pt)" },
+    "h": { "type": "number", "default": 36, "description": "Body height (pt)" },
+    "corner": { "type": "number", "default": 6, "description": "Body corner radius" },
+    "tx1": { "type": "number", "default": 154, "description": "Tail left X" },
+    "ty1": { "type": "number", "default": 156, "description": "Tail left Y" },
+    "tx2": { "type": "number", "default": 160, "description": "Tail tip X" },
+    "ty2": { "type": "number", "default": 164, "description": "Tail tip Y" },
+    "tx3": { "type": "number", "default": 166, "description": "Tail right X" },
+    "ty3": { "type": "number", "default": 156, "description": "Tail right Y" }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "tooltip-body",
+        "x": "{{x}}",
+        "y": "{{y}}",
+        "width": "{{w}}",
+        "height": "{{h}}",
+        "cornerRadius": "{{corner}}",
+        "fill": { "r": 30, "g": 41, "b": 59 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "tooltip-tail",
+        "closed": true,
+        "points": [["{{tx1}}", "{{ty1}}"], ["{{tx2}}", "{{ty2}}"], ["{{tx3}}", "{{ty3}}"]],
+        "fill": { "r": 30, "g": 41, "b": 59 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": { "ids": ["tooltip-body", "tooltip-tail"] }
+    }
+  ]
+}

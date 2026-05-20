@@ -1,0 +1,44 @@
+{
+  "id": "bullet_circle",
+  "title": "Circle bullet",
+  "description": "Filled circular list marker",
+  "params": {
+    "cx": {
+      "type": "number",
+      "default": 100,
+      "description": "Center X (document)"
+    },
+    "cy": {
+      "type": "number",
+      "default": 150,
+      "description": "Center Y (document)"
+    },
+    "size": {
+      "type": "number",
+      "default": 8,
+      "description": "Bullet diameter"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "bullet-circle",
+        "cx": "{{cx}}",
+        "cy": "{{cy}}",
+        "width": "{{size}}",
+        "height": "{{size}}",
+        "fill": {
+          "r": 31,
+          "g": 41,
+          "b": 55
+        },
+        "noStroke": true
+      },
+      "targets": {
+        "type": "document"
+      }
+    }
+  ]
+}

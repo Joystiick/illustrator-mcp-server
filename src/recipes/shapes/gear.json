@@ -1,0 +1,44 @@
+{
+  "id": "gear",
+  "title": "Gear",
+  "description": "Star-based gear silhouette",
+  "params": {
+    "cx": {
+      "type": "number",
+      "default": 200
+    },
+    "cy": {
+      "type": "number",
+      "default": 200
+    },
+    "outer": {
+      "type": "number",
+      "default": 50
+    },
+    "inner": {
+      "type": "number",
+      "default": 30
+    },
+    "teeth": {
+      "type": "number",
+      "default": 8
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "star",
+        "id": "gear-star",
+        "x": "{{cx}}",
+        "y": "{{cy}}",
+        "outerRadius": "{{outer}}",
+        "innerRadius": "{{inner}}",
+        "numPoints": "{{teeth}}"
+      },
+      "targets": {
+        "type": "document"
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "checkbox_checked",
+  "title": "Checkbox Checked",
+  "description": "Filled rounded square with checkmark polyline",
+  "params": {
+    "x": { "type": "number", "default": 100, "description": "Top-left X" },
+    "y": { "type": "number", "default": 150, "description": "Top-left Y" },
+    "size": { "type": "number", "default": 18, "description": "Box width and height (pt)" },
+    "corner": { "type": "number", "default": 3, "description": "Corner radius" },
+    "x1": { "type": "number", "default": 104, "description": "Check start X" },
+    "y1": { "type": "number", "default": 160, "description": "Check start Y" },
+    "x2": { "type": "number", "default": 108, "description": "Check bend X" },
+    "y2": { "type": "number", "default": 164, "description": "Check bend Y" },
+    "x3": { "type": "number", "default": 115, "description": "Check end X" },
+    "y3": { "type": "number", "default": 156, "description": "Check end Y" }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "checkbox-checked-box",
+        "x": "{{x}}",
+        "y": "{{y}}",
+        "width": "{{size}}",
+        "height": "{{size}}",
+        "cornerRadius": "{{corner}}",
+        "fill": { "r": 37, "g": 99, "b": 235 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "polyline",
+        "id": "checkbox-checked-mark",
+        "points": [["{{x1}}", "{{y1}}"], ["{{x2}}", "{{y2}}"], ["{{x3}}", "{{y3}}"]],
+        "closed": false,
+        "noFill": true,
+        "stroke": { "r": 255, "g": 255, "b": 255, "width": 2 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": { "ids": ["checkbox-checked-box", "checkbox-checked-mark"] }
+    }
+  ]
+}

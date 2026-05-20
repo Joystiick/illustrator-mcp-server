@@ -1,0 +1,49 @@
+{
+  "id": "stop_button",
+  "title": "Stop Button",
+  "description": "Filled square (stop / media control)",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    },
+    "square": {
+      "type": "number",
+      "default": 20,
+      "description": "Square side length"
+    },
+    "inset": {
+      "type": "number",
+      "default": 14,
+      "description": "Inset from bounding box edge"
+    },
+    "corner": {
+      "type": "number",
+      "default": 2,
+      "description": "Corner radius"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "stop_button_square",
+        "x": "{{inset}}",
+        "y": "{{inset}}",
+        "width": "{{square}}",
+        "height": "{{square}}",
+        "cornerRadius": "{{corner}}",
+        "fill": { "r": 30, "g": 41, "b": 59 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": { "ids": ["stop_button_square"] }
+    }
+  ]
+}

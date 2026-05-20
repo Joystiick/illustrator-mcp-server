@@ -1,0 +1,39 @@
+{
+  "id": "moon_icon",
+  "title": "Moon Icon",
+  "description": "Crescent moon silhouette",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "moon_crescent",
+        "closed": true,
+        "points": [
+          [34, 8],
+          [42, 24],
+          [34, 40],
+          [12, 36],
+          [8, 24],
+          [12, 10]
+        ],
+        "fill": { "r": 250, "g": 204, "b": 21 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["moon_crescent"]
+      }
+    }
+  ]
+}

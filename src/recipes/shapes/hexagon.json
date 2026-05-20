@@ -1,0 +1,32 @@
+{
+  "id": "hexagon",
+  "title": "Hexagon",
+  "description": "Regular hexagon via polygon primitive",
+  "params": {
+    "cx": { "type": "number", "default": 200, "description": "Center X (pt)" },
+    "cy": { "type": "number", "default": 200, "description": "Center Y (pt)" },
+    "radius": { "type": "number", "default": 24, "description": "Circumradius (pt)" }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "polygon",
+        "id": "hexagon-shape",
+        "x": "{{cx}}",
+        "y": "{{cy}}",
+        "radius": "{{radius}}",
+        "sides": 6
+      }
+    },
+    {
+      "task": "style_set_fill",
+      "params": { "r": 51, "g": 102, "b": 153 },
+      "targets": { "type": "id", "ids": ["hexagon-shape"] }
+    },
+    {
+      "task": "assert_exists",
+      "params": { "ids": ["hexagon-shape"] }
+    }
+  ]
+}

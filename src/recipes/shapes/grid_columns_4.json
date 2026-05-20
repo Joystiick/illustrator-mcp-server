@@ -1,0 +1,56 @@
+{
+  "id": "grid_columns_4",
+  "title": "Grid Columns 4",
+  "description": "Four vertical column guides for layout",
+  "params": {
+    "x": {
+      "type": "number",
+      "default": 48,
+      "description": "First column left X (pt)"
+    },
+    "y": {
+      "type": "number",
+      "default": 80,
+      "description": "Column top Y (pt)"
+    },
+    "colW": {
+      "type": "number",
+      "default": 72,
+      "description": "Column width (pt)"
+    },
+    "gridH": {
+      "type": "number",
+      "default": 240,
+      "description": "Column height (pt)"
+    },
+    "spacing": {
+      "type": "number",
+      "default": 84,
+      "description": "Horizontal step between columns (colW + gap, pt)"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create_batch",
+      "params": {
+        "name": "grid-col-4",
+        "template": {
+          "type": "rect",
+          "w": "{{colW}}",
+          "h": "{{gridH}}",
+          "fill": { "r": 248, "g": 250, "b": 252 },
+          "stroke": { "r": 203, "g": 213, "b": 225, "width": 1 }
+        },
+        "array": {
+          "count": 4,
+          "cols": 4,
+          "startX": "{{x}}",
+          "startY": "{{y}}",
+          "spacingX": "{{spacing}}",
+          "spacingY": 0
+        }
+      },
+      "targets": { "type": "document" }
+    }
+  ]
+}

@@ -1,0 +1,5599 @@
+{
+  "version": "1.0.0",
+  "count": 500,
+  "tools": [
+    {
+      "id": "list_tools_catalog",
+      "name": "list_tools_catalog",
+      "tier": "minimal",
+      "category": "meta",
+      "impl": "delegate",
+      "status": "stable",
+      "delegate": "list_tools_catalog",
+      "description": "Paginated catalog of all MCP tools by tier and category."
+    },
+    {
+      "id": "search_tools",
+      "name": "search_tools",
+      "tier": "minimal",
+      "category": "meta",
+      "impl": "delegate",
+      "status": "stable",
+      "delegate": "search_tools",
+      "description": "Search tool catalog by keyword."
+    },
+    {
+      "id": "get_tool_schema",
+      "name": "get_tool_schema",
+      "tier": "minimal",
+      "category": "meta",
+      "impl": "delegate",
+      "status": "stable",
+      "delegate": "get_tool_schema",
+      "description": "Get input schema summary for one catalog tool."
+    },
+    {
+      "id": "delegate_get_document_info",
+      "name": "get_document_info",
+      "tier": "minimal",
+      "category": "read",
+      "impl": "delegate",
+      "status": "stable",
+      "delegate": "get_document_info",
+      "description": "Delegate to existing get_document_info implementation."
+    },
+    {
+      "id": "delegate_get_selection",
+      "name": "get_selection",
+      "tier": "minimal",
+      "category": "read",
+      "impl": "delegate",
+      "status": "stable",
+      "delegate": "get_selection",
+      "description": "Delegate to existing get_selection implementation."
+    },
+    {
+      "id": "delegate_create_rectangle",
+      "name": "create_rectangle",
+      "tier": "minimal",
+      "category": "draw",
+      "impl": "delegate",
+      "status": "stable",
+      "delegate": "create_rectangle",
+      "description": "Delegate to existing create_rectangle implementation."
+    },
+    {
+      "id": "delegate_create_ellipse",
+      "name": "create_ellipse",
+      "tier": "minimal",
+      "category": "draw",
+      "impl": "delegate",
+      "status": "stable",
+      "delegate": "create_ellipse",
+      "description": "Delegate to existing create_ellipse implementation."
+    },
+    {
+      "id": "delegate_create_line",
+      "name": "create_line",
+      "tier": "minimal",
+      "category": "draw",
+      "impl": "delegate",
+      "status": "stable",
+      "delegate": "create_line",
+      "description": "Delegate to existing create_line implementation."
+    },
+    {
+      "id": "delegate_modify_object",
+      "name": "modify_object",
+      "tier": "minimal",
+      "category": "draw",
+      "impl": "delegate",
+      "status": "stable",
+      "delegate": "modify_object",
+      "description": "Delegate to existing modify_object implementation."
+    },
+    {
+      "id": "delegate_execute_task",
+      "name": "execute_task",
+      "tier": "minimal",
+      "category": "agent",
+      "impl": "delegate",
+      "status": "stable",
+      "delegate": "execute_task",
+      "description": "Delegate to existing execute_task implementation."
+    },
+    {
+      "id": "delegate_execute_script",
+      "name": "execute_script",
+      "tier": "minimal",
+      "category": "agent",
+      "impl": "delegate",
+      "status": "stable",
+      "delegate": "execute_script",
+      "description": "Delegate to existing execute_script implementation."
+    },
+    {
+      "id": "delegate_get_drawing_guidance",
+      "name": "get_drawing_guidance",
+      "tier": "minimal",
+      "category": "guidance",
+      "impl": "delegate",
+      "status": "stable",
+      "delegate": "get_drawing_guidance",
+      "description": "Delegate to existing get_drawing_guidance implementation."
+    },
+    {
+      "id": "delegate_draw_rectangle",
+      "name": "draw_rectangle",
+      "tier": "minimal",
+      "category": "draw",
+      "impl": "delegate",
+      "status": "stable",
+      "delegate": "draw_rectangle",
+      "description": "Delegate to existing draw_rectangle implementation."
+    },
+    {
+      "id": "delegate_draw_star",
+      "name": "draw_star",
+      "tier": "minimal",
+      "category": "draw",
+      "impl": "delegate",
+      "status": "stable",
+      "delegate": "draw_star",
+      "description": "Delegate to existing draw_star implementation."
+    },
+    {
+      "id": "delegate_build_from_recipe",
+      "name": "build_from_recipe",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "delegate",
+      "status": "stable",
+      "delegate": "build_from_recipe",
+      "description": "Delegate to existing build_from_recipe implementation."
+    },
+    {
+      "id": "delegate_place_file",
+      "name": "place_file",
+      "tier": "standard",
+      "category": "raster",
+      "impl": "delegate",
+      "status": "stable",
+      "delegate": "place_file",
+      "description": "Delegate to existing place_file implementation."
+    },
+    {
+      "id": "delegate_path_import_svg",
+      "name": "path_import_svg",
+      "tier": "standard",
+      "category": "path",
+      "impl": "delegate",
+      "status": "stable",
+      "delegate": "path_import_svg",
+      "description": "Delegate to existing path_import_svg implementation."
+    },
+    {
+      "id": "delegate_capture_preview",
+      "name": "capture_preview",
+      "tier": "standard",
+      "category": "agent",
+      "impl": "delegate",
+      "status": "stable",
+      "delegate": "capture_preview",
+      "description": "Delegate to existing capture_preview implementation."
+    },
+    {
+      "id": "text_set_01",
+      "name": "text_set_01",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 8,
+        "fontName": "ArialMT",
+        "r": 127,
+        "g": 237,
+        "b": 17
+      },
+      "description": "Set text style preset 1: 8pt ArialMT, RGB(127,237,17). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_02",
+      "name": "text_set_02",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 10,
+        "fontName": "Helvetica",
+        "r": 203,
+        "g": 177,
+        "b": 1
+      },
+      "description": "Set text style preset 2: 10pt Helvetica, RGB(203,177,1). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_03",
+      "name": "text_set_03",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 12,
+        "fontName": "TimesNewRomanPSMT",
+        "r": 249,
+        "g": 96,
+        "b": 36
+      },
+      "description": "Set text style preset 3: 12pt TimesNewRomanPSMT, RGB(249,96,36). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_04",
+      "name": "text_set_04",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 14,
+        "fontName": "CourierNewPSMT",
+        "r": 246,
+        "g": 28,
+        "b": 107
+      },
+      "description": "Set text style preset 4: 14pt CourierNewPSMT, RGB(246,28,107). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_05",
+      "name": "text_set_05",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 16,
+        "fontName": "Georgia",
+        "r": 194,
+        "g": 0,
+        "b": 187
+      },
+      "description": "Set text style preset 5: 16pt Georgia, RGB(194,0,187). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_06",
+      "name": "text_set_06",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 18,
+        "fontName": "Verdana",
+        "r": 116,
+        "g": 23,
+        "b": 242
+      },
+      "description": "Set text style preset 6: 18pt Verdana, RGB(116,23,242). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_07",
+      "name": "text_set_07",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 20,
+        "fontName": "TrebuchetMS",
+        "r": 42,
+        "g": 88,
+        "b": 251
+      },
+      "description": "Set text style preset 7: 20pt TrebuchetMS, RGB(42,88,251). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_08",
+      "name": "text_set_08",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 22,
+        "fontName": "PalatinoLinotype-Roman",
+        "r": 2,
+        "g": 168,
+        "b": 210
+      },
+      "description": "Set text style preset 8: 22pt PalatinoLinotype-Roman, RGB(2,168,210). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_09",
+      "name": "text_set_09",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 24,
+        "fontName": "ArialMT",
+        "r": 13,
+        "g": 232,
+        "b": 136
+      },
+      "description": "Set text style preset 9: 24pt ArialMT, RGB(13,232,136). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_10",
+      "name": "text_set_10",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 26,
+        "fontName": "Helvetica",
+        "r": 69,
+        "g": 254,
+        "b": 58
+      },
+      "description": "Set text style preset 10: 26pt Helvetica, RGB(69,254,58). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_11",
+      "name": "text_set_11",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 28,
+        "fontName": "TimesNewRomanPSMT",
+        "r": 149,
+        "g": 224,
+        "b": 8
+      },
+      "description": "Set text style preset 11: 28pt TimesNewRomanPSMT, RGB(149,224,8). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_12",
+      "name": "text_set_12",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 30,
+        "fontName": "CourierNewPSMT",
+        "r": 220,
+        "g": 156,
+        "b": 6
+      },
+      "description": "Set text style preset 12: 30pt CourierNewPSMT, RGB(220,156,6). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_13",
+      "name": "text_set_13",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 8,
+        "fontName": "Georgia",
+        "r": 253,
+        "g": 75,
+        "b": 52
+      },
+      "description": "Set text style preset 13: 8pt Georgia, RGB(253,75,52). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_14",
+      "name": "text_set_14",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 10,
+        "fontName": "Verdana",
+        "r": 236,
+        "g": 16,
+        "b": 129
+      },
+      "description": "Set text style preset 14: 10pt Verdana, RGB(236,16,129). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_15",
+      "name": "text_set_15",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 12,
+        "fontName": "TrebuchetMS",
+        "r": 175,
+        "g": 1,
+        "b": 205
+      },
+      "description": "Set text style preset 15: 12pt TrebuchetMS, RGB(175,1,205). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_16",
+      "name": "text_set_16",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 14,
+        "fontName": "PalatinoLinotype-Roman",
+        "r": 94,
+        "g": 37,
+        "b": 250
+      },
+      "description": "Set text style preset 16: 14pt PalatinoLinotype-Roman, RGB(94,37,250). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_17",
+      "name": "text_set_17",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 16,
+        "fontName": "ArialMT",
+        "r": 27,
+        "g": 109,
+        "b": 245
+      },
+      "description": "Set text style preset 17: 16pt ArialMT, RGB(27,109,245). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_18",
+      "name": "text_set_18",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 18,
+        "fontName": "Helvetica",
+        "r": 0,
+        "g": 189,
+        "b": 192
+      },
+      "description": "Set text style preset 18: 18pt Helvetica, RGB(0,189,192). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_19",
+      "name": "text_set_19",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 20,
+        "fontName": "TimesNewRomanPSMT",
+        "r": 24,
+        "g": 243,
+        "b": 114
+      },
+      "description": "Set text style preset 19: 20pt TimesNewRomanPSMT, RGB(24,243,114). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_20",
+      "name": "text_set_20",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 22,
+        "fontName": "CourierNewPSMT",
+        "r": 90,
+        "g": 251,
+        "b": 40
+      },
+      "description": "Set text style preset 20: 22pt CourierNewPSMT, RGB(90,251,40). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_21",
+      "name": "text_set_21",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 24,
+        "fontName": "Georgia",
+        "r": 170,
+        "g": 209,
+        "b": 2
+      },
+      "description": "Set text style preset 21: 24pt Georgia, RGB(170,209,2). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_22",
+      "name": "text_set_22",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 26,
+        "fontName": "Verdana",
+        "r": 234,
+        "g": 134,
+        "b": 14
+      },
+      "description": "Set text style preset 22: 26pt Verdana, RGB(234,134,14). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_23",
+      "name": "text_set_23",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 28,
+        "fontName": "TrebuchetMS",
+        "r": 254,
+        "g": 56,
+        "b": 71
+      },
+      "description": "Set text style preset 23: 28pt TrebuchetMS, RGB(254,56,71). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_24",
+      "name": "text_set_24",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 30,
+        "fontName": "PalatinoLinotype-Roman",
+        "r": 223,
+        "g": 7,
+        "b": 151
+      },
+      "description": "Set text style preset 24: 30pt PalatinoLinotype-Roman, RGB(223,7,151). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_25",
+      "name": "text_set_25",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 8,
+        "fontName": "ArialMT",
+        "r": 153,
+        "g": 6,
+        "b": 221
+      },
+      "description": "Set text style preset 25: 8pt ArialMT, RGB(153,6,221). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_26",
+      "name": "text_set_26",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 10,
+        "fontName": "Helvetica",
+        "r": 73,
+        "g": 54,
+        "b": 254
+      },
+      "description": "Set text style preset 26: 10pt Helvetica, RGB(73,54,254). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_27",
+      "name": "text_set_27",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 12,
+        "fontName": "TimesNewRomanPSMT",
+        "r": 15,
+        "g": 131,
+        "b": 235
+      },
+      "description": "Set text style preset 27: 12pt TimesNewRomanPSMT, RGB(15,131,235). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_28",
+      "name": "text_set_28",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 14,
+        "fontName": "CourierNewPSMT",
+        "r": 2,
+        "g": 207,
+        "b": 173
+      },
+      "description": "Set text style preset 28: 14pt CourierNewPSMT, RGB(2,207,173). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_29",
+      "name": "text_set_29",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 16,
+        "fontName": "Georgia",
+        "r": 39,
+        "g": 250,
+        "b": 92
+      },
+      "description": "Set text style preset 29: 16pt Georgia, RGB(39,250,92). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_30",
+      "name": "text_set_30",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 18,
+        "fontName": "Verdana",
+        "r": 112,
+        "g": 244,
+        "b": 26
+      },
+      "description": "Set text style preset 30: 18pt Verdana, RGB(112,244,26). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_31",
+      "name": "text_set_31",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 20,
+        "fontName": "TrebuchetMS",
+        "r": 191,
+        "g": 191,
+        "b": 0
+      },
+      "description": "Set text style preset 31: 20pt TrebuchetMS, RGB(191,191,0). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_32",
+      "name": "text_set_32",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 22,
+        "fontName": "PalatinoLinotype-Roman",
+        "r": 244,
+        "g": 112,
+        "b": 26
+      },
+      "description": "Set text style preset 32: 22pt PalatinoLinotype-Roman, RGB(244,112,26). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_33",
+      "name": "text_set_33",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 24,
+        "fontName": "ArialMT",
+        "r": 250,
+        "g": 39,
+        "b": 92
+      },
+      "description": "Set text style preset 33: 24pt ArialMT, RGB(250,39,92). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_34",
+      "name": "text_set_34",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 26,
+        "fontName": "Helvetica",
+        "r": 207,
+        "g": 2,
+        "b": 173
+      },
+      "description": "Set text style preset 34: 26pt Helvetica, RGB(207,2,173). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_35",
+      "name": "text_set_35",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 28,
+        "fontName": "TimesNewRomanPSMT",
+        "r": 131,
+        "g": 15,
+        "b": 235
+      },
+      "description": "Set text style preset 35: 28pt TimesNewRomanPSMT, RGB(131,15,235). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_36",
+      "name": "text_set_36",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 30,
+        "fontName": "CourierNewPSMT",
+        "r": 54,
+        "g": 73,
+        "b": 254
+      },
+      "description": "Set text style preset 36: 30pt CourierNewPSMT, RGB(54,73,254). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_37",
+      "name": "text_set_37",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 8,
+        "fontName": "Georgia",
+        "r": 6,
+        "g": 153,
+        "b": 221
+      },
+      "description": "Set text style preset 37: 8pt Georgia, RGB(6,153,221). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_38",
+      "name": "text_set_38",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 10,
+        "fontName": "Verdana",
+        "r": 7,
+        "g": 223,
+        "b": 151
+      },
+      "description": "Set text style preset 38: 10pt Verdana, RGB(7,223,151). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_39",
+      "name": "text_set_39",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 12,
+        "fontName": "TrebuchetMS",
+        "r": 56,
+        "g": 254,
+        "b": 71
+      },
+      "description": "Set text style preset 39: 12pt TrebuchetMS, RGB(56,254,71). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "text_set_40",
+      "name": "text_set_40",
+      "tier": "full",
+      "category": "text",
+      "impl": "soc",
+      "soc_task": "text_set_style",
+      "default_params": {
+        "fontSize": 14,
+        "fontName": "PalatinoLinotype-Roman",
+        "r": 134,
+        "g": 234,
+        "b": 14
+      },
+      "description": "Set text style preset 40: 14pt PalatinoLinotype-Roman, RGB(134,234,14). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_01",
+      "name": "fill_set_01",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 0,
+        "g": 0,
+        "b": 0
+      },
+      "description": "Apply fill RGB(0, 0, 0) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_02",
+      "name": "fill_set_02",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 255,
+        "g": 255,
+        "b": 255
+      },
+      "description": "Apply fill RGB(255, 255, 255) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_03",
+      "name": "fill_set_03",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 231,
+        "g": 76,
+        "b": 60
+      },
+      "description": "Apply fill RGB(231, 76, 60) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_04",
+      "name": "fill_set_04",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 46,
+        "g": 204,
+        "b": 113
+      },
+      "description": "Apply fill RGB(46, 204, 113) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_05",
+      "name": "fill_set_05",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 52,
+        "g": 152,
+        "b": 219
+      },
+      "description": "Apply fill RGB(52, 152, 219) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_06",
+      "name": "fill_set_06",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 155,
+        "g": 89,
+        "b": 182
+      },
+      "description": "Apply fill RGB(155, 89, 182) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_07",
+      "name": "fill_set_07",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 241,
+        "g": 196,
+        "b": 15
+      },
+      "description": "Apply fill RGB(241, 196, 15) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_08",
+      "name": "fill_set_08",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 230,
+        "g": 126,
+        "b": 34
+      },
+      "description": "Apply fill RGB(230, 126, 34) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_09",
+      "name": "fill_set_09",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 26,
+        "g": 188,
+        "b": 156
+      },
+      "description": "Apply fill RGB(26, 188, 156) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_10",
+      "name": "fill_set_10",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 149,
+        "g": 165,
+        "b": 166
+      },
+      "description": "Apply fill RGB(149, 165, 166) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_11",
+      "name": "fill_set_11",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 44,
+        "g": 62,
+        "b": 80
+      },
+      "description": "Apply fill RGB(44, 62, 80) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_12",
+      "name": "fill_set_12",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 192,
+        "g": 57,
+        "b": 43
+      },
+      "description": "Apply fill RGB(192, 57, 43) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_13",
+      "name": "fill_set_13",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 39,
+        "g": 174,
+        "b": 96
+      },
+      "description": "Apply fill RGB(39, 174, 96) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_14",
+      "name": "fill_set_14",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 41,
+        "g": 128,
+        "b": 185
+      },
+      "description": "Apply fill RGB(41, 128, 185) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_15",
+      "name": "fill_set_15",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 142,
+        "g": 68,
+        "b": 173
+      },
+      "description": "Apply fill RGB(142, 68, 173) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_16",
+      "name": "fill_set_16",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 243,
+        "g": 156,
+        "b": 18
+      },
+      "description": "Apply fill RGB(243, 156, 18) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_17",
+      "name": "fill_set_17",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 211,
+        "g": 84,
+        "b": 0
+      },
+      "description": "Apply fill RGB(211, 84, 0) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_18",
+      "name": "fill_set_18",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 22,
+        "g": 160,
+        "b": 133
+      },
+      "description": "Apply fill RGB(22, 160, 133) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_19",
+      "name": "fill_set_19",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 127,
+        "g": 140,
+        "b": 141
+      },
+      "description": "Apply fill RGB(127, 140, 141) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_20",
+      "name": "fill_set_20",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 52,
+        "g": 73,
+        "b": 94
+      },
+      "description": "Apply fill RGB(52, 73, 94) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_21",
+      "name": "fill_set_21",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 255,
+        "g": 99,
+        "b": 132
+      },
+      "description": "Apply fill RGB(255, 99, 132) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_22",
+      "name": "fill_set_22",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 54,
+        "g": 162,
+        "b": 235
+      },
+      "description": "Apply fill RGB(54, 162, 235) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_23",
+      "name": "fill_set_23",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 255,
+        "g": 206,
+        "b": 86
+      },
+      "description": "Apply fill RGB(255, 206, 86) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_24",
+      "name": "fill_set_24",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 75,
+        "g": 192,
+        "b": 192
+      },
+      "description": "Apply fill RGB(75, 192, 192) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_25",
+      "name": "fill_set_25",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 153,
+        "g": 102,
+        "b": 255
+      },
+      "description": "Apply fill RGB(153, 102, 255) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_26",
+      "name": "fill_set_26",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 255,
+        "g": 159,
+        "b": 64
+      },
+      "description": "Apply fill RGB(255, 159, 64) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_27",
+      "name": "fill_set_27",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 199,
+        "g": 199,
+        "b": 199
+      },
+      "description": "Apply fill RGB(199, 199, 199) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_28",
+      "name": "fill_set_28",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 83,
+        "g": 102,
+        "b": 255
+      },
+      "description": "Apply fill RGB(83, 102, 255) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_29",
+      "name": "fill_set_29",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 255,
+        "g": 99,
+        "b": 255
+      },
+      "description": "Apply fill RGB(255, 99, 255) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_30",
+      "name": "fill_set_30",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 99,
+        "g": 255,
+        "b": 132
+      },
+      "description": "Apply fill RGB(99, 255, 132) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_31",
+      "name": "fill_set_31",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 0,
+        "g": 122,
+        "b": 204
+      },
+      "description": "Apply fill RGB(0, 122, 204) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_32",
+      "name": "fill_set_32",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 204,
+        "g": 0,
+        "b": 102
+      },
+      "description": "Apply fill RGB(204, 0, 102) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_33",
+      "name": "fill_set_33",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 102,
+        "g": 204,
+        "b": 0
+      },
+      "description": "Apply fill RGB(102, 204, 0) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_34",
+      "name": "fill_set_34",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 204,
+        "g": 102,
+        "b": 0
+      },
+      "description": "Apply fill RGB(204, 102, 0) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "fill_set_35",
+      "name": "fill_set_35",
+      "tier": "full",
+      "category": "style",
+      "impl": "soc",
+      "soc_task": "style_set_fill",
+      "default_params": {
+        "r": 128,
+        "g": 0,
+        "b": 128
+      },
+      "description": "Apply fill RGB(128, 0, 128) to selection targets. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_01",
+      "name": "transform_01",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "rotation": 15
+      },
+      "description": "Transform selection via element_modify (rotation). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_02",
+      "name": "transform_02",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "scaleX": 1.1,
+        "scaleY": 1.1
+      },
+      "description": "Transform selection via element_modify (scaleX, scaleY). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_03",
+      "name": "transform_03",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "x": 20,
+        "y": 16
+      },
+      "description": "Transform selection via element_modify (x, y). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_04",
+      "name": "transform_04",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "width": 112,
+        "height": 56
+      },
+      "description": "Transform selection via element_modify (width, height). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_05",
+      "name": "transform_05",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "rotation": -50,
+        "scaleX": 0.9
+      },
+      "description": "Transform selection via element_modify (rotation, scaleX). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_06",
+      "name": "transform_06",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "x": 25,
+        "y": 15,
+        "rotation": 15
+      },
+      "description": "Transform selection via element_modify (x, y, rotation). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_07",
+      "name": "transform_07",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "rotation": 105
+      },
+      "description": "Transform selection via element_modify (rotation). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_08",
+      "name": "transform_08",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "scaleX": 1.2,
+        "scaleY": 1.2
+      },
+      "description": "Transform selection via element_modify (scaleX, scaleY). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_09",
+      "name": "transform_09",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "x": 80,
+        "y": 0
+      },
+      "description": "Transform selection via element_modify (x, y). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_10",
+      "name": "transform_10",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "width": 136,
+        "height": 68
+      },
+      "description": "Transform selection via element_modify (width, height). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_11",
+      "name": "transform_11",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "rotation": -110,
+        "scaleX": 0.9
+      },
+      "description": "Transform selection via element_modify (rotation, scaleX). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_12",
+      "name": "transform_12",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "x": 55,
+        "y": 33,
+        "rotation": 33
+      },
+      "description": "Transform selection via element_modify (x, y, rotation). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_13",
+      "name": "transform_13",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "rotation": 195
+      },
+      "description": "Transform selection via element_modify (rotation). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_14",
+      "name": "transform_14",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "scaleX": 1.3,
+        "scaleY": 1.3
+      },
+      "description": "Transform selection via element_modify (scaleX, scaleY). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_15",
+      "name": "transform_15",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "x": 40,
+        "y": 48
+      },
+      "description": "Transform selection via element_modify (x, y). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_16",
+      "name": "transform_16",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "width": 160,
+        "height": 80
+      },
+      "description": "Transform selection via element_modify (width, height). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_17",
+      "name": "transform_17",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "rotation": -50,
+        "scaleX": 0.9
+      },
+      "description": "Transform selection via element_modify (rotation, scaleX). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_18",
+      "name": "transform_18",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "x": 85,
+        "y": 51,
+        "rotation": 51
+      },
+      "description": "Transform selection via element_modify (x, y, rotation). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_19",
+      "name": "transform_19",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "rotation": 285
+      },
+      "description": "Transform selection via element_modify (rotation). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_20",
+      "name": "transform_20",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "scaleX": 1.4,
+        "scaleY": 1.4
+      },
+      "description": "Transform selection via element_modify (scaleX, scaleY). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_21",
+      "name": "transform_21",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "x": 0,
+        "y": 32
+      },
+      "description": "Transform selection via element_modify (x, y). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_22",
+      "name": "transform_22",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "width": 184,
+        "height": 92
+      },
+      "description": "Transform selection via element_modify (width, height). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_23",
+      "name": "transform_23",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "rotation": -110,
+        "scaleX": 0.9
+      },
+      "description": "Transform selection via element_modify (rotation, scaleX). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_24",
+      "name": "transform_24",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "x": 115,
+        "y": 69,
+        "rotation": 69
+      },
+      "description": "Transform selection via element_modify (x, y, rotation). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_25",
+      "name": "transform_25",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "rotation": 375
+      },
+      "description": "Transform selection via element_modify (rotation). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_26",
+      "name": "transform_26",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "description": "Transform selection via element_modify (scaleX, scaleY). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_27",
+      "name": "transform_27",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "x": 60,
+        "y": 16
+      },
+      "description": "Transform selection via element_modify (x, y). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_28",
+      "name": "transform_28",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "width": 208,
+        "height": 104
+      },
+      "description": "Transform selection via element_modify (width, height). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_29",
+      "name": "transform_29",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "rotation": -50,
+        "scaleX": 0.9
+      },
+      "description": "Transform selection via element_modify (rotation, scaleX). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "transform_30",
+      "name": "transform_30",
+      "tier": "full",
+      "category": "transform",
+      "impl": "soc",
+      "soc_task": "element_modify",
+      "default_params": {
+        "x": 145,
+        "y": 87,
+        "rotation": 87
+      },
+      "description": "Transform selection via element_modify (x, y, rotation). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "path_op_01",
+      "name": "path_op_01",
+      "tier": "full",
+      "category": "path",
+      "impl": "delegate",
+      "delegate": "path_boolean",
+      "description": "Boolean paths (union/subtract/intersect/xor) on selection. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "path_op_02",
+      "name": "path_op_02",
+      "tier": "full",
+      "category": "path",
+      "impl": "delegate",
+      "delegate": "offset_path",
+      "description": "Offset selected paths by distance preset. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "path_op_03",
+      "name": "path_op_03",
+      "tier": "full",
+      "category": "path",
+      "impl": "delegate",
+      "delegate": "simplify_path",
+      "description": "Simplify selected path geometry. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "path_op_04",
+      "name": "path_op_04",
+      "tier": "full",
+      "category": "path",
+      "impl": "delegate",
+      "delegate": "path_import_svg",
+      "description": "Import SVG path data into the document. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "path_op_05",
+      "name": "path_op_05",
+      "tier": "full",
+      "category": "path",
+      "impl": "delegate",
+      "delegate": "convert_to_outlines",
+      "description": "Convert text/selection to vector outlines. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "path_op_06",
+      "name": "path_op_06",
+      "tier": "full",
+      "category": "path",
+      "impl": "jsx",
+      "jsx_template": "path_op_06.jsx.inc",
+      "description": "[STUB] Path operation preset 6 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "path_op_07",
+      "name": "path_op_07",
+      "tier": "full",
+      "category": "path",
+      "impl": "jsx",
+      "jsx_template": "path_op_07.jsx.inc",
+      "description": "[STUB] Path operation preset 7 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "path_op_08",
+      "name": "path_op_08",
+      "tier": "full",
+      "category": "path",
+      "impl": "jsx",
+      "jsx_template": "path_op_08.jsx.inc",
+      "description": "[STUB] Path operation preset 8 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "path_op_09",
+      "name": "path_op_09",
+      "tier": "full",
+      "category": "path",
+      "impl": "jsx",
+      "jsx_template": "path_op_09.jsx.inc",
+      "description": "[STUB] Path operation preset 9 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "path_op_10",
+      "name": "path_op_10",
+      "tier": "full",
+      "category": "path",
+      "impl": "jsx",
+      "jsx_template": "path_op_10.jsx.inc",
+      "description": "[STUB] Path operation preset 10 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "path_op_11",
+      "name": "path_op_11",
+      "tier": "full",
+      "category": "path",
+      "impl": "jsx",
+      "jsx_template": "path_op_11.jsx.inc",
+      "description": "[STUB] Path operation preset 11 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "path_op_12",
+      "name": "path_op_12",
+      "tier": "full",
+      "category": "path",
+      "impl": "jsx",
+      "jsx_template": "path_op_12.jsx.inc",
+      "description": "[STUB] Path operation preset 12 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "path_op_13",
+      "name": "path_op_13",
+      "tier": "full",
+      "category": "path",
+      "impl": "jsx",
+      "jsx_template": "path_op_13.jsx.inc",
+      "description": "[STUB] Path operation preset 13 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "path_op_14",
+      "name": "path_op_14",
+      "tier": "full",
+      "category": "path",
+      "impl": "jsx",
+      "jsx_template": "path_op_14.jsx.inc",
+      "description": "[STUB] Path operation preset 14 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "path_op_15",
+      "name": "path_op_15",
+      "tier": "full",
+      "category": "path",
+      "impl": "jsx",
+      "jsx_template": "path_op_15.jsx.inc",
+      "description": "[STUB] Path operation preset 15 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "path_op_16",
+      "name": "path_op_16",
+      "tier": "full",
+      "category": "path",
+      "impl": "jsx",
+      "jsx_template": "path_op_16.jsx.inc",
+      "description": "[STUB] Path operation preset 16 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "path_op_17",
+      "name": "path_op_17",
+      "tier": "full",
+      "category": "path",
+      "impl": "jsx",
+      "jsx_template": "path_op_17.jsx.inc",
+      "description": "[STUB] Path operation preset 17 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "path_op_18",
+      "name": "path_op_18",
+      "tier": "full",
+      "category": "path",
+      "impl": "jsx",
+      "jsx_template": "path_op_18.jsx.inc",
+      "description": "[STUB] Path operation preset 18 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "path_op_19",
+      "name": "path_op_19",
+      "tier": "full",
+      "category": "path",
+      "impl": "jsx",
+      "jsx_template": "path_op_19.jsx.inc",
+      "description": "[STUB] Path operation preset 19 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "path_op_20",
+      "name": "path_op_20",
+      "tier": "full",
+      "category": "path",
+      "impl": "jsx",
+      "jsx_template": "path_op_20.jsx.inc",
+      "description": "[STUB] Path operation preset 20 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "path_op_21",
+      "name": "path_op_21",
+      "tier": "full",
+      "category": "path",
+      "impl": "jsx",
+      "jsx_template": "path_op_21.jsx.inc",
+      "description": "[STUB] Path operation preset 21 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "path_op_22",
+      "name": "path_op_22",
+      "tier": "full",
+      "category": "path",
+      "impl": "jsx",
+      "jsx_template": "path_op_22.jsx.inc",
+      "description": "[STUB] Path operation preset 22 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "path_op_23",
+      "name": "path_op_23",
+      "tier": "full",
+      "category": "path",
+      "impl": "jsx",
+      "jsx_template": "path_op_23.jsx.inc",
+      "description": "[STUB] Path operation preset 23 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "path_op_24",
+      "name": "path_op_24",
+      "tier": "full",
+      "category": "path",
+      "impl": "jsx",
+      "jsx_template": "path_op_24.jsx.inc",
+      "description": "[STUB] Path operation preset 24 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "path_op_25",
+      "name": "path_op_25",
+      "tier": "full",
+      "category": "path",
+      "impl": "jsx",
+      "jsx_template": "path_op_25.jsx.inc",
+      "description": "[STUB] Path operation preset 25 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "read_get_01",
+      "name": "read_get_01",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_document_info",
+      "description": "Read document state via get_document_info (preset 1). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_02",
+      "name": "read_get_02",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_selection",
+      "description": "Read document state via get_selection (preset 2). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_03",
+      "name": "read_get_03",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_artboards",
+      "description": "Read document state via get_artboards (preset 3). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_04",
+      "name": "read_get_04",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_layers",
+      "description": "Read document state via get_layers (preset 4). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_05",
+      "name": "read_get_05",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "list_text_frames",
+      "description": "Read document state via list_text_frames (preset 5). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_06",
+      "name": "read_get_06",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_text_frame_detail",
+      "description": "Read document state via get_text_frame_detail (preset 6). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_07",
+      "name": "read_get_07",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_colors",
+      "description": "Read document state via get_colors (preset 7). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_08",
+      "name": "read_get_08",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_path_items",
+      "description": "Read document state via get_path_items (preset 8). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_09",
+      "name": "read_get_09",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_guidelines",
+      "description": "Read document state via get_guidelines (preset 9). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_10",
+      "name": "read_get_10",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_groups",
+      "description": "Read document state via get_groups (preset 10). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_11",
+      "name": "read_get_11",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_effects",
+      "description": "Read document state via get_effects (preset 11). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_12",
+      "name": "read_get_12",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_images",
+      "description": "Read document state via get_images (preset 12). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_13",
+      "name": "read_get_13",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_symbols",
+      "description": "Read document state via get_symbols (preset 13). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_14",
+      "name": "read_get_14",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_document_structure",
+      "description": "Read document state via get_document_structure (preset 14). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_15",
+      "name": "read_get_15",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "find_objects",
+      "description": "Read document state via find_objects (preset 15). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_16",
+      "name": "read_get_16",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "check_contrast",
+      "description": "Read document state via check_contrast (preset 16). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_17",
+      "name": "read_get_17",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "extract_design_tokens",
+      "description": "Read document state via extract_design_tokens (preset 17). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_18",
+      "name": "read_get_18",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_overprint_info",
+      "description": "Read document state via get_overprint_info (preset 18). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_19",
+      "name": "read_get_19",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_separation_info",
+      "description": "Read document state via get_separation_info (preset 19). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_20",
+      "name": "read_get_20",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_ordered_selection",
+      "description": "Read document state via get_ordered_selection (preset 20). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_21",
+      "name": "read_get_21",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "query_items",
+      "description": "Read document state via query_items (preset 21). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_22",
+      "name": "read_get_22",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_document_context",
+      "description": "Read document state via get_document_context (preset 22). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_23",
+      "name": "read_get_23",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "list_libraries",
+      "description": "Read document state via list_libraries (preset 23). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_24",
+      "name": "read_get_24",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "capture_preview",
+      "description": "Read document state via capture_preview (preset 24). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_25",
+      "name": "read_get_25",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "preflight_check",
+      "description": "Read document state via preflight_check (preset 25). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_26",
+      "name": "read_get_26",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "check_text_consistency",
+      "description": "Read document state via check_text_consistency (preset 26). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_27",
+      "name": "read_get_27",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_document_info",
+      "description": "Read document state via get_document_info (preset 27). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_28",
+      "name": "read_get_28",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_selection",
+      "description": "Read document state via get_selection (preset 28). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_29",
+      "name": "read_get_29",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_artboards",
+      "description": "Read document state via get_artboards (preset 29). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_30",
+      "name": "read_get_30",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_layers",
+      "description": "Read document state via get_layers (preset 30). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_31",
+      "name": "read_get_31",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "list_text_frames",
+      "description": "Read document state via list_text_frames (preset 31). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_32",
+      "name": "read_get_32",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_text_frame_detail",
+      "description": "Read document state via get_text_frame_detail (preset 32). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_33",
+      "name": "read_get_33",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_colors",
+      "description": "Read document state via get_colors (preset 33). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_34",
+      "name": "read_get_34",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_path_items",
+      "description": "Read document state via get_path_items (preset 34). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_35",
+      "name": "read_get_35",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_guidelines",
+      "description": "Read document state via get_guidelines (preset 35). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_36",
+      "name": "read_get_36",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_groups",
+      "description": "Read document state via get_groups (preset 36). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_37",
+      "name": "read_get_37",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_effects",
+      "description": "Read document state via get_effects (preset 37). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_38",
+      "name": "read_get_38",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_images",
+      "description": "Read document state via get_images (preset 38). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_39",
+      "name": "read_get_39",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_symbols",
+      "description": "Read document state via get_symbols (preset 39). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_40",
+      "name": "read_get_40",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_document_structure",
+      "description": "Read document state via get_document_structure (preset 40). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_41",
+      "name": "read_get_41",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "find_objects",
+      "description": "Read document state via find_objects (preset 41). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_42",
+      "name": "read_get_42",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "check_contrast",
+      "description": "Read document state via check_contrast (preset 42). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_43",
+      "name": "read_get_43",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "extract_design_tokens",
+      "description": "Read document state via extract_design_tokens (preset 43). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_44",
+      "name": "read_get_44",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_overprint_info",
+      "description": "Read document state via get_overprint_info (preset 44). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_45",
+      "name": "read_get_45",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_separation_info",
+      "description": "Read document state via get_separation_info (preset 45). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_46",
+      "name": "read_get_46",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_ordered_selection",
+      "description": "Read document state via get_ordered_selection (preset 46). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_47",
+      "name": "read_get_47",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "query_items",
+      "description": "Read document state via query_items (preset 47). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_48",
+      "name": "read_get_48",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "get_document_context",
+      "description": "Read document state via get_document_context (preset 48). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_49",
+      "name": "read_get_49",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "list_libraries",
+      "description": "Read document state via list_libraries (preset 49). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "read_get_50",
+      "name": "read_get_50",
+      "tier": "full",
+      "category": "read",
+      "impl": "delegate",
+      "delegate": "capture_preview",
+      "description": "Read document state via capture_preview (preset 50). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_01",
+      "name": "export_preset_01",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export",
+      "description": "Export via export (preset 1). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_02",
+      "name": "export_preset_02",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export_pdf",
+      "description": "Export via export_pdf (preset 2). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_03",
+      "name": "export_preset_03",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export_document",
+      "description": "Export via export_document (preset 3). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_04",
+      "name": "export_preset_04",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export",
+      "description": "Export via export (preset 4). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_05",
+      "name": "export_preset_05",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export_pdf",
+      "description": "Export via export_pdf (preset 5). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_06",
+      "name": "export_preset_06",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export_document",
+      "description": "Export via export_document (preset 6). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_07",
+      "name": "export_preset_07",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export",
+      "description": "Export via export (preset 7). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_08",
+      "name": "export_preset_08",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export_pdf",
+      "description": "Export via export_pdf (preset 8). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_09",
+      "name": "export_preset_09",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export_document",
+      "description": "Export via export_document (preset 9). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_10",
+      "name": "export_preset_10",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export",
+      "description": "Export via export (preset 10). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_11",
+      "name": "export_preset_11",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export_pdf",
+      "description": "Export via export_pdf (preset 11). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_12",
+      "name": "export_preset_12",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export_document",
+      "description": "Export via export_document (preset 12). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_13",
+      "name": "export_preset_13",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export",
+      "description": "Export via export (preset 13). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_14",
+      "name": "export_preset_14",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export_pdf",
+      "description": "Export via export_pdf (preset 14). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_15",
+      "name": "export_preset_15",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export_document",
+      "description": "Export via export_document (preset 15). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_16",
+      "name": "export_preset_16",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export",
+      "description": "Export via export (preset 16). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_17",
+      "name": "export_preset_17",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export_pdf",
+      "description": "Export via export_pdf (preset 17). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_18",
+      "name": "export_preset_18",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export_document",
+      "description": "Export via export_document (preset 18). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_19",
+      "name": "export_preset_19",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export",
+      "description": "Export via export (preset 19). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_20",
+      "name": "export_preset_20",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export_pdf",
+      "description": "Export via export_pdf (preset 20). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_21",
+      "name": "export_preset_21",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export_document",
+      "description": "Export via export_document (preset 21). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_22",
+      "name": "export_preset_22",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export",
+      "description": "Export via export (preset 22). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_23",
+      "name": "export_preset_23",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export_pdf",
+      "description": "Export via export_pdf (preset 23). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_24",
+      "name": "export_preset_24",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export_document",
+      "description": "Export via export_document (preset 24). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "export_preset_25",
+      "name": "export_preset_25",
+      "tier": "full",
+      "category": "export",
+      "impl": "delegate",
+      "delegate": "export",
+      "description": "Export via export (preset 25). Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "effect_apply_01",
+      "name": "effect_apply_01",
+      "tier": "full",
+      "category": "effect",
+      "impl": "jsx",
+      "jsx_template": "effect_apply_01.jsx.inc",
+      "description": "[STUB] Effect preset 1 — will map to style_set_opacity (100%) when appearance APIs ship. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "effect_apply_02",
+      "name": "effect_apply_02",
+      "tier": "full",
+      "category": "effect",
+      "impl": "jsx",
+      "jsx_template": "effect_apply_02.jsx.inc",
+      "description": "[STUB] Effect preset 2 — will map to style_set_opacity (95%) when appearance APIs ship. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "effect_apply_03",
+      "name": "effect_apply_03",
+      "tier": "full",
+      "category": "effect",
+      "impl": "jsx",
+      "jsx_template": "effect_apply_03.jsx.inc",
+      "description": "[STUB] Effect preset 3 — will map to style_set_opacity (90%) when appearance APIs ship. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "effect_apply_04",
+      "name": "effect_apply_04",
+      "tier": "full",
+      "category": "effect",
+      "impl": "jsx",
+      "jsx_template": "effect_apply_04.jsx.inc",
+      "description": "[STUB] Effect preset 4 — will map to style_set_opacity (85%) when appearance APIs ship. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "effect_apply_05",
+      "name": "effect_apply_05",
+      "tier": "full",
+      "category": "effect",
+      "impl": "jsx",
+      "jsx_template": "effect_apply_05.jsx.inc",
+      "description": "[STUB] Effect preset 5 — will map to style_set_opacity (80%) when appearance APIs ship. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "effect_apply_06",
+      "name": "effect_apply_06",
+      "tier": "full",
+      "category": "effect",
+      "impl": "jsx",
+      "jsx_template": "effect_apply_06.jsx.inc",
+      "description": "[STUB] Effect preset 6 — will map to style_set_opacity (75%) when appearance APIs ship. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "effect_apply_07",
+      "name": "effect_apply_07",
+      "tier": "full",
+      "category": "effect",
+      "impl": "jsx",
+      "jsx_template": "effect_apply_07.jsx.inc",
+      "description": "[STUB] Effect preset 7 — will map to style_set_opacity (70%) when appearance APIs ship. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "effect_apply_08",
+      "name": "effect_apply_08",
+      "tier": "full",
+      "category": "effect",
+      "impl": "jsx",
+      "jsx_template": "effect_apply_08.jsx.inc",
+      "description": "[STUB] Effect preset 8 — will map to style_set_opacity (65%) when appearance APIs ship. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "effect_apply_09",
+      "name": "effect_apply_09",
+      "tier": "full",
+      "category": "effect",
+      "impl": "jsx",
+      "jsx_template": "effect_apply_09.jsx.inc",
+      "description": "[STUB] Effect preset 9 — will map to style_set_opacity (60%) when appearance APIs ship. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "effect_apply_10",
+      "name": "effect_apply_10",
+      "tier": "full",
+      "category": "effect",
+      "impl": "jsx",
+      "jsx_template": "effect_apply_10.jsx.inc",
+      "description": "[STUB] Effect preset 10 — will map to style_set_opacity (55%) when appearance APIs ship. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "effect_apply_11",
+      "name": "effect_apply_11",
+      "tier": "full",
+      "category": "effect",
+      "impl": "jsx",
+      "jsx_template": "effect_apply_11.jsx.inc",
+      "description": "[STUB] Effect preset 11 — will map to style_set_opacity (50%) when appearance APIs ship. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "effect_apply_12",
+      "name": "effect_apply_12",
+      "tier": "full",
+      "category": "effect",
+      "impl": "jsx",
+      "jsx_template": "effect_apply_12.jsx.inc",
+      "description": "[STUB] Effect preset 12 — will map to style_set_opacity (45%) when appearance APIs ship. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "effect_apply_13",
+      "name": "effect_apply_13",
+      "tier": "full",
+      "category": "effect",
+      "impl": "jsx",
+      "jsx_template": "effect_apply_13.jsx.inc",
+      "description": "[STUB] Effect preset 13 — will map to style_set_opacity (40%) when appearance APIs ship. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "effect_apply_14",
+      "name": "effect_apply_14",
+      "tier": "full",
+      "category": "effect",
+      "impl": "jsx",
+      "jsx_template": "effect_apply_14.jsx.inc",
+      "description": "[STUB] Effect preset 14 — will map to style_set_opacity (35%) when appearance APIs ship. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "effect_apply_15",
+      "name": "effect_apply_15",
+      "tier": "full",
+      "category": "effect",
+      "impl": "jsx",
+      "jsx_template": "effect_apply_15.jsx.inc",
+      "description": "[STUB] Effect preset 15 — will map to style_set_opacity (30%) when appearance APIs ship. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "effect_apply_16",
+      "name": "effect_apply_16",
+      "tier": "full",
+      "category": "effect",
+      "impl": "jsx",
+      "jsx_template": "effect_apply_16.jsx.inc",
+      "description": "[STUB] Effect preset 16 — will map to style_set_opacity (25%) when appearance APIs ship. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "effect_apply_17",
+      "name": "effect_apply_17",
+      "tier": "full",
+      "category": "effect",
+      "impl": "jsx",
+      "jsx_template": "effect_apply_17.jsx.inc",
+      "description": "[STUB] Effect preset 17 — will map to style_set_opacity (20%) when appearance APIs ship. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "effect_apply_18",
+      "name": "effect_apply_18",
+      "tier": "full",
+      "category": "effect",
+      "impl": "jsx",
+      "jsx_template": "effect_apply_18.jsx.inc",
+      "description": "[STUB] Effect preset 18 — will map to style_set_opacity (15%) when appearance APIs ship. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "effect_apply_19",
+      "name": "effect_apply_19",
+      "tier": "full",
+      "category": "effect",
+      "impl": "jsx",
+      "jsx_template": "effect_apply_19.jsx.inc",
+      "description": "[STUB] Effect preset 19 — will map to style_set_opacity (10%) when appearance APIs ship. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "effect_apply_20",
+      "name": "effect_apply_20",
+      "tier": "full",
+      "category": "effect",
+      "impl": "jsx",
+      "jsx_template": "effect_apply_20.jsx.inc",
+      "description": "[STUB] Effect preset 20 — will map to style_set_opacity (5%) when appearance APIs ship. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "artboard_01",
+      "name": "artboard_01",
+      "tier": "full",
+      "category": "artboard",
+      "impl": "delegate",
+      "delegate": "get_artboards",
+      "description": "List artboards in the active document. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "artboard_02",
+      "name": "artboard_02",
+      "tier": "full",
+      "category": "artboard",
+      "impl": "delegate",
+      "delegate": "manage_artboards",
+      "description": "Create, resize, or reorder artboards. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "artboard_03",
+      "name": "artboard_03",
+      "tier": "full",
+      "category": "artboard",
+      "impl": "delegate",
+      "delegate": "create_document",
+      "description": "Create a new document with artboard preset dimensions. Vector-first; use get_drawing_guidance.",
+      "status": "stable"
+    },
+    {
+      "id": "artboard_04",
+      "name": "artboard_04",
+      "tier": "full",
+      "category": "artboard",
+      "impl": "jsx",
+      "jsx_template": "artboard_04.jsx.inc",
+      "description": "[STUB] Artboard preset 4 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "artboard_05",
+      "name": "artboard_05",
+      "tier": "full",
+      "category": "artboard",
+      "impl": "jsx",
+      "jsx_template": "artboard_05.jsx.inc",
+      "description": "[STUB] Artboard preset 5 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "artboard_06",
+      "name": "artboard_06",
+      "tier": "full",
+      "category": "artboard",
+      "impl": "jsx",
+      "jsx_template": "artboard_06.jsx.inc",
+      "description": "[STUB] Artboard preset 6 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "artboard_07",
+      "name": "artboard_07",
+      "tier": "full",
+      "category": "artboard",
+      "impl": "jsx",
+      "jsx_template": "artboard_07.jsx.inc",
+      "description": "[STUB] Artboard preset 7 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "artboard_08",
+      "name": "artboard_08",
+      "tier": "full",
+      "category": "artboard",
+      "impl": "jsx",
+      "jsx_template": "artboard_08.jsx.inc",
+      "description": "[STUB] Artboard preset 8 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "artboard_09",
+      "name": "artboard_09",
+      "tier": "full",
+      "category": "artboard",
+      "impl": "jsx",
+      "jsx_template": "artboard_09.jsx.inc",
+      "description": "[STUB] Artboard preset 9 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "artboard_10",
+      "name": "artboard_10",
+      "tier": "full",
+      "category": "artboard",
+      "impl": "jsx",
+      "jsx_template": "artboard_10.jsx.inc",
+      "description": "[STUB] Artboard preset 10 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "artboard_11",
+      "name": "artboard_11",
+      "tier": "full",
+      "category": "artboard",
+      "impl": "jsx",
+      "jsx_template": "artboard_11.jsx.inc",
+      "description": "[STUB] Artboard preset 11 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "artboard_12",
+      "name": "artboard_12",
+      "tier": "full",
+      "category": "artboard",
+      "impl": "jsx",
+      "jsx_template": "artboard_12.jsx.inc",
+      "description": "[STUB] Artboard preset 12 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "artboard_13",
+      "name": "artboard_13",
+      "tier": "full",
+      "category": "artboard",
+      "impl": "jsx",
+      "jsx_template": "artboard_13.jsx.inc",
+      "description": "[STUB] Artboard preset 13 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "artboard_14",
+      "name": "artboard_14",
+      "tier": "full",
+      "category": "artboard",
+      "impl": "jsx",
+      "jsx_template": "artboard_14.jsx.inc",
+      "description": "[STUB] Artboard preset 14 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "artboard_15",
+      "name": "artboard_15",
+      "tier": "full",
+      "category": "artboard",
+      "impl": "jsx",
+      "jsx_template": "artboard_15.jsx.inc",
+      "description": "[STUB] Artboard preset 15 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "artboard_16",
+      "name": "artboard_16",
+      "tier": "full",
+      "category": "artboard",
+      "impl": "jsx",
+      "jsx_template": "artboard_16.jsx.inc",
+      "description": "[STUB] Artboard preset 16 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "artboard_17",
+      "name": "artboard_17",
+      "tier": "full",
+      "category": "artboard",
+      "impl": "jsx",
+      "jsx_template": "artboard_17.jsx.inc",
+      "description": "[STUB] Artboard preset 17 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "artboard_18",
+      "name": "artboard_18",
+      "tier": "full",
+      "category": "artboard",
+      "impl": "jsx",
+      "jsx_template": "artboard_18.jsx.inc",
+      "description": "[STUB] Artboard preset 18 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "artboard_19",
+      "name": "artboard_19",
+      "tier": "full",
+      "category": "artboard",
+      "impl": "jsx",
+      "jsx_template": "artboard_19.jsx.inc",
+      "description": "[STUB] Artboard preset 19 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "artboard_20",
+      "name": "artboard_20",
+      "tier": "full",
+      "category": "artboard",
+      "impl": "jsx",
+      "jsx_template": "artboard_20.jsx.inc",
+      "description": "[STUB] Artboard preset 20 — not yet implemented. Vector-first; use get_drawing_guidance.",
+      "status": "stub"
+    },
+    {
+      "id": "soc_align_horizontal_left",
+      "name": "soc_align_horizontal_left",
+      "tier": "standard",
+      "category": "layout",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "align_horizontal",
+      "default_params": {
+        "mode": "left"
+      },
+      "description": "SOC align_horizontal with preset {\"mode\":\"left\"}. Prefer vectors over AI image generation."
+    },
+    {
+      "id": "soc_align_horizontal_center",
+      "name": "soc_align_horizontal_center",
+      "tier": "standard",
+      "category": "layout",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "align_horizontal",
+      "default_params": {
+        "mode": "center"
+      },
+      "description": "SOC align_horizontal with preset {\"mode\":\"center\"}. Prefer vectors over AI image generation."
+    },
+    {
+      "id": "soc_align_horizontal_right",
+      "name": "soc_align_horizontal_right",
+      "tier": "standard",
+      "category": "layout",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "align_horizontal",
+      "default_params": {
+        "mode": "right"
+      },
+      "description": "SOC align_horizontal with preset {\"mode\":\"right\"}. Prefer vectors over AI image generation."
+    },
+    {
+      "id": "soc_align_vertical_top",
+      "name": "soc_align_vertical_top",
+      "tier": "standard",
+      "category": "layout",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "align_vertical",
+      "default_params": {
+        "mode": "top"
+      },
+      "description": "SOC align_vertical with preset {\"mode\":\"top\"}. Prefer vectors over AI image generation."
+    },
+    {
+      "id": "soc_align_vertical_center",
+      "name": "soc_align_vertical_center",
+      "tier": "standard",
+      "category": "layout",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "align_vertical",
+      "default_params": {
+        "mode": "center"
+      },
+      "description": "SOC align_vertical with preset {\"mode\":\"center\"}. Prefer vectors over AI image generation."
+    },
+    {
+      "id": "soc_align_vertical_bottom",
+      "name": "soc_align_vertical_bottom",
+      "tier": "standard",
+      "category": "layout",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "align_vertical",
+      "default_params": {
+        "mode": "bottom"
+      },
+      "description": "SOC align_vertical with preset {\"mode\":\"bottom\"}. Prefer vectors over AI image generation."
+    },
+    {
+      "id": "soc_distribute_horizontal",
+      "name": "soc_distribute_horizontal",
+      "tier": "standard",
+      "category": "layout",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "distribute_horizontal",
+      "description": "SOC operation distribute_horizontal. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_distribute_vertical",
+      "name": "soc_distribute_vertical",
+      "tier": "standard",
+      "category": "layout",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "distribute_vertical",
+      "description": "SOC operation distribute_vertical. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_style_set_fill",
+      "name": "soc_style_set_fill",
+      "tier": "standard",
+      "category": "style",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "style_set_fill",
+      "description": "SOC operation style_set_fill. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_style_set_stroke",
+      "name": "soc_style_set_stroke",
+      "tier": "standard",
+      "category": "style",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "style_set_stroke",
+      "description": "SOC operation style_set_stroke. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_style_set_opacity",
+      "name": "soc_style_set_opacity",
+      "tier": "standard",
+      "category": "style",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "style_set_opacity",
+      "description": "SOC operation style_set_opacity. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_style_remove_fill",
+      "name": "soc_style_remove_fill",
+      "tier": "standard",
+      "category": "style",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "style_remove_fill",
+      "description": "SOC operation style_remove_fill. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_style_remove_stroke",
+      "name": "soc_style_remove_stroke",
+      "tier": "standard",
+      "category": "style",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "style_remove_stroke",
+      "description": "SOC operation style_remove_stroke. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_style_snapshot",
+      "name": "soc_style_snapshot",
+      "tier": "standard",
+      "category": "style",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "style_snapshot",
+      "description": "SOC operation style_snapshot. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_style_clone",
+      "name": "soc_style_clone",
+      "tier": "standard",
+      "category": "style",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "style_clone",
+      "description": "SOC operation style_clone. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_style_set_gradient",
+      "name": "soc_style_set_gradient",
+      "tier": "standard",
+      "category": "style",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "style_set_gradient",
+      "description": "SOC operation style_set_gradient. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_layer_create",
+      "name": "soc_layer_create",
+      "tier": "standard",
+      "category": "layer",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "layer_create",
+      "description": "SOC operation layer_create. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_layer_activate",
+      "name": "soc_layer_activate",
+      "tier": "standard",
+      "category": "layer",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "layer_activate",
+      "description": "SOC operation layer_activate. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_layer_lock",
+      "name": "soc_layer_lock",
+      "tier": "standard",
+      "category": "layer",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "layer_lock",
+      "description": "SOC operation layer_lock. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_layer_visible",
+      "name": "soc_layer_visible",
+      "tier": "standard",
+      "category": "layer",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "layer_visible",
+      "description": "SOC operation layer_visible. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_layer_delete",
+      "name": "soc_layer_delete",
+      "tier": "standard",
+      "category": "layer",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "layer_delete",
+      "description": "SOC operation layer_delete. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_layer_list",
+      "name": "soc_layer_list",
+      "tier": "standard",
+      "category": "layer",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "layer_list",
+      "description": "SOC operation layer_list. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_group_create",
+      "name": "soc_group_create",
+      "tier": "standard",
+      "category": "group",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "group_create",
+      "description": "SOC operation group_create. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_group_ungroup",
+      "name": "soc_group_ungroup",
+      "tier": "standard",
+      "category": "group",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "group_ungroup",
+      "description": "SOC operation group_ungroup. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_zorder_front",
+      "name": "soc_zorder_front",
+      "tier": "standard",
+      "category": "group",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "zorder_front",
+      "description": "SOC operation zorder_front. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_zorder_back",
+      "name": "soc_zorder_back",
+      "tier": "standard",
+      "category": "group",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "zorder_back",
+      "description": "SOC operation zorder_back. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_zorder_forward",
+      "name": "soc_zorder_forward",
+      "tier": "standard",
+      "category": "group",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "zorder_forward",
+      "description": "SOC operation zorder_forward. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_zorder_backward",
+      "name": "soc_zorder_backward",
+      "tier": "standard",
+      "category": "group",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "zorder_backward",
+      "description": "SOC operation zorder_backward. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_clip_create",
+      "name": "soc_clip_create",
+      "tier": "standard",
+      "category": "group",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "clip_create",
+      "description": "SOC operation clip_create. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_element_modify",
+      "name": "soc_element_modify",
+      "tier": "standard",
+      "category": "draw",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "element_modify",
+      "description": "SOC operation element_modify. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_element_delete",
+      "name": "soc_element_delete",
+      "tier": "standard",
+      "category": "draw",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "element_delete",
+      "description": "SOC operation element_delete. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_element_replace",
+      "name": "soc_element_replace",
+      "tier": "standard",
+      "category": "draw",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "element_replace",
+      "description": "SOC operation element_replace. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_element_create_batch",
+      "name": "soc_element_create_batch",
+      "tier": "standard",
+      "category": "draw",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "element_create_batch",
+      "description": "SOC operation element_create_batch. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_text_set_content",
+      "name": "soc_text_set_content",
+      "tier": "standard",
+      "category": "text",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "text_set_content",
+      "description": "SOC operation text_set_content. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_text_set_style",
+      "name": "soc_text_set_style",
+      "tier": "standard",
+      "category": "text",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "text_set_style",
+      "description": "SOC operation text_set_style. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_assert_count",
+      "name": "soc_assert_count",
+      "tier": "standard",
+      "category": "assert",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "assert_count",
+      "description": "SOC operation assert_count. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_assert_bounds",
+      "name": "soc_assert_bounds",
+      "tier": "standard",
+      "category": "assert",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "assert_bounds",
+      "description": "SOC operation assert_bounds. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_assert_exists",
+      "name": "soc_assert_exists",
+      "tier": "standard",
+      "category": "assert",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "assert_exists",
+      "description": "SOC operation assert_exists. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_assert_style",
+      "name": "soc_assert_style",
+      "tier": "standard",
+      "category": "assert",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "assert_style",
+      "description": "SOC operation assert_style. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_assert_text",
+      "name": "soc_assert_text",
+      "tier": "standard",
+      "category": "assert",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "assert_text",
+      "description": "SOC operation assert_text. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_assert_alignment",
+      "name": "soc_assert_alignment",
+      "tier": "standard",
+      "category": "assert",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "assert_alignment",
+      "description": "SOC operation assert_alignment. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_assert_z_order",
+      "name": "soc_assert_z_order",
+      "tier": "standard",
+      "category": "assert",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "assert_z_order",
+      "description": "SOC operation assert_z_order. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_assert_layer_order",
+      "name": "soc_assert_layer_order",
+      "tier": "standard",
+      "category": "assert",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "assert_layer_order",
+      "description": "SOC operation assert_layer_order. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_measure_bounds",
+      "name": "soc_measure_bounds",
+      "tier": "standard",
+      "category": "measure",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "measure_bounds",
+      "description": "SOC operation measure_bounds. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_snapshot_structure",
+      "name": "soc_snapshot_structure",
+      "tier": "standard",
+      "category": "measure",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "snapshot_structure",
+      "description": "SOC operation snapshot_structure. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "soc_hash_structure",
+      "name": "soc_hash_structure",
+      "tier": "standard",
+      "category": "measure",
+      "impl": "soc",
+      "status": "stable",
+      "soc_task": "hash_structure",
+      "description": "SOC operation hash_structure. Use get_drawing_guidance for workflow."
+    },
+    {
+      "id": "recipe_arrow",
+      "name": "recipe_build_arrow",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "arrow",
+      "description": "Build shape recipe \"arrow\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_badge",
+      "name": "recipe_build_badge",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "badge",
+      "description": "Build shape recipe \"badge\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_donut",
+      "name": "recipe_build_donut",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "donut",
+      "description": "Build shape recipe \"donut\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_speech_bubble",
+      "name": "recipe_build_speech_bubble",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "speech_bubble",
+      "description": "Build shape recipe \"speech_bubble\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_heart",
+      "name": "recipe_build_heart",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "heart",
+      "description": "Build shape recipe \"heart\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_gear",
+      "name": "recipe_build_gear",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "gear",
+      "description": "Build shape recipe \"gear\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_icon_grid_3x3",
+      "name": "recipe_build_icon_grid_3x3",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "icon_grid_3x3",
+      "description": "Build shape recipe \"icon_grid_3x3\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_checkmark",
+      "name": "recipe_build_checkmark",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "checkmark",
+      "description": "Build shape recipe \"checkmark\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_underline_highlight",
+      "name": "recipe_build_underline_highlight",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "underline_highlight",
+      "description": "Build shape recipe \"underline_highlight\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_star_badge",
+      "name": "recipe_build_star_badge",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "star_badge",
+      "description": "Build shape recipe \"star_badge\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_button_primary",
+      "name": "recipe_build_button_primary",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "button_primary",
+      "description": "Build shape recipe \"button_primary\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_button_secondary",
+      "name": "recipe_build_button_secondary",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "button_secondary",
+      "description": "Build shape recipe \"button_secondary\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_toggle_on",
+      "name": "recipe_build_toggle_on",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "toggle_on",
+      "description": "Build shape recipe \"toggle_on\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_toggle_off",
+      "name": "recipe_build_toggle_off",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "toggle_off",
+      "description": "Build shape recipe \"toggle_off\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_input_field",
+      "name": "recipe_build_input_field",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "input_field",
+      "description": "Build shape recipe \"input_field\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_card_ui",
+      "name": "recipe_build_card_ui",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "card_ui",
+      "description": "Build shape recipe \"card_ui\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_modal_dialog",
+      "name": "recipe_build_modal_dialog",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "modal_dialog",
+      "description": "Build shape recipe \"modal_dialog\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_tab_bar",
+      "name": "recipe_build_tab_bar",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "tab_bar",
+      "description": "Build shape recipe \"tab_bar\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_breadcrumb",
+      "name": "recipe_build_breadcrumb",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "breadcrumb",
+      "description": "Build shape recipe \"breadcrumb\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_pagination",
+      "name": "recipe_build_pagination",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "pagination",
+      "description": "Build shape recipe \"pagination\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_avatar_circle",
+      "name": "recipe_build_avatar_circle",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "avatar_circle",
+      "description": "Build shape recipe \"avatar_circle\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_avatar_square",
+      "name": "recipe_build_avatar_square",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "avatar_square",
+      "description": "Build shape recipe \"avatar_square\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_icon_home",
+      "name": "recipe_build_icon_home",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "icon_home",
+      "description": "Build shape recipe \"icon_home\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_icon_settings",
+      "name": "recipe_build_icon_settings",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "icon_settings",
+      "description": "Build shape recipe \"icon_settings\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_icon_search",
+      "name": "recipe_build_icon_search",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "icon_search",
+      "description": "Build shape recipe \"icon_search\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_icon_menu",
+      "name": "recipe_build_icon_menu",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "icon_menu",
+      "description": "Build shape recipe \"icon_menu\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_icon_close",
+      "name": "recipe_build_icon_close",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "icon_close",
+      "description": "Build shape recipe \"icon_close\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_icon_plus",
+      "name": "recipe_build_icon_plus",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "icon_plus",
+      "description": "Build shape recipe \"icon_plus\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_icon_minus",
+      "name": "recipe_build_icon_minus",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "icon_minus",
+      "description": "Build shape recipe \"icon_minus\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_icon_check",
+      "name": "recipe_build_icon_check",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "icon_check",
+      "description": "Build shape recipe \"icon_check\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_icon_warning",
+      "name": "recipe_build_icon_warning",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "icon_warning",
+      "description": "Build shape recipe \"icon_warning\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_icon_error",
+      "name": "recipe_build_icon_error",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "icon_error",
+      "description": "Build shape recipe \"icon_error\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_icon_info",
+      "name": "recipe_build_icon_info",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "icon_info",
+      "description": "Build shape recipe \"icon_info\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_social_facebook",
+      "name": "recipe_build_social_facebook",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "social_facebook",
+      "description": "Build shape recipe \"social_facebook\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_social_twitter",
+      "name": "recipe_build_social_twitter",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "social_twitter",
+      "description": "Build shape recipe \"social_twitter\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_social_instagram",
+      "name": "recipe_build_social_instagram",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "social_instagram",
+      "description": "Build shape recipe \"social_instagram\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_social_linkedin",
+      "name": "recipe_build_social_linkedin",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "social_linkedin",
+      "description": "Build shape recipe \"social_linkedin\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_social_youtube",
+      "name": "recipe_build_social_youtube",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "social_youtube",
+      "description": "Build shape recipe \"social_youtube\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_flowchart_process",
+      "name": "recipe_build_flowchart_process",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "flowchart_process",
+      "description": "Build shape recipe \"flowchart_process\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_flowchart_decision",
+      "name": "recipe_build_flowchart_decision",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "flowchart_decision",
+      "description": "Build shape recipe \"flowchart_decision\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_flowchart_terminator",
+      "name": "recipe_build_flowchart_terminator",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "flowchart_terminator",
+      "description": "Build shape recipe \"flowchart_terminator\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_flowchart_connector",
+      "name": "recipe_build_flowchart_connector",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "flowchart_connector",
+      "description": "Build shape recipe \"flowchart_connector\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_diagram_arrow_right",
+      "name": "recipe_build_diagram_arrow_right",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "diagram_arrow_right",
+      "description": "Build shape recipe \"diagram_arrow_right\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_diagram_arrow_left",
+      "name": "recipe_build_diagram_arrow_left",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "diagram_arrow_left",
+      "description": "Build shape recipe \"diagram_arrow_left\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_diagram_arrow_bidirectional",
+      "name": "recipe_build_diagram_arrow_bidirectional",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "diagram_arrow_bidirectional",
+      "description": "Build shape recipe \"diagram_arrow_bidirectional\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_print_label_round",
+      "name": "recipe_build_print_label_round",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "print_label_round",
+      "description": "Build shape recipe \"print_label_round\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_print_label_rect",
+      "name": "recipe_build_print_label_rect",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "print_label_rect",
+      "description": "Build shape recipe \"print_label_rect\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_print_sticker",
+      "name": "recipe_build_print_sticker",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "print_sticker",
+      "description": "Build shape recipe \"print_sticker\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_print_badge_pin",
+      "name": "recipe_build_print_badge_pin",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "print_badge_pin",
+      "description": "Build shape recipe \"print_badge_pin\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_print_ribbon",
+      "name": "recipe_build_print_ribbon",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "print_ribbon",
+      "description": "Build shape recipe \"print_ribbon\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_banner_horizontal",
+      "name": "recipe_build_banner_horizontal",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "banner_horizontal",
+      "description": "Build shape recipe \"banner_horizontal\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_banner_vertical",
+      "name": "recipe_build_banner_vertical",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "banner_vertical",
+      "description": "Build shape recipe \"banner_vertical\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_ribbon_award",
+      "name": "recipe_build_ribbon_award",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "ribbon_award",
+      "description": "Build shape recipe \"ribbon_award\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_wreath_simple",
+      "name": "recipe_build_wreath_simple",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "wreath_simple",
+      "description": "Build shape recipe \"wreath_simple\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_burst_star",
+      "name": "recipe_build_burst_star",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "burst_star",
+      "description": "Build shape recipe \"burst_star\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_grid_2x2",
+      "name": "recipe_build_grid_2x2",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "grid_2x2",
+      "description": "Build shape recipe \"grid_2x2\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_grid_3x3",
+      "name": "recipe_build_grid_3x3",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "grid_3x3",
+      "description": "Build shape recipe \"grid_3x3\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_grid_4x4",
+      "name": "recipe_build_grid_4x4",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "grid_4x4",
+      "description": "Build shape recipe \"grid_4x4\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_grid_columns_3",
+      "name": "recipe_build_grid_columns_3",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "grid_columns_3",
+      "description": "Build shape recipe \"grid_columns_3\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_grid_columns_4",
+      "name": "recipe_build_grid_columns_4",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "grid_columns_4",
+      "description": "Build shape recipe \"grid_columns_4\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_baseline_grid",
+      "name": "recipe_build_baseline_grid",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "baseline_grid",
+      "description": "Build shape recipe \"baseline_grid\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_divider_horizontal",
+      "name": "recipe_build_divider_horizontal",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "divider_horizontal",
+      "description": "Build shape recipe \"divider_horizontal\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_divider_vertical",
+      "name": "recipe_build_divider_vertical",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "divider_vertical",
+      "description": "Build shape recipe \"divider_vertical\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_quote_mark",
+      "name": "recipe_build_quote_mark",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "quote_mark",
+      "description": "Build shape recipe \"quote_mark\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_bullet_circle",
+      "name": "recipe_build_bullet_circle",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "bullet_circle",
+      "description": "Build shape recipe \"bullet_circle\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_bullet_square",
+      "name": "recipe_build_bullet_square",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "bullet_square",
+      "description": "Build shape recipe \"bullet_square\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_numbered_circle",
+      "name": "recipe_build_numbered_circle",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "numbered_circle",
+      "description": "Build shape recipe \"numbered_circle\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_progress_bar",
+      "name": "recipe_build_progress_bar",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "progress_bar",
+      "description": "Build shape recipe \"progress_bar\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_slider_track",
+      "name": "recipe_build_slider_track",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "slider_track",
+      "description": "Build shape recipe \"slider_track\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_slider_thumb",
+      "name": "recipe_build_slider_thumb",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "slider_thumb",
+      "description": "Build shape recipe \"slider_thumb\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_checkbox_checked",
+      "name": "recipe_build_checkbox_checked",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "checkbox_checked",
+      "description": "Build shape recipe \"checkbox_checked\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_checkbox_unchecked",
+      "name": "recipe_build_checkbox_unchecked",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "checkbox_unchecked",
+      "description": "Build shape recipe \"checkbox_unchecked\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_radio_selected",
+      "name": "recipe_build_radio_selected",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "radio_selected",
+      "description": "Build shape recipe \"radio_selected\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_radio_unselected",
+      "name": "recipe_build_radio_unselected",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "radio_unselected",
+      "description": "Build shape recipe \"radio_unselected\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_tag_pill",
+      "name": "recipe_build_tag_pill",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "tag_pill",
+      "description": "Build shape recipe \"tag_pill\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_chip_small",
+      "name": "recipe_build_chip_small",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "chip_small",
+      "description": "Build shape recipe \"chip_small\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_notification_dot",
+      "name": "recipe_build_notification_dot",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "notification_dot",
+      "description": "Build shape recipe \"notification_dot\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_tooltip_box",
+      "name": "recipe_build_tooltip_box",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "tooltip_box",
+      "description": "Build shape recipe \"tooltip_box\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_callout_round",
+      "name": "recipe_build_callout_round",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "callout_round",
+      "description": "Build shape recipe \"callout_round\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_callout_square",
+      "name": "recipe_build_callout_square",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "callout_square",
+      "description": "Build shape recipe \"callout_square\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_map_pin",
+      "name": "recipe_build_map_pin",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "map_pin",
+      "description": "Build shape recipe \"map_pin\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_calendar_icon",
+      "name": "recipe_build_calendar_icon",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "calendar_icon",
+      "description": "Build shape recipe \"calendar_icon\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_clock_icon",
+      "name": "recipe_build_clock_icon",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "clock_icon",
+      "description": "Build shape recipe \"clock_icon\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_folder_icon",
+      "name": "recipe_build_folder_icon",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "folder_icon",
+      "description": "Build shape recipe \"folder_icon\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_file_icon",
+      "name": "recipe_build_file_icon",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "file_icon",
+      "description": "Build shape recipe \"file_icon\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_cloud_icon",
+      "name": "recipe_build_cloud_icon",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "cloud_icon",
+      "description": "Build shape recipe \"cloud_icon\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_sun_icon",
+      "name": "recipe_build_sun_icon",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "sun_icon",
+      "description": "Build shape recipe \"sun_icon\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_moon_icon",
+      "name": "recipe_build_moon_icon",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "moon_icon",
+      "description": "Build shape recipe \"moon_icon\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_star_five",
+      "name": "recipe_build_star_five",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "star_five",
+      "description": "Build shape recipe \"star_five\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_star_four",
+      "name": "recipe_build_star_four",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "star_four",
+      "description": "Build shape recipe \"star_four\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_hexagon",
+      "name": "recipe_build_hexagon",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "hexagon",
+      "description": "Build shape recipe \"hexagon\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_octagon",
+      "name": "recipe_build_octagon",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "octagon",
+      "description": "Build shape recipe \"octagon\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_pentagon",
+      "name": "recipe_build_pentagon",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "pentagon",
+      "description": "Build shape recipe \"pentagon\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_triangle_up",
+      "name": "recipe_build_triangle_up",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "triangle_up",
+      "description": "Build shape recipe \"triangle_up\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_triangle_down",
+      "name": "recipe_build_triangle_down",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "triangle_down",
+      "description": "Build shape recipe \"triangle_down\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_diamond",
+      "name": "recipe_build_diamond",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "diamond",
+      "description": "Build shape recipe \"diamond\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_cross_plus",
+      "name": "recipe_build_cross_plus",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "cross_plus",
+      "description": "Build shape recipe \"cross_plus\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_cross_x",
+      "name": "recipe_build_cross_x",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "cross_x",
+      "description": "Build shape recipe \"cross_x\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_equals_sign",
+      "name": "recipe_build_equals_sign",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "equals_sign",
+      "description": "Build shape recipe \"equals_sign\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_chevron_up",
+      "name": "recipe_build_chevron_up",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "chevron_up",
+      "description": "Build shape recipe \"chevron_up\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_chevron_down",
+      "name": "recipe_build_chevron_down",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "chevron_down",
+      "description": "Build shape recipe \"chevron_down\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_chevron_left",
+      "name": "recipe_build_chevron_left",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "chevron_left",
+      "description": "Build shape recipe \"chevron_left\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_chevron_right",
+      "name": "recipe_build_chevron_right",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "chevron_right",
+      "description": "Build shape recipe \"chevron_right\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_double_chevron_right",
+      "name": "recipe_build_double_chevron_right",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "double_chevron_right",
+      "description": "Build shape recipe \"double_chevron_right\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_menu_hamburger",
+      "name": "recipe_build_menu_hamburger",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "menu_hamburger",
+      "description": "Build shape recipe \"menu_hamburger\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_menu_kebab",
+      "name": "recipe_build_menu_kebab",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "menu_kebab",
+      "description": "Build shape recipe \"menu_kebab\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_corner_radius_demo",
+      "name": "recipe_build_corner_radius_demo",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "corner_radius_demo",
+      "description": "Build shape recipe \"corner_radius_demo\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_shadow_card",
+      "name": "recipe_build_shadow_card",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "shadow_card",
+      "description": "Build shape recipe \"shadow_card\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_frame_picture",
+      "name": "recipe_build_frame_picture",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "frame_picture",
+      "description": "Build shape recipe \"frame_picture\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_polaroid",
+      "name": "recipe_build_polaroid",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "polaroid",
+      "description": "Build shape recipe \"polaroid\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_ticket_stub",
+      "name": "recipe_build_ticket_stub",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "ticket_stub",
+      "description": "Build shape recipe \"ticket_stub\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_coupon_dashed",
+      "name": "recipe_build_coupon_dashed",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "coupon_dashed",
+      "description": "Build shape recipe \"coupon_dashed\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_qr_placeholder",
+      "name": "recipe_build_qr_placeholder",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "qr_placeholder",
+      "description": "Build shape recipe \"qr_placeholder\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_barcode_placeholder",
+      "name": "recipe_build_barcode_placeholder",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "barcode_placeholder",
+      "description": "Build shape recipe \"barcode_placeholder\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_logo_circle",
+      "name": "recipe_build_logo_circle",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "logo_circle",
+      "description": "Build shape recipe \"logo_circle\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_logo_shield",
+      "name": "recipe_build_logo_shield",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "logo_shield",
+      "description": "Build shape recipe \"logo_shield\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_logo_hex",
+      "name": "recipe_build_logo_hex",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "logo_hex",
+      "description": "Build shape recipe \"logo_hex\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_mountain_icon",
+      "name": "recipe_build_mountain_icon",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "mountain_icon",
+      "description": "Build shape recipe \"mountain_icon\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_tree_icon",
+      "name": "recipe_build_tree_icon",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "tree_icon",
+      "description": "Build shape recipe \"tree_icon\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_leaf_icon",
+      "name": "recipe_build_leaf_icon",
+      "tier": "standard",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "leaf_icon",
+      "description": "Build shape recipe \"leaf_icon\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_wave_icon",
+      "name": "recipe_build_wave_icon",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "wave_icon",
+      "description": "Build shape recipe \"wave_icon\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_heart_line",
+      "name": "recipe_build_heart_line",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "heart_line",
+      "description": "Build shape recipe \"heart_line\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_heart_filled",
+      "name": "recipe_build_heart_filled",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "heart_filled",
+      "description": "Build shape recipe \"heart_filled\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_thumbs_up",
+      "name": "recipe_build_thumbs_up",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "thumbs_up",
+      "description": "Build shape recipe \"thumbs_up\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_thumbs_down",
+      "name": "recipe_build_thumbs_down",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "thumbs_down",
+      "description": "Build shape recipe \"thumbs_down\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_hand_point",
+      "name": "recipe_build_hand_point",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "hand_point",
+      "description": "Build shape recipe \"hand_point\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_eye_icon",
+      "name": "recipe_build_eye_icon",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "eye_icon",
+      "description": "Build shape recipe \"eye_icon\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_lock_icon",
+      "name": "recipe_build_lock_icon",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "lock_icon",
+      "description": "Build shape recipe \"lock_icon\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_unlock_icon",
+      "name": "recipe_build_unlock_icon",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "unlock_icon",
+      "description": "Build shape recipe \"unlock_icon\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_key_icon",
+      "name": "recipe_build_key_icon",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "key_icon",
+      "description": "Build shape recipe \"key_icon\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_shield_check",
+      "name": "recipe_build_shield_check",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "shield_check",
+      "description": "Build shape recipe \"shield_check\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_shield_alert",
+      "name": "recipe_build_shield_alert",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "shield_alert",
+      "description": "Build shape recipe \"shield_alert\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_battery_full",
+      "name": "recipe_build_battery_full",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "battery_full",
+      "description": "Build shape recipe \"battery_full\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_battery_low",
+      "name": "recipe_build_battery_low",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "battery_low",
+      "description": "Build shape recipe \"battery_low\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_wifi_icon",
+      "name": "recipe_build_wifi_icon",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "wifi_icon",
+      "description": "Build shape recipe \"wifi_icon\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_bluetooth_icon",
+      "name": "recipe_build_bluetooth_icon",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "bluetooth_icon",
+      "description": "Build shape recipe \"bluetooth_icon\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_volume_high",
+      "name": "recipe_build_volume_high",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "volume_high",
+      "description": "Build shape recipe \"volume_high\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_volume_mute",
+      "name": "recipe_build_volume_mute",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "volume_mute",
+      "description": "Build shape recipe \"volume_mute\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_mic_on",
+      "name": "recipe_build_mic_on",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "mic_on",
+      "description": "Build shape recipe \"mic_on\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_mic_off",
+      "name": "recipe_build_mic_off",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "mic_off",
+      "description": "Build shape recipe \"mic_off\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_camera_icon",
+      "name": "recipe_build_camera_icon",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "camera_icon",
+      "description": "Build shape recipe \"camera_icon\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_video_icon",
+      "name": "recipe_build_video_icon",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "video_icon",
+      "description": "Build shape recipe \"video_icon\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_play_button",
+      "name": "recipe_build_play_button",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "play_button",
+      "description": "Build shape recipe \"play_button\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_pause_button",
+      "name": "recipe_build_pause_button",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "pause_button",
+      "description": "Build shape recipe \"pause_button\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_stop_button",
+      "name": "recipe_build_stop_button",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "stop_button",
+      "description": "Build shape recipe \"stop_button\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_record_dot",
+      "name": "recipe_build_record_dot",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "record_dot",
+      "description": "Build shape recipe \"record_dot\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_skip_forward",
+      "name": "recipe_build_skip_forward",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "skip_forward",
+      "description": "Build shape recipe \"skip_forward\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_skip_back",
+      "name": "recipe_build_skip_back",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "skip_back",
+      "description": "Build shape recipe \"skip_back\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_shuffle_icon",
+      "name": "recipe_build_shuffle_icon",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "shuffle_icon",
+      "description": "Build shape recipe \"shuffle_icon\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_repeat_icon",
+      "name": "recipe_build_repeat_icon",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "repeat_icon",
+      "description": "Build shape recipe \"repeat_icon\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_music_note",
+      "name": "recipe_build_music_note",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "music_note",
+      "description": "Build shape recipe \"music_note\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_headphones",
+      "name": "recipe_build_headphones",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "headphones",
+      "description": "Build shape recipe \"headphones\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_gift_box",
+      "name": "recipe_build_gift_box",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "gift_box",
+      "description": "Build shape recipe \"gift_box\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_shopping_cart",
+      "name": "recipe_build_shopping_cart",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "shopping_cart",
+      "description": "Build shape recipe \"shopping_cart\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_credit_card",
+      "name": "recipe_build_credit_card",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "credit_card",
+      "description": "Build shape recipe \"credit_card\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_wallet_icon",
+      "name": "recipe_build_wallet_icon",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "wallet_icon",
+      "description": "Build shape recipe \"wallet_icon\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_coin_stack",
+      "name": "recipe_build_coin_stack",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "coin_stack",
+      "description": "Build shape recipe \"coin_stack\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_chart_bar",
+      "name": "recipe_build_chart_bar",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "chart_bar",
+      "description": "Build shape recipe \"chart_bar\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_chart_pie",
+      "name": "recipe_build_chart_pie",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "chart_pie",
+      "description": "Build shape recipe \"chart_pie\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_chart_line",
+      "name": "recipe_build_chart_line",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "chart_line",
+      "description": "Build shape recipe \"chart_line\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_trend_up",
+      "name": "recipe_build_trend_up",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "trend_up",
+      "description": "Build shape recipe \"trend_up\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_trend_down",
+      "name": "recipe_build_trend_down",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "trend_down",
+      "description": "Build shape recipe \"trend_down\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_target_bullseye",
+      "name": "recipe_build_target_bullseye",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "target_bullseye",
+      "description": "Build shape recipe \"target_bullseye\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_flag_icon",
+      "name": "recipe_build_flag_icon",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "flag_icon",
+      "description": "Build shape recipe \"flag_icon\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_bookmark_icon",
+      "name": "recipe_build_bookmark_icon",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "bookmark_icon",
+      "description": "Build shape recipe \"bookmark_icon\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_link_chain",
+      "name": "recipe_build_link_chain",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "link_chain",
+      "description": "Build shape recipe \"link_chain\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_paperclip",
+      "name": "recipe_build_paperclip",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "paperclip",
+      "description": "Build shape recipe \"paperclip\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_scissors",
+      "name": "recipe_build_scissors",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "scissors",
+      "description": "Build shape recipe \"scissors\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_ruler_icon",
+      "name": "recipe_build_ruler_icon",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "ruler_icon",
+      "description": "Build shape recipe \"ruler_icon\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_compass_icon",
+      "name": "recipe_build_compass_icon",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "compass_icon",
+      "description": "Build shape recipe \"compass_icon\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_globe_icon",
+      "name": "recipe_build_globe_icon",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "globe_icon",
+      "description": "Build shape recipe \"globe_icon\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_plane_icon",
+      "name": "recipe_build_plane_icon",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "plane_icon",
+      "description": "Build shape recipe \"plane_icon\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_car_icon",
+      "name": "recipe_build_car_icon",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "car_icon",
+      "description": "Build shape recipe \"car_icon\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_bike_icon",
+      "name": "recipe_build_bike_icon",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "bike_icon",
+      "description": "Build shape recipe \"bike_icon\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_walk_icon",
+      "name": "recipe_build_walk_icon",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "walk_icon",
+      "description": "Build shape recipe \"walk_icon\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_house_icon",
+      "name": "recipe_build_house_icon",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "house_icon",
+      "description": "Build shape recipe \"house_icon\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_building_icon",
+      "name": "recipe_build_building_icon",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "building_icon",
+      "description": "Build shape recipe \"building_icon\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_factory_icon",
+      "name": "recipe_build_factory_icon",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "factory_icon",
+      "description": "Build shape recipe \"factory_icon\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_hospital_icon",
+      "name": "recipe_build_hospital_icon",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "hospital_icon",
+      "description": "Build shape recipe \"hospital_icon\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_school_icon",
+      "name": "recipe_build_school_icon",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "school_icon",
+      "description": "Build shape recipe \"school_icon\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_shape_181",
+      "name": "recipe_build_shape_181",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "shape_181",
+      "description": "Build shape recipe \"shape_181\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_shape_182",
+      "name": "recipe_build_shape_182",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "shape_182",
+      "description": "Build shape recipe \"shape_182\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_shape_183",
+      "name": "recipe_build_shape_183",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "shape_183",
+      "description": "Build shape recipe \"shape_183\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_shape_184",
+      "name": "recipe_build_shape_184",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "shape_184",
+      "description": "Build shape recipe \"shape_184\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_shape_185",
+      "name": "recipe_build_shape_185",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "shape_185",
+      "description": "Build shape recipe \"shape_185\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_shape_186",
+      "name": "recipe_build_shape_186",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "shape_186",
+      "description": "Build shape recipe \"shape_186\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_shape_187",
+      "name": "recipe_build_shape_187",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "shape_187",
+      "description": "Build shape recipe \"shape_187\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_shape_188",
+      "name": "recipe_build_shape_188",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "shape_188",
+      "description": "Build shape recipe \"shape_188\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_shape_189",
+      "name": "recipe_build_shape_189",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "shape_189",
+      "description": "Build shape recipe \"shape_189\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_shape_190",
+      "name": "recipe_build_shape_190",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "shape_190",
+      "description": "Build shape recipe \"shape_190\" as editable vectors. Prefer over AI image generation."
+    },
+    {
+      "id": "recipe_shape_191",
+      "name": "recipe_build_shape_191",
+      "tier": "full",
+      "category": "recipe",
+      "impl": "recipe",
+      "status": "stable",
+      "recipe_id": "shape_191",
+      "description": "Build shape recipe \"shape_191\" as editable vectors. Prefer over AI image generation."
+    }
+  ]
+}

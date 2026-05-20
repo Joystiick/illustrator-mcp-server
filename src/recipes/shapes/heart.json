@@ -1,0 +1,46 @@
+{
+  "id": "heart",
+  "title": "Heart icon",
+  "description": "Heart from path points",
+  "params": {
+    "cx": {
+      "type": "number",
+      "default": 200
+    },
+    "cy": {
+      "type": "number",
+      "default": 200
+    },
+    "size": {
+      "type": "number",
+      "default": 40
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "heart-shape",
+        "closed": true,
+        "points": [
+          [
+            "{{cx}}",
+            "{{cy}}"
+          ],
+          [
+            "{{cx}}",
+            "{{cy}}"
+          ],
+          [
+            "{{cx}}",
+            "{{cy}}"
+          ]
+        ]
+      },
+      "targets": {
+        "type": "document"
+      }
+    }
+  ]
+}

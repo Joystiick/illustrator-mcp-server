@@ -1,0 +1,58 @@
+{
+  "id": "music_note",
+  "title": "Music Note",
+  "description": "Eighth note with filled head, stem, and flag",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "music_note_head",
+        "cx": 14,
+        "cy": 36,
+        "width": 18,
+        "height": 14,
+        "fill": { "r": 51, "g": 65, "b": 85 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "music_note_stem",
+        "x": 22,
+        "y": 6,
+        "width": 4,
+        "height": 32,
+        "fill": { "r": 51, "g": 65, "b": 85 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "music_note_flag",
+        "closed": true,
+        "points": [[26, 6], [40, 10], [40, 22], [26, 18]],
+        "fill": { "r": 51, "g": 65, "b": 85 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["music_note_head", "music_note_stem", "music_note_flag"]
+      }
+    }
+  ]
+}

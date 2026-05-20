@@ -1,0 +1,37 @@
+{
+  "id": "triangle_down",
+  "title": "Triangle Down",
+  "description": "Downward-pointing triangle from closed path",
+  "params": {
+    "apexX": { "type": "number", "default": 200, "description": "Bottom apex X (pt)" },
+    "apexY": { "type": "number", "default": 224, "description": "Bottom apex Y (pt)" },
+    "leftX": { "type": "number", "default": 176, "description": "Top-left X (pt)" },
+    "leftY": { "type": "number", "default": 176, "description": "Top-left Y (pt)" },
+    "rightX": { "type": "number", "default": 224, "description": "Top-right X (pt)" },
+    "rightY": { "type": "number", "default": 176, "description": "Top-right Y (pt)" }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "triangle-down-shape",
+        "closed": true,
+        "points": [
+          ["{{leftX}}", "{{leftY}}"],
+          ["{{rightX}}", "{{rightY}}"],
+          ["{{apexX}}", "{{apexY}}"]
+        ]
+      }
+    },
+    {
+      "task": "style_set_fill",
+      "params": { "r": 51, "g": 102, "b": 153 },
+      "targets": { "type": "id", "ids": ["triangle-down-shape"] }
+    },
+    {
+      "task": "assert_exists",
+      "params": { "ids": ["triangle-down-shape"] }
+    }
+  ]
+}

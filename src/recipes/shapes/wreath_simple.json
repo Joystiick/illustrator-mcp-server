@@ -1,0 +1,149 @@
+{
+  "id": "wreath_simple",
+  "title": "Wreath Simple",
+  "description": "Simple laurel wreath from elliptical leaves arranged in a ring",
+  "params": {
+    "cx": {
+      "type": "number",
+      "default": 200,
+      "description": "Ring center X (pt)"
+    },
+    "cy": {
+      "type": "number",
+      "default": 200,
+      "description": "Ring center Y (pt)"
+    },
+    "leafW": {
+      "type": "number",
+      "default": 18,
+      "description": "Leaf width (pt)"
+    },
+    "leafH": {
+      "type": "number",
+      "default": 28,
+      "description": "Leaf height (pt)"
+    },
+    "leaf0X": {
+      "type": "number",
+      "default": 218,
+      "description": "Leaf 0 top-left X"
+    },
+    "leaf0Y": {
+      "type": "number",
+      "default": 186,
+      "description": "Leaf 0 top-left Y"
+    },
+    "leaf1X": { "type": "number", "default": 236, "description": "Leaf 1 top-left X" },
+    "leaf1Y": { "type": "number", "default": 200, "description": "Leaf 1 top-left Y" },
+    "leaf2X": { "type": "number", "default": 218, "description": "Leaf 2 top-left X" },
+    "leaf2Y": { "type": "number", "default": 214, "description": "Leaf 2 top-left Y" },
+    "leaf3X": { "type": "number", "default": 182, "description": "Leaf 3 top-left X" },
+    "leaf3Y": { "type": "number", "default": 214, "description": "Leaf 3 top-left Y" },
+    "leaf4X": { "type": "number", "default": 164, "description": "Leaf 4 top-left X" },
+    "leaf4Y": { "type": "number", "default": 200, "description": "Leaf 4 top-left Y" },
+    "leaf5X": { "type": "number", "default": 182, "description": "Leaf 5 top-left X" },
+    "leaf5Y": { "type": "number", "default": 186, "description": "Leaf 5 top-left Y" }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "wreath-leaf-0",
+        "x": "{{leaf0X}}",
+        "y": "{{leaf0Y}}",
+        "width": "{{leafW}}",
+        "height": "{{leafH}}"
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "wreath-leaf-1",
+        "x": "{{leaf1X}}",
+        "y": "{{leaf1Y}}",
+        "width": "{{leafW}}",
+        "height": "{{leafH}}"
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "wreath-leaf-2",
+        "x": "{{leaf2X}}",
+        "y": "{{leaf2Y}}",
+        "width": "{{leafW}}",
+        "height": "{{leafH}}"
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "wreath-leaf-3",
+        "x": "{{leaf3X}}",
+        "y": "{{leaf3Y}}",
+        "width": "{{leafW}}",
+        "height": "{{leafH}}"
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "wreath-leaf-4",
+        "x": "{{leaf4X}}",
+        "y": "{{leaf4Y}}",
+        "width": "{{leafW}}",
+        "height": "{{leafH}}"
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "wreath-leaf-5",
+        "x": "{{leaf5X}}",
+        "y": "{{leaf5Y}}",
+        "width": "{{leafW}}",
+        "height": "{{leafH}}"
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "style_set_fill",
+      "params": { "r": 34, "g": 139, "b": 34 },
+      "targets": {
+        "type": "id",
+        "ids": [
+          "wreath-leaf-0",
+          "wreath-leaf-1",
+          "wreath-leaf-2",
+          "wreath-leaf-3",
+          "wreath-leaf-4",
+          "wreath-leaf-5"
+        ]
+      }
+    },
+    {
+      "task": "assert_exists",
+      "params": {
+        "ids": [
+          "wreath-leaf-0",
+          "wreath-leaf-1",
+          "wreath-leaf-2",
+          "wreath-leaf-3",
+          "wreath-leaf-4",
+          "wreath-leaf-5"
+        ]
+      }
+    }
+  ]
+}

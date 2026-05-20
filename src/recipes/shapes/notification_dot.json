@@ -1,0 +1,31 @@
+{
+  "id": "notification_dot",
+  "title": "Notification Dot",
+  "description": "Small filled circle badge indicator",
+  "params": {
+    "x": { "type": "number", "default": 100, "description": "Bounding box top-left X" },
+    "y": { "type": "number", "default": 150, "description": "Bounding box top-left Y" },
+    "size": { "type": "number", "default": 10, "description": "Diameter (pt)" }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "notification-dot",
+        "x": "{{x}}",
+        "y": "{{y}}",
+        "width": "{{size}}",
+        "height": "{{size}}",
+        "fill": { "r": 239, "g": 68, "b": 68 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": { "ids": ["notification-dot"] }
+    }
+  ]
+}

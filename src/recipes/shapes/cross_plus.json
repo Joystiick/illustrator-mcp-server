@@ -1,0 +1,48 @@
+{
+  "id": "cross_plus",
+  "title": "Cross Plus",
+  "description": "Plus sign from vertical and horizontal bars",
+  "params": {
+    "vX": { "type": "number", "default": 196, "description": "Vertical bar left (pt)" },
+    "vY": { "type": "number", "default": 180, "description": "Vertical bar top (pt)" },
+    "vW": { "type": "number", "default": 8, "description": "Vertical bar width (pt)" },
+    "vH": { "type": "number", "default": 40, "description": "Vertical bar height (pt)" },
+    "hX": { "type": "number", "default": 180, "description": "Horizontal bar left (pt)" },
+    "hY": { "type": "number", "default": 196, "description": "Horizontal bar top (pt)" },
+    "hW": { "type": "number", "default": 40, "description": "Horizontal bar width (pt)" },
+    "hH": { "type": "number", "default": 8, "description": "Horizontal bar height (pt)" }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "cross-plus-v",
+        "x": "{{vX}}",
+        "y": "{{vY}}",
+        "width": "{{vW}}",
+        "height": "{{vH}}"
+      }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "cross-plus-h",
+        "x": "{{hX}}",
+        "y": "{{hY}}",
+        "width": "{{hW}}",
+        "height": "{{hH}}"
+      }
+    },
+    {
+      "task": "style_set_fill",
+      "params": { "r": 51, "g": 102, "b": 153 },
+      "targets": { "type": "id", "ids": ["cross-plus-v", "cross-plus-h"] }
+    },
+    {
+      "task": "assert_exists",
+      "params": { "ids": ["cross-plus-v", "cross-plus-h"] }
+    }
+  ]
+}

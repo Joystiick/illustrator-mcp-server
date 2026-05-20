@@ -1,0 +1,70 @@
+{
+  "id": "volume_high",
+  "title": "Volume High",
+  "description": "Speaker with sound waves (high volume)",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "volume_high_body",
+        "x": 10,
+        "y": 18,
+        "width": 10,
+        "height": 12,
+        "cornerRadius": 1,
+        "fill": { "r": 51, "g": 65, "b": 85 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "volume_high_cone",
+        "closed": true,
+        "points": [[20, 18], [20, 30], [28, 24]],
+        "fill": { "r": 51, "g": 65, "b": 85 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "polyline",
+        "id": "volume_high_wave_near",
+        "points": [[32, 22], [36, 24], [32, 26]],
+        "closed": false,
+        "noFill": true,
+        "stroke": { "r": 51, "g": 65, "b": 85, "width": 2.5 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "polyline",
+        "id": "volume_high_wave_far",
+        "points": [[36, 18], [42, 24], [36, 30]],
+        "closed": false,
+        "noFill": true,
+        "stroke": { "r": 51, "g": 65, "b": 85, "width": 2.5 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["volume_high_body", "volume_high_cone", "volume_high_wave_near", "volume_high_wave_far"]
+      }
+    }
+  ]
+}

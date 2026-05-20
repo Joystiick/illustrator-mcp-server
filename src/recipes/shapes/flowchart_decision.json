@@ -1,0 +1,59 @@
+{
+  "id": "flowchart_decision",
+  "title": "Flowchart Decision",
+  "description": "Flowchart decision diamond (branch node)",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    },
+    "half": {
+      "type": "number",
+      "default": 24,
+      "description": "Center (size ÷ 2)"
+    },
+    "pad": {
+      "type": "number",
+      "default": 4,
+      "description": "Diamond point inset from edge"
+    },
+    "right": {
+      "type": "number",
+      "default": 44,
+      "description": "Right point X (size − pad)"
+    },
+    "bottom": {
+      "type": "number",
+      "default": 44,
+      "description": "Bottom point Y (size − pad)"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "flowchart_decision_diamond",
+        "closed": true,
+        "points": [
+          ["{{half}}", "{{pad}}"],
+          ["{{right}}", "{{half}}"],
+          ["{{half}}", "{{bottom}}"],
+          ["{{pad}}", "{{half}}"]
+        ],
+        "fill": { "r": 255, "g": 255, "b": 255 },
+        "stroke": { "r": 55, "g": 65, "b": 81 },
+        "strokeWidth": 2
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["flowchart_decision_diamond"]
+      }
+    }
+  ]
+}

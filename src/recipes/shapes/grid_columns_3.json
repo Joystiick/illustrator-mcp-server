@@ -1,0 +1,56 @@
+{
+  "id": "grid_columns_3",
+  "title": "Grid Columns 3",
+  "description": "Three vertical column guides for layout",
+  "params": {
+    "x": {
+      "type": "number",
+      "default": 60,
+      "description": "First column left X (pt)"
+    },
+    "y": {
+      "type": "number",
+      "default": 80,
+      "description": "Column top Y (pt)"
+    },
+    "colW": {
+      "type": "number",
+      "default": 80,
+      "description": "Column width (pt)"
+    },
+    "gridH": {
+      "type": "number",
+      "default": 240,
+      "description": "Column height (pt)"
+    },
+    "spacing": {
+      "type": "number",
+      "default": 92,
+      "description": "Horizontal step between columns (colW + gap, pt)"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create_batch",
+      "params": {
+        "name": "grid-col-3",
+        "template": {
+          "type": "rect",
+          "w": "{{colW}}",
+          "h": "{{gridH}}",
+          "fill": { "r": 248, "g": 250, "b": 252 },
+          "stroke": { "r": 203, "g": 213, "b": 225, "width": 1 }
+        },
+        "array": {
+          "count": 3,
+          "cols": 3,
+          "startX": "{{x}}",
+          "startY": "{{y}}",
+          "spacingX": "{{spacing}}",
+          "spacingY": 0
+        }
+      },
+      "targets": { "type": "document" }
+    }
+  ]
+}

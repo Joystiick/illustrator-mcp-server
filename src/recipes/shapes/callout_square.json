@@ -1,0 +1,50 @@
+{
+  "id": "callout_square",
+  "title": "Callout Square",
+  "description": "Square callout with sharp corners and bottom-center pointer",
+  "params": {
+    "x": { "type": "number", "default": 100, "description": "Body top-left X" },
+    "y": { "type": "number", "default": 100, "description": "Body top-left Y" },
+    "w": { "type": "number", "default": 140, "description": "Body width (pt)" },
+    "h": { "type": "number", "default": 72, "description": "Body height (pt)" },
+    "tx1": { "type": "number", "default": 164, "description": "Tail left X" },
+    "ty1": { "type": "number", "default": 172, "description": "Tail left Y" },
+    "tx2": { "type": "number", "default": 170, "description": "Tail tip X" },
+    "ty2": { "type": "number", "default": 184, "description": "Tail tip Y" },
+    "tx3": { "type": "number", "default": 176, "description": "Tail right X" },
+    "ty3": { "type": "number", "default": 172, "description": "Tail right Y" }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "callout-square-body",
+        "x": "{{x}}",
+        "y": "{{y}}",
+        "width": "{{w}}",
+        "height": "{{h}}",
+        "fill": { "r": 255, "g": 255, "b": 255 },
+        "stroke": { "r": 148, "g": 163, "b": 184, "width": 1 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "callout-square-tail",
+        "closed": true,
+        "points": [["{{tx1}}", "{{ty1}}"], ["{{tx2}}", "{{ty2}}"], ["{{tx3}}", "{{ty3}}"]],
+        "fill": { "r": 255, "g": 255, "b": 255 },
+        "stroke": { "r": 148, "g": 163, "b": 184, "width": 1 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": { "ids": ["callout-square-body", "callout-square-tail"] }
+    }
+  ]
+}

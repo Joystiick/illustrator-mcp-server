@@ -1,0 +1,162 @@
+{
+  "id": "print_sticker",
+  "title": "Print Sticker",
+  "description": "Rounded sticker with peel-corner fold triangle",
+  "params": {
+    "x": {
+      "type": "number",
+      "default": 80,
+      "description": "Sticker left"
+    },
+    "y": {
+      "type": "number",
+      "default": 80,
+      "description": "Sticker top"
+    },
+    "w": {
+      "type": "number",
+      "default": 120,
+      "description": "Sticker width"
+    },
+    "h": {
+      "type": "number",
+      "default": 120,
+      "description": "Sticker height"
+    },
+    "corner": {
+      "type": "number",
+      "default": 12,
+      "description": "Corner radius"
+    },
+    "foldX": {
+      "type": "number",
+      "default": 172,
+      "description": "Peel fold corner X"
+    },
+    "foldY": {
+      "type": "number",
+      "default": 172,
+      "description": "Peel fold corner Y"
+    },
+    "foldTipX": {
+      "type": "number",
+      "default": 200,
+      "description": "Peel tip X"
+    },
+    "foldTipY": {
+      "type": "number",
+      "default": 200,
+      "description": "Peel tip Y"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "print-sticker-body",
+        "x": "{{x}}",
+        "y": "{{y}}",
+        "width": "{{w}}",
+        "height": "{{h}}",
+        "cornerRadius": "{{corner}}"
+      },
+      "targets": {
+        "type": "document"
+      }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "polyline",
+        "id": "print-sticker-fold",
+        "closed": true,
+        "points": [
+          [
+            "{{foldX}}",
+            "{{y}}"
+          ],
+          [
+            "{{foldTipX}}",
+            "{{foldTipY}}"
+          ],
+          [
+            "{{x}}",
+            "{{foldY}}"
+          ]
+        ]
+      },
+      "targets": {
+        "type": "document"
+      }
+    },
+    {
+      "task": "style_set_fill",
+      "params": {
+        "r": 255,
+        "g": 248,
+        "b": 200
+      },
+      "targets": {
+        "type": "id",
+        "ids": [
+          "print-sticker-body"
+        ]
+      }
+    },
+    {
+      "task": "style_set_stroke",
+      "params": {
+        "r": 200,
+        "g": 160,
+        "b": 80,
+        "width": 1
+      },
+      "targets": {
+        "type": "id",
+        "ids": [
+          "print-sticker-body"
+        ]
+      }
+    },
+    {
+      "task": "style_set_fill",
+      "params": {
+        "r": 235,
+        "g": 225,
+        "b": 190
+      },
+      "targets": {
+        "type": "id",
+        "ids": [
+          "print-sticker-fold"
+        ]
+      }
+    },
+    {
+      "task": "style_set_stroke",
+      "params": {
+        "r": 180,
+        "g": 140,
+        "b": 60,
+        "width": 0.75
+      },
+      "targets": {
+        "type": "id",
+        "ids": [
+          "print-sticker-fold"
+        ]
+      }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": [
+          "print-sticker-body",
+          "print-sticker-fold"
+        ]
+      }
+    }
+  ]
+}

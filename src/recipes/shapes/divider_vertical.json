@@ -1,0 +1,49 @@
+{
+  "id": "divider_vertical",
+  "title": "Vertical divider",
+  "description": "Thin vertical rule for column or panel separation",
+  "params": {
+    "x": {
+      "type": "number",
+      "default": 200,
+      "description": "Horizontal position (document)"
+    },
+    "y": {
+      "type": "number",
+      "default": 80,
+      "description": "Top edge (document)"
+    },
+    "h": {
+      "type": "number",
+      "default": 200,
+      "description": "Rule height"
+    },
+    "w": {
+      "type": "number",
+      "default": 1,
+      "description": "Rule thickness"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "divider-v",
+        "x": "{{x}}",
+        "y": "{{y}}",
+        "width": "{{w}}",
+        "height": "{{h}}",
+        "fill": {
+          "r": 209,
+          "g": 213,
+          "b": 219
+        },
+        "noStroke": true
+      },
+      "targets": {
+        "type": "document"
+      }
+    }
+  ]
+}

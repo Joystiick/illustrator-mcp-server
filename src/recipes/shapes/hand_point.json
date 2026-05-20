@@ -1,0 +1,58 @@
+{
+  "id": "hand_point",
+  "title": "Hand Point",
+  "description": "Pointing hand with extended index finger (upper-right).",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Bounding box size in points"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "hand_point-finger",
+        "closed": true,
+        "smooth": true,
+        "points": [
+          [34, 6],
+          [42, 10],
+          [40, 28],
+          [30, 26],
+          [28, 14]
+        ],
+        "fill": { "r": 51, "g": 65, "b": 85 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "hand_point-palm",
+        "closed": true,
+        "smooth": true,
+        "points": [
+          [28, 14],
+          [12, 20],
+          [10, 38],
+          [36, 38],
+          [36, 28],
+          [30, 26]
+        ],
+        "fill": { "r": 51, "g": 65, "b": 85 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["hand_point-finger", "hand_point-palm"]
+      }
+    }
+  ]
+}

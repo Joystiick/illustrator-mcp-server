@@ -1,0 +1,120 @@
+{
+  "id": "ribbon_award",
+  "title": "Ribbon Award",
+  "description": "Award medal with two hanging ribbon tails",
+  "params": {
+    "medalX": {
+      "type": "number",
+      "default": 165,
+      "description": "Medal top-left X (pt)"
+    },
+    "medalY": {
+      "type": "number",
+      "default": 100,
+      "description": "Medal top-left Y (pt)"
+    },
+    "medalW": {
+      "type": "number",
+      "default": 70,
+      "description": "Medal width (pt)"
+    },
+    "medalH": {
+      "type": "number",
+      "default": 50,
+      "description": "Medal height (pt)"
+    },
+    "tieY": {
+      "type": "number",
+      "default": 150,
+      "description": "Y where tails meet the medal bottom (pt)"
+    },
+    "leftOuterX": {
+      "type": "number",
+      "default": 143,
+      "description": "Left tail outer bottom X"
+    },
+    "leftInnerX": {
+      "type": "number",
+      "default": 183,
+      "description": "Left tail inner top X"
+    },
+    "rightInnerX": {
+      "type": "number",
+      "default": 217,
+      "description": "Right tail inner top X"
+    },
+    "medalRightX": {
+      "type": "number",
+      "default": 235,
+      "description": "Medal bottom-right X"
+    },
+    "tailTipY": {
+      "type": "number",
+      "default": 225,
+      "description": "Ribbon tail tip Y (pt)"
+    },
+    "rightOuterX": {
+      "type": "number",
+      "default": 257,
+      "description": "Right tail outer bottom X"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "ribbon-award-medal",
+        "x": "{{medalX}}",
+        "y": "{{medalY}}",
+        "width": "{{medalW}}",
+        "height": "{{medalH}}"
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "polyline",
+        "id": "ribbon-award-tail-left",
+        "closed": true,
+        "points": [
+          ["{{medalX}}", "{{tieY}}"],
+          ["{{leftOuterX}}", "{{tailTipY}}"],
+          ["{{leftInnerX}}", "{{tieY}}"]
+        ]
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "polyline",
+        "id": "ribbon-award-tail-right",
+        "closed": true,
+        "points": [
+          ["{{rightInnerX}}", "{{tieY}}"],
+          ["{{rightOuterX}}", "{{tailTipY}}"],
+          ["{{medalRightX}}", "{{tieY}}"]
+        ]
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "style_set_fill",
+      "params": { "r": 220, "g": 38, "b": 38 },
+      "targets": { "type": "id", "ids": ["ribbon-award-medal", "ribbon-award-tail-left", "ribbon-award-tail-right"] }
+    },
+    {
+      "task": "style_set_stroke",
+      "params": { "r": 153, "g": 27, "b": 27, "width": 1 },
+      "targets": { "type": "id", "ids": ["ribbon-award-medal"] }
+    },
+    {
+      "task": "assert_exists",
+      "params": {
+        "ids": ["ribbon-award-medal", "ribbon-award-tail-left", "ribbon-award-tail-right"]
+      }
+    }
+  ]
+}

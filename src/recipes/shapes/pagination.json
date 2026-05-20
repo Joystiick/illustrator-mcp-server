@@ -1,0 +1,138 @@
+{
+  "id": "pagination",
+  "title": "Pagination",
+  "description": "Prev/next controls, page pills, and active page dot",
+  "params": {
+    "x": { "type": "number", "default": 0, "description": "Control group left (pt)" },
+    "y": { "type": "number", "default": 0, "description": "Control top (pt)" },
+    "btnSize": { "type": "number", "default": 32, "description": "Nav button size (pt)" },
+    "dotSize": { "type": "number", "default": 10, "description": "Page dot diameter (pt)" },
+    "activeX": { "type": "number", "default": 88, "description": "Active page pill left (pt)" },
+    "activeW": { "type": "number", "default": 28, "description": "Active page pill width (pt)" }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "pagination_prev",
+        "x": "{{x}}",
+        "y": "{{y}}",
+        "width": "{{btnSize}}",
+        "height": "{{btnSize}}",
+        "cornerRadius": 8
+      }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "pagination_next",
+        "x": 168,
+        "y": "{{y}}",
+        "width": "{{btnSize}}",
+        "height": "{{btnSize}}",
+        "cornerRadius": 8
+      }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "pagination_active",
+        "x": "{{activeX}}",
+        "y": 10,
+        "width": "{{activeW}}",
+        "height": 12,
+        "cornerRadius": 6
+      }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "pagination_dot_1",
+        "x": 52,
+        "y": 11,
+        "width": "{{dotSize}}",
+        "height": "{{dotSize}}"
+      }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "pagination_dot_3",
+        "x": 128,
+        "y": 11,
+        "width": "{{dotSize}}",
+        "height": "{{dotSize}}"
+      }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "pagination_arrow_prev",
+        "points": [
+          [18, 16],
+          [10, 16],
+          [14, 12]
+        ],
+        "closed": false
+      }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "path",
+        "id": "pagination_arrow_next",
+        "points": [
+          [182, 16],
+          [190, 16],
+          [186, 12]
+        ],
+        "closed": false
+      }
+    },
+    {
+      "task": "style_set_fill",
+      "params": { "r": 255, "g": 255, "b": 255 },
+      "targets": { "type": "id", "ids": ["pagination_prev", "pagination_next"] }
+    },
+    {
+      "task": "style_set_stroke",
+      "params": { "r": 203, "g": 213, "b": 225, "width": 1 },
+      "targets": { "type": "id", "ids": ["pagination_prev", "pagination_next"] }
+    },
+    {
+      "task": "style_set_fill",
+      "params": { "r": 37, "g": 99, "b": 235 },
+      "targets": { "type": "id", "ids": ["pagination_active"] }
+    },
+    {
+      "task": "style_set_fill",
+      "params": { "r": 203, "g": 213, "b": 225 },
+      "targets": { "type": "id", "ids": ["pagination_dot_1", "pagination_dot_3"] }
+    },
+    {
+      "task": "style_set_stroke",
+      "params": { "r": 71, "g": 85, "b": 105, "width": 1.5 },
+      "targets": { "type": "id", "ids": ["pagination_arrow_prev", "pagination_arrow_next"] }
+    },
+    {
+      "task": "assert_exists",
+      "params": {
+        "ids": [
+          "pagination_prev",
+          "pagination_next",
+          "pagination_active",
+          "pagination_dot_1",
+          "pagination_dot_3",
+          "pagination_arrow_prev",
+          "pagination_arrow_next"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "tag_pill",
+  "title": "Tag Pill",
+  "description": "Horizontal pill label (rounded capsule)",
+  "params": {
+    "x": { "type": "number", "default": 100, "description": "Top-left X" },
+    "y": { "type": "number", "default": 150, "description": "Top-left Y" },
+    "w": { "type": "number", "default": 72, "description": "Width (pt)" },
+    "h": { "type": "number", "default": 28, "description": "Height (pt)" },
+    "corner": { "type": "number", "default": 14, "description": "Corner radius (half height for capsule)" }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "tag-pill-body",
+        "x": "{{x}}",
+        "y": "{{y}}",
+        "width": "{{w}}",
+        "height": "{{h}}",
+        "cornerRadius": "{{corner}}",
+        "fill": { "r": 219, "g": 234, "b": 254 },
+        "stroke": { "r": 147, "g": 197, "b": 253, "width": 1 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": { "ids": ["tag-pill-body"] }
+    }
+  ]
+}

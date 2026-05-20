@@ -1,0 +1,106 @@
+{
+  "id": "gift_box",
+  "title": "Gift Box",
+  "description": "Present box with lid, cross ribbons, and bow",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "gift_box_body",
+        "x": 10,
+        "y": 20,
+        "width": 28,
+        "height": 24,
+        "fill": { "r": 59, "g": 130, "b": 246 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "gift_box_lid",
+        "x": 8,
+        "y": 14,
+        "width": 32,
+        "height": 8,
+        "fill": { "r": 37, "g": 99, "b": 235 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "gift_box_ribbon_v",
+        "x": 22,
+        "y": 14,
+        "width": 4,
+        "height": 30,
+        "fill": { "r": 239, "g": 68, "b": 68 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "gift_box_ribbon_h",
+        "x": 10,
+        "y": 30,
+        "width": 28,
+        "height": 4,
+        "fill": { "r": 239, "g": 68, "b": 68 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "gift_box_bow_left",
+        "cx": 18,
+        "cy": 10,
+        "width": 10,
+        "height": 8,
+        "fill": { "r": 239, "g": 68, "b": 68 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "gift_box_bow_right",
+        "cx": 30,
+        "cy": 10,
+        "width": 10,
+        "height": 8,
+        "fill": { "r": 239, "g": 68, "b": 68 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": [
+          "gift_box_body",
+          "gift_box_lid",
+          "gift_box_ribbon_v",
+          "gift_box_ribbon_h",
+          "gift_box_bow_left",
+          "gift_box_bow_right"
+        ]
+      }
+    }
+  ]
+}

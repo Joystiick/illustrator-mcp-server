@@ -1,0 +1,69 @@
+{
+  "id": "banner_vertical",
+  "title": "Banner Vertical",
+  "description": "Vertical ribbon banner with swallowtail point at the bottom",
+  "params": {
+    "xLeft": {
+      "type": "number",
+      "default": 100,
+      "description": "Left edge X (pt)"
+    },
+    "xRight": {
+      "type": "number",
+      "default": 180,
+      "description": "Right edge X (pt)"
+    },
+    "yTop": {
+      "type": "number",
+      "default": 80,
+      "description": "Top edge Y (pt)"
+    },
+    "yNotch": {
+      "type": "number",
+      "default": 180,
+      "description": "Y where side edges meet the tail"
+    },
+    "tipY": {
+      "type": "number",
+      "default": 200,
+      "description": "Bottom tail tip Y (pt)"
+    },
+    "xMid": {
+      "type": "number",
+      "default": 140,
+      "description": "Horizontal center / tip X (pt)"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "polyline",
+        "id": "banner-vertical",
+        "closed": true,
+        "points": [
+          ["{{xLeft}}", "{{yTop}}"],
+          ["{{xRight}}", "{{yTop}}"],
+          ["{{xRight}}", "{{yNotch}}"],
+          ["{{xMid}}", "{{tipY}}"],
+          ["{{xLeft}}", "{{yNotch}}"]
+        ]
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "style_set_fill",
+      "params": { "r": 51, "g": 102, "b": 153 },
+      "targets": { "type": "id", "ids": ["banner-vertical"] }
+    },
+    {
+      "task": "style_set_stroke",
+      "params": { "r": 30, "g": 64, "b": 96, "width": 1 },
+      "targets": { "type": "id", "ids": ["banner-vertical"] }
+    },
+    {
+      "task": "assert_exists",
+      "params": { "ids": ["banner-vertical"] }
+    }
+  ]
+}

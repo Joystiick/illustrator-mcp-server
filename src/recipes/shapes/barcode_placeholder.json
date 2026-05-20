@@ -1,0 +1,222 @@
+{
+  "id": "barcode_placeholder",
+  "title": "Barcode Placeholder",
+  "description": "UPC-style vertical bars with quiet zones",
+  "params": {
+    "size": { "type": "number", "default": 48, "description": "Bounding box (pt)" },
+    "barY": { "type": "number", "default": 8, "description": "Bars top edge" },
+    "barMaxH": { "type": "number", "default": 32, "description": "Tallest bar height" }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "barcode_placeholder_bg",
+        "x": 2,
+        "y": 4,
+        "width": 44,
+        "height": 40,
+        "fill": { "r": 255, "g": 255, "b": 255 },
+        "stroke": { "r": 203, "g": 213, "b": 225 },
+        "strokeWidth": 1
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "barcode_bar_1",
+        "x": 6,
+        "y": "{{barY}}",
+        "width": 2,
+        "height": 28,
+        "fill": { "r": 15, "g": 23, "b": 42 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "barcode_bar_2",
+        "x": 9,
+        "y": "{{barY}}",
+        "width": 1,
+        "height": 22,
+        "fill": { "r": 15, "g": 23, "b": 42 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "barcode_bar_3",
+        "x": 11,
+        "y": "{{barY}}",
+        "width": 3,
+        "height": "{{barMaxH}}",
+        "fill": { "r": 15, "g": 23, "b": 42 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "barcode_bar_4",
+        "x": 15,
+        "y": "{{barY}}",
+        "width": 1,
+        "height": 26,
+        "fill": { "r": 15, "g": 23, "b": 42 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "barcode_bar_5",
+        "x": 17,
+        "y": "{{barY}}",
+        "width": 2,
+        "height": 20,
+        "fill": { "r": 15, "g": 23, "b": 42 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "barcode_bar_6",
+        "x": 20,
+        "y": "{{barY}}",
+        "width": 1,
+        "height": 30,
+        "fill": { "r": 15, "g": 23, "b": 42 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "barcode_bar_7",
+        "x": 22,
+        "y": "{{barY}}",
+        "width": 3,
+        "height": 24,
+        "fill": { "r": 15, "g": 23, "b": 42 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "barcode_bar_8",
+        "x": 26,
+        "y": "{{barY}}",
+        "width": 2,
+        "height": 28,
+        "fill": { "r": 15, "g": 23, "b": 42 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "barcode_bar_9",
+        "x": 29,
+        "y": "{{barY}}",
+        "width": 1,
+        "height": 18,
+        "fill": { "r": 15, "g": 23, "b": 42 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "barcode_bar_10",
+        "x": 31,
+        "y": "{{barY}}",
+        "width": 2,
+        "height": "{{barMaxH}}",
+        "fill": { "r": 15, "g": 23, "b": 42 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "barcode_bar_11",
+        "x": 34,
+        "y": "{{barY}}",
+        "width": 1,
+        "height": 26,
+        "fill": { "r": 15, "g": 23, "b": 42 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "barcode_bar_12",
+        "x": 36,
+        "y": "{{barY}}",
+        "width": 3,
+        "height": 22,
+        "fill": { "r": 15, "g": 23, "b": 42 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "rect",
+        "id": "barcode_bar_13",
+        "x": 40,
+        "y": "{{barY}}",
+        "width": 2,
+        "height": 28,
+        "fill": { "r": 15, "g": 23, "b": 42 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": [
+          "barcode_placeholder_bg",
+          "barcode_bar_1",
+          "barcode_bar_3",
+          "barcode_bar_6",
+          "barcode_bar_10"
+        ]
+      }
+    }
+  ]
+}

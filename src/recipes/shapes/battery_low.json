@@ -1,0 +1,64 @@
+{
+  "id": "battery_low",
+  "title": "Battery Low",
+  "description": "Battery outline with low charge level",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "battery_low_body",
+        "x": 8,
+        "y": 16,
+        "width": 30,
+        "height": 16,
+        "cornerRadius": 3,
+        "noFill": true,
+        "stroke": { "r": 71, "g": 85, "b": 105, "width": 2 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "battery_low_tip",
+        "x": 38,
+        "y": 20,
+        "width": 3,
+        "height": 8,
+        "cornerRadius": 1,
+        "fill": { "r": 71, "g": 85, "b": 105 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "battery_low_level",
+        "x": 10,
+        "y": 18,
+        "width": 8,
+        "height": 12,
+        "cornerRadius": 2,
+        "fill": { "r": 239, "g": 68, "b": 68 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["battery_low_body", "battery_low_tip", "battery_low_level"]
+      }
+    }
+  ]
+}

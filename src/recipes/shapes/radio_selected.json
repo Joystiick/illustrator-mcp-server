@@ -1,0 +1,48 @@
+{
+  "id": "radio_selected",
+  "title": "Radio Selected",
+  "description": "Ring with filled inner dot (selected radio)",
+  "params": {
+    "x": { "type": "number", "default": 100, "description": "Outer bounding box top-left X" },
+    "y": { "type": "number", "default": 150, "description": "Outer bounding box top-left Y" },
+    "size": { "type": "number", "default": 20, "description": "Outer diameter (pt)" },
+    "inner": { "type": "number", "default": 10, "description": "Inner dot diameter (pt)" },
+    "dot_x": { "type": "number", "default": 105, "description": "Inner dot bounding box top-left X" },
+    "dot_y": { "type": "number", "default": 155, "description": "Inner dot bounding box top-left Y" }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "radio-selected-ring",
+        "x": "{{x}}",
+        "y": "{{y}}",
+        "width": "{{size}}",
+        "height": "{{size}}",
+        "fill": { "r": 255, "g": 255, "b": 255 },
+        "stroke": { "r": 37, "g": 99, "b": 235, "width": 1.5 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "radio-selected-dot",
+        "x": "{{dot_x}}",
+        "y": "{{dot_y}}",
+        "width": "{{inner}}",
+        "height": "{{inner}}",
+        "fill": { "r": 37, "g": 99, "b": 235 },
+        "noStroke": true
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": { "ids": ["radio-selected-ring", "radio-selected-dot"] }
+    }
+  ]
+}

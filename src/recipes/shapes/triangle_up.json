@@ -1,0 +1,32 @@
+{
+  "id": "triangle_up",
+  "title": "Triangle Up",
+  "description": "Upward-pointing equilateral triangle via polygon",
+  "params": {
+    "cx": { "type": "number", "default": 200, "description": "Center X (pt)" },
+    "cy": { "type": "number", "default": 200, "description": "Center Y (pt)" },
+    "radius": { "type": "number", "default": 24, "description": "Circumradius (pt)" }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "polygon",
+        "id": "triangle-up-shape",
+        "x": "{{cx}}",
+        "y": "{{cy}}",
+        "radius": "{{radius}}",
+        "sides": 3
+      }
+    },
+    {
+      "task": "style_set_fill",
+      "params": { "r": 51, "g": 102, "b": 153 },
+      "targets": { "type": "id", "ids": ["triangle-up-shape"] }
+    },
+    {
+      "task": "assert_exists",
+      "params": { "ids": ["triangle-up-shape"] }
+    }
+  ]
+}

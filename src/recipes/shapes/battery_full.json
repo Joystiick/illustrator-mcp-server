@@ -1,0 +1,64 @@
+{
+  "id": "battery_full",
+  "title": "Battery Full",
+  "description": "Battery outline with full charge level",
+  "params": {
+    "size": {
+      "type": "number",
+      "default": 48,
+      "description": "Icon bounding box (points)"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "battery_full_body",
+        "x": 8,
+        "y": 16,
+        "width": 30,
+        "height": 16,
+        "cornerRadius": 3,
+        "noFill": true,
+        "stroke": { "r": 71, "g": 85, "b": 105, "width": 2 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "battery_full_tip",
+        "x": 38,
+        "y": 20,
+        "width": 3,
+        "height": 8,
+        "cornerRadius": 1,
+        "fill": { "r": 71, "g": 85, "b": 105 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "roundedRect",
+        "id": "battery_full_level",
+        "x": 10,
+        "y": 18,
+        "width": 26,
+        "height": 12,
+        "cornerRadius": 2,
+        "fill": { "r": 34, "g": 197, "b": 94 }
+      },
+      "targets": { "type": "document" }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": ["battery_full_body", "battery_full_tip", "battery_full_level"]
+      }
+    }
+  ]
+}

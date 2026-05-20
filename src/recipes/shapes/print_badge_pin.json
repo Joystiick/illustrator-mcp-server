@@ -1,0 +1,125 @@
+{
+  "id": "print_badge_pin",
+  "title": "Print Badge Pin",
+  "description": "Circular badge with inner pin hole ring",
+  "params": {
+    "cx": {
+      "type": "number",
+      "default": 120,
+      "description": "Badge center X"
+    },
+    "cy": {
+      "type": "number",
+      "default": 120,
+      "description": "Badge center Y"
+    },
+    "outer": {
+      "type": "number",
+      "default": 80,
+      "description": "Outer diameter"
+    },
+    "inner": {
+      "type": "number",
+      "default": 16,
+      "description": "Pin hole diameter"
+    }
+  },
+  "ops": [
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "print-badge-pin-outer",
+        "x": "{{cx}}",
+        "y": "{{cy}}",
+        "width": "{{outer}}",
+        "height": "{{outer}}"
+      },
+      "targets": {
+        "type": "document"
+      }
+    },
+    {
+      "task": "element_create",
+      "params": {
+        "type": "ellipse",
+        "id": "print-badge-pin-hole",
+        "x": "{{cx}}",
+        "y": "{{cy}}",
+        "width": "{{inner}}",
+        "height": "{{inner}}"
+      },
+      "targets": {
+        "type": "document"
+      }
+    },
+    {
+      "task": "style_set_fill",
+      "params": {
+        "r": 220,
+        "g": 38,
+        "b": 38
+      },
+      "targets": {
+        "type": "id",
+        "ids": [
+          "print-badge-pin-outer"
+        ]
+      }
+    },
+    {
+      "task": "style_set_stroke",
+      "params": {
+        "r": 140,
+        "g": 20,
+        "b": 20,
+        "width": 2
+      },
+      "targets": {
+        "type": "id",
+        "ids": [
+          "print-badge-pin-outer"
+        ]
+      }
+    },
+    {
+      "task": "style_set_fill",
+      "params": {
+        "r": 255,
+        "g": 255,
+        "b": 255
+      },
+      "targets": {
+        "type": "id",
+        "ids": [
+          "print-badge-pin-hole"
+        ]
+      }
+    },
+    {
+      "task": "style_set_stroke",
+      "params": {
+        "r": 180,
+        "g": 180,
+        "b": 180,
+        "width": 1
+      },
+      "targets": {
+        "type": "id",
+        "ids": [
+          "print-badge-pin-hole"
+        ]
+      }
+    },
+    {
+      "task": "assert_exists",
+      "params": {},
+      "targets": {
+        "ids": [
+          "print-badge-pin-outer",
+          "print-badge-pin-hole"
+        ]
+      }
+    }
+  ]
+}
