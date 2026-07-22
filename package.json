@@ -55,10 +55,10 @@
     "node": ">=20.0.0"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.27.1",
-    "p-limit": "^7.3.0",
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "p-limit": "^7.3.1",
     "polygon-clipping": "^0.15.7",
-    "sharp": "^0.34.2"
+    "sharp": "^0.35.3"
   },
   "devDependencies": {
     "@types/node": "^25.5.0",
